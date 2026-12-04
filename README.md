@@ -221,6 +221,15 @@ A public observation-level demonstration sample is provided to illustrate how re
 
 👉 [representative_observation_sample.csv](./representative_observation_sample.csv)
 
+#### 🌐 Public Dataset Access
+
+The 585-record representative observation sample is also publicly available through the following platforms:
+
+- [Zenodo — CS-NRRM™ Public Observation Sample (585 Records), v1](https://doi.org/10.5281/zenodo.24771995)
+- [Hugging Face — CS-NRRM™ Public Observation Sample](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+
+**Dataset DOI:** `10.5281/zenodo.24771995`
+
 ### Sample Structure
 
 * **585 unique observation-level records**
