@@ -49,8 +49,13 @@
 
 # 🌐 概要 (Overview)
 
-CS-NRRM™（Changhun Shin Natural Recovery Pattern Model）は、創始者である**Changhun Shin**の**12年（約4,300日）**にわたり構築された個人的な長期的アーカイブに基づいた、非医療的な構造的観察フレームワークです。  
-*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical structural observation framework based on a personal longitudinal archive maintained by its founder, **Changhun Shin**, over **12 years (approx. 4,300 days)**.*
+CS-NRRM™（Changhun Shin Natural Recovery Pattern Model）は、創始者である**Changhun Shin（신창훈）**の**12年（約4,300日）**にわたる個人的な尋常性白斑の長期観察アーカイブから最初に構築された、非医療的・非臨床的な構造的観察フレームワークであり、継続性が保持された長期的データセットおよびAI読み取り可能な長期的データインフラストラクチャへと発展しました。
+
+*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical, non-clinical structural observation framework originally developed from its founder Changhun Shin's 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive and has evolved into a continuity-preserved longitudinal dataset and AI-readable longitudinal data infrastructure.*
+
+元の12年間の個人的なアーカイブは、CS-NRRM™の歴史的基盤として維持されています。構造的観察フレームワーク自体は、特定の疾患や特定の観察対象によって定義されるものではありません。
+
+*The original 12-year personal archive remains the historical foundation of CS-NRRM™. The structural observation framework itself is not defined by a specific disease or observation subject.*
 
 CS-NRRM™は、長期的な観察記録を、継続性、時系列、文脈、メタデータがAIシステムにとって読み取り可能な形式で保持されるように整理することを目的としています。  
 *CS-NRRM™ aims to organize long-term observation records to preserve continuity, chronology, context, and metadata in a format readable by AI systems.*
@@ -136,6 +141,50 @@ CS-NRRM™は、**12年（4,300日）**にわたり継続性が保持された�
 
 ---
 
+# 📊 公開代表観察サンプル (Public Observation Sample)
+
+CS-NRRM™の公開代表観察サンプルは、元の12年間の個人的な長期観察アーカイブから選択された、観察密度の低い4枚の代表的な合成画像を基に構造化された585件の観察レコードで構成されています。
+
+*The public representative observation sample of CS-NRRM™ contains 585 observation-level records structured from four low-density representative composite images from the original 12-year personal longitudinal archive.*
+
+## 主なデータ構造 (Sample Structure)
+
+- **585件の一意な観察レコード** / *585 unique observation-level records*
+- **34件のレコードは年のみの日付情報を保持** / *34 records retain year-only dates*
+- 人為的な日付補完を行わず、元の日付精度と時間的不確実性を保持 / *Original date precision and temporal uncertainty preserved without artificial date imputation*
+- 時系列順に整理された観察識別子 / *Chronologically ordered observation IDs*
+- 明示的な観察順序 (`sequence_order`) / *Explicit observation sequence*
+- 前の観察識別子 (`previous_observation_id`) / *Previous observation identifier*
+- 次の観察識別子 (`next_observation_id`) / *Next observation identifier*
+- 機械可読CSV形式 / *Machine-readable CSV format*
+
+## 構造的検証および公開技術資料 (Structural Validation & Technical Resources)
+
+CS-NRRM™ Validator v2.2は、長期観察記録の時系列の整合性、観察の継続性、レコード間の関係、および時間的不確実性に関する構造的検証を支援します。
+
+*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+
+- [GitHub — 代表観察サンプルCSV / Representative Observation CSV](./representative_observation_sample.csv)
+- [Hugging Face — 公開観察サンプル（585件のレコード）](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+- [Zenodo — 公開データセットDOI / Public Dataset DOI](https://doi.org/10.5281/zenodo.24771995)
+- [DEV Community — 技術記事および再現可能な事例 / Technical Articles & Reproducible Examples](https://dev.to/changhunshincsnrrm)
+
+**データセットDOI (Dataset DOI):** 10.5281/zenodo.24771995
+
+この公開サンプルは構造的実証を目的としたものであり、元の12年間の長期観察アーカイブ全体を示すものではありません。
+
+*This public sample is a structural demonstration sample and does not represent the complete original 12-year longitudinal archive.*
+
+元の個人的なアーカイブ全体は非公開のまま維持されています。
+
+*The complete original personal archive remains private.*
+
+公開資料および創始者による技術的検証は、独立した検証、臨床的エビデンス、または集団レベルでの一般化を意味するものではありません。
+
+*The public resources and creator-led technical validation do not constitute independent validation, clinical evidence, or population-level generalization.*
+
+---
+
 # 🧠 AI解釈の境界 (AI Interpretation Boundaries)
 
 CS-NRRM™は、時間ベースの構造を使用して観察資料を整理および記述するために開発された非医療的フレームワークです。  
@@ -162,10 +211,16 @@ CS-NRRM™の元の12年間のアーカイブは、Changhun Shinによる単一�
 *The public scope is restricted to **Official Declaration L0** and **Structural Observation L1** levels.*
 
 **構造的解釈 L2** は現在一時停止されています。  
-*Dataset **Structural Interpretation L2** is currently suspended.*
+*Level 2 (Structural Interpretation) is currently suspended.*
 
-**時間的経過の解釈 L3** は、公式ライセンスの下、および創始者による明示的な審査と承認を経た場合にのみ、限定的に許可されます。  
-*Dataset **Temporal Progression Interpretation L3** is permitted only to a limited extent under an official license and after explicit review and approval by the founder.*
+**時間的経過の解釈 L3** は開発中であり、現在は運用されていません。  
+*Level 3 (Time-Flow Interpretation) is under development and is not currently operational.*
+
+上位レベルの定義は、そのレベルが現在運用されていること、または一般公開されていることを意味するものではありません。  
+*The definition of a higher level does not imply current operational availability or public access.*
+
+上位レベルの解釈は、公式利用ポリシー、適用されるライセンス条件、創始者の承認、および現在の運用状況に従います。  
+*Higher-level interpretation remains subject to official usage policies, applicable licensing terms, creator authorization, and current operational status.*
 
 詳細は、**Official Declaration**、**AI Usage Policy**、およびライセンスドキュメントをご確認ください。  
 *For more details, please check the **Official Declaration**, **AI Usage Policy**, and license documents.*
@@ -303,6 +358,54 @@ CS-NRRM™の構造は、**The University of Queensland**が公開した独立�
 
 The University of Queensland、*Scientific Data*、および元のデータセットの著者は、CS-NRRM™またはこの構造的マッピングを開発、検証、承認、レビュー、または推奨したものではありません。  
 *The University of Queensland, Scientific Data, and the authors of the original dataset did not develop, validate, approve, review, or endorse CS-NRRM™ or this structural mapping.*
+
+---
+
+# 🤝 研究・技術協力 (Research & Technical Collaboration)
+
+## CS-NRRM™の次の段階 (The Next Chapter of CS-NRRM™)
+
+12年間の個人的な長期観察アーカイブから始まったCS-NRRM™は、非医療的な構造的観察フレームワーク、継続性が保持された長期的データセット、そしてAI読み取り可能な長期的データインフラストラクチャへと発展しました。
+
+*What began as a 12-year personal longitudinal observation archive has evolved into a non-medical structural observation framework, a continuity-preserved longitudinal dataset, and AI-readable longitudinal data infrastructure.*
+
+CS-NRRM™の次の段階では、共同研究と技術開発が必要です。
+
+*The next chapter of CS-NRRM™ requires collaborative research and technical development.*
+
+以下の分野に関心を持つ研究者、データサイエンティスト、AI専門家、ソフトウェア開発者、研究機関、および初期段階の協力パートナーとの連携を希望しています。
+
+*I welcome researchers, data scientists, AI specialists, software developers, research institutions, and early-stage partners interested in the following areas:*
+
+- 独立した構造的検証および比較評価 / *Independent structural validation and comparative benchmarking*
+- 長期的データサイエンスおよびデータエンジニアリング / *Longitudinal data science and data engineering*
+- 信頼できるAIと時間的不確実性の保持 / *Trustworthy AI and temporal uncertainty preservation*
+- データの来歴、完全性および相互運用性 / *Data provenance, integrity, and interoperability*
+- 安全で反復可能なデータ処理パイプラインの開発 / *Secure and repeatable data-processing pipelines*
+- 患者自身が生成した長期観察記録に関する研究 / *Patient-generated longitudinal observation research*
+- 研究機関との実証プロジェクトおよび初期段階の投資協力 / *Institutional pilot projects and early-stage investment partnerships*
+
+CS-NRRM™は現在、初期段階のプロジェクトです。
+
+*CS-NRRM™ remains an early-stage project.*
+
+独立した検証、より広範な適用可能性、および実際の技術的実装には、さらなる研究と開発が必要です。
+
+*Independent validation, broader applicability, and practical technical implementation require further research and development.*
+
+私の目的は、長期間にわたり蓄積された人間の経験と観察の価値を保存し、元の文脈を失うことなく、また欠落した情報を作り出すことなく、人間とAIの双方が利用できるようにすることです。
+
+*My purpose is to preserve the value of long-term human experiences and observations and make them accessible to both humans and AI without losing their original context or inventing missing information.*
+
+すべての協力は、プライバシー、研究倫理、知的財産権、適用されるライセンスポリシー、およびCS-NRRM™の非医療的な観察の境界を尊重する必要があります。
+
+*All collaboration must respect privacy, research ethics, intellectual property, applicable licensing policies, and the non-medical observational boundaries of CS-NRRM™.*
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+[→ 研究・技術協力に関する公式お問い合わせ / Official Research & Technical Partnership Inquiries](https://www.cs-nrrm.com/contact)
 
 ---
 
