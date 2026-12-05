@@ -1,90 +1,125 @@
 # CS-NRRM™ External Dataset Structural Mapping — UQ Longitudinal Skin Image Dataset
 
-## Status
+**Creator of Structural Mapping:** Changhun Shin (신창훈)
 
-Publication-Level External Dataset Structural Mapping
+**Framework:** CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model)
 
-This document presents a publication-level structural comparison between the CS-NRRM™ continuity-preserved structural observation approach and the publicly documented organization of an independently created longitudinal dataset.
-
-This is not an independent validation of CS-NRRM™ and does not imply endorsement, collaboration, or validation by the University of Queensland, Scientific Data, or the original dataset authors.
+**Documentation Revision:** December 5, 2026
 
 ---
 
-## External Data Source
+## 1. Status and Evidence Level
 
-This demonstration references the source publication and public metadata describing the independently created dataset. The original dataset files, complete CSV metadata, and source-level records were not downloaded or processed:
+**Current Status:** Publication-Level External Dataset Structural Mapping
 
-**Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025).**  
+**Evidence Level:** Publication-level and metadata-level structural comparison
+
+This document presents a creator-led structural comparison between the CS-NRRM™ continuity-preserved structural observation approach and the publicly documented organization of an independently created longitudinal dataset.
+
+The purpose is to examine whether existing longitudinal relationships described in an external source can be conceptually represented using CS-NRRM™ structural observation principles.
+
+The original dataset files, complete CSV metadata, and source-level longitudinal records were not downloaded or processed.
+
+This demonstration does not constitute:
+
+- Record-level portability testing
+- Software-based validation of the external dataset
+- Independent scientific validation of CS-NRRM™
+- Institutional endorsement or research collaboration
+- Clinical or medical validation
+
+The University of Queensland, Scientific Data, and the original dataset authors are independent of this CS-NRRM™ demonstration.
+
+---
+
+## 2. External Data Source
+
+This demonstration references the source publication and publicly documented metadata describing an independently created longitudinal skin-image dataset.
+
+**Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025).**
+
 *A longitudinal dataset of tile and corresponding dermoscopic images with metadata for identifying skin cancers.*
 
-**Dataset Publisher:** The University of Queensland  
-**Dataset DOI:** 10.48610/a13deaf
+**Dataset Publisher:** The University of Queensland
 
-**Publication:** Scientific Data, Volume 12, Article 1602 (2025)  
-**Publication DOI:** 10.1038/s41597-025-05880-2
+**Dataset DOI:** https://doi.org/10.48610/a13deaf
+
+**Publication:** Scientific Data, Volume 12, Article 1602 (2025)
+
+**Publication DOI:** https://doi.org/10.1038/s41597-025-05880-2
 
 The source dataset and publication were created independently of CS-NRRM™.
 
 CS-NRRM™ was not involved in the creation, collection, labeling, publication, or validation of the source dataset.
 
-The dataset is referenced here solely as an external public data source for demonstrating structural mapping of longitudinal observations.
+The dataset is referenced solely for publication-level structural comparison.
+
+The medical research objectives of the original dataset are distinct from the non-medical structural observation purpose of CS-NRRM™.
 
 ---
 
-## Source Dataset Structure
+## 3. Source Dataset Structure
 
-The University of Queensland dataset is organized around repeated observations of the same skin lesions across multiple study visits.
+The University of Queensland dataset is organized around repeated observations of skin lesions across multiple study visits.
 
-According to the source publication, the dataset includes:
+The source publication describes longitudinal structures involving:
 
-- participant identifiers
-- lesion identifiers
-- repeated visit identifiers
-- dermoscopic image identifiers
-- tile image identifiers
-- anatomical location metadata
-- capture-device information
-- repeated longitudinal observations across 2 to 7 timepoints
-- linked metadata tables connecting images and observation context
+- Participant identifiers
+- Lesion identifiers
+- Repeated visit identifiers
+- Dermoscopic image identifiers
+- Tile image identifiers
+- Anatomical location metadata
+- Capture-device information
+- Longitudinal observations across multiple timepoints
+- Metadata relationships connecting images and observation context
 
-The source dataset already contains longitudinal relationships. CS-NRRM™ does not claim to create or discover those relationships.
+The source dataset already contains longitudinal relationships.
 
-The purpose of this demonstration is to test whether those existing longitudinal relationships can be represented within the CS-NRRM™ continuity-preserved structural observation approach.
+CS-NRRM™ does not claim to create, discover, or independently verify those relationships.
+
+The purpose of this demonstration is to examine how the documented source relationships correspond to CS-NRRM™ structural observation principles.
 
 ---
 
-## CS-NRRM™ Structural Mapping
+## 4. CS-NRRM™ Structural Mapping
 
-The source dataset elements are mapped to CS-NRRM™ structural elements as follows:
+The following table presents a conceptual correspondence between documented source elements and CS-NRRM™ structural elements.
 
-| UQ Source Element | CS-NRRM™ Structural Element | Structural Role |
+| UQ Source Element | CS-NRRM™ Structural Element | Intended Structural Role |
 |---|---|---|
-| Participant ID | Subject Reference | Preserves identity of the observation subject |
-| Lesion ID | Observation Target | Preserves continuity of the same observed target across time |
-| Visit ID | Timepoint | Represents the temporal position of each observation |
-| Dermoscopic Image ID | Observation Reference | Links a specific observation artifact to a timepoint |
-| Tile Image ID | Observation Reference | Preserves corresponding visual context at another imaging scale |
-| Anatomical Location | Observation Context | Preserves spatial/anatomical context |
-| Capture Device / Camera | Capture Context | Preserves acquisition context |
-| Repeated Visits | Chronology | Preserves original temporal ordering |
-| Same Lesion Across Visits | Continuity Relationship | Connects repeated observations of the same target |
-| Dataset DOI / Publication DOI | Provenance | Preserves external source attribution |
-| Diagnostic / Clinical Metadata | Source Metadata | Retained as source information without CS-NRRM™ medical interpretation |
-| CS-NRRM™ Boundary Rules | Interpretation Boundary | Prevents diagnosis, treatment, causal, or predictive interpretation |
+| Participant ID | Subject Reference | Retain the documented observation subject reference |
+| Lesion ID | Observation Target | Represent continuity of the documented observation target |
+| Visit ID | Timepoint | Represent the documented temporal position |
+| Dermoscopic Image ID | Observation Reference | Associate an observation artifact with its documented timepoint |
+| Tile Image ID | Observation Reference | Represent corresponding visual context |
+| Anatomical Location | Observation Context | Retain documented spatial and anatomical context |
+| Capture Device / Camera | Capture Context | Retain documented acquisition context |
+| Repeated Visits | Chronology | Represent the original documented temporal ordering |
+| Same Lesion Across Visits | Continuity Relationship | Represent repeated observations of the same documented target |
+| Dataset DOI / Publication DOI | Provenance | Preserve external source attribution |
+| Diagnostic / Clinical Metadata | Source Metadata | Retain source information without CS-NRRM™ medical interpretation |
+| CS-NRRM™ Boundary Rules | Interpretation Boundary | Define exclusions involving diagnosis, treatment, prediction, and causal interpretation |
+
+This table documents a proposed structural correspondence.
+
+It is not an executed transformation of the original source records.
+
+Actual field-level mapping, identifier validation, relationship integrity, and information preservation require direct source-record processing.
 
 ---
 
-## Structural Flow
+## 5. Conceptual Structural Flow
 
-**External UQ Longitudinal Dataset**
+**Published UQ Longitudinal Dataset Documentation**
 
-↓  
+↓
 
 **Participant → Lesion → Visit → Image / Metadata**
 
 ↓
 
-**CS-NRRM™ Structural Mapping**
+**CS-NRRM™ Conceptual Structural Mapping**
 
 ↓
 
@@ -92,186 +127,391 @@ The source dataset elements are mapped to CS-NRRM™ structural elements as foll
 
 ↓
 
-**Continuity-Preserved Machine-Readable Representation**
+**Proposed Continuity-Preserved Machine-Readable Representation**
+
+This flow describes the conceptual mapping architecture.
+
+It does not represent a completed software pipeline or an externally validated machine-readable output.
 
 ---
 
-## Mapping Principle
+## 6. Mapping Principles
 
-CS-NRRM™ does not alter the original chronological order or source identity of the UQ dataset.
+The proposed CS-NRRM™ structural mapping is designed to retain:
 
-The mapping preserves:
+- Original source identity
+- Source provenance
+- Participant-level references
+- Observation-target relationships
+- Visit-level chronology
+- Observation context
+- Capture context
+- Original source metadata
+- Available temporal precision
+- Explicit non-medical interpretation boundaries
 
-- source provenance
-- participant-level reference
-- lesion-level continuity
-- visit-level chronology
-- observation context
-- capture context
-- original source metadata
-- explicit non-medical interpretation boundaries
+Missing temporal information must not be artificially completed.
 
-This demonstration is intended to test structural portability of the CS-NRRM™ approach to independently created longitudinal data.
+Nominal study visit intervals must not be treated as exact individual observation dates unless supported by the original source records.
 
-It does not test clinical validity, diagnostic performance, treatment outcomes, or predictive accuracy.
+No unsupported participant identifiers, observation dates, elapsed intervals, or source relationships should be invented.
+
+This publication-level demonstration does not establish that these properties have been preserved through an executed source-record transformation.
 
 ---
 
-## External Longitudinal Sequence Demonstration
+## 7. External Longitudinal Sequence Demonstration
 
-The source publication provides representative examples of the same skin lesion observed repeatedly across multiple study visits.
+Figure 3 of the Scientific Data publication describes longitudinal image availability across a study visit structure extending from baseline through 36 months.
 
-Figure 3 of the Scientific Data publication presents longitudinal examples using the following visit structure:
+The published visit structure includes:
 
-**Visit 1 — Baseline**  
-↓  
-**Visit 2 — 6 months**  
-↓  
-**Visit 3 — 12 months**  
-↓  
-**Visit 4 — 18 months**  
-↓  
-**Visit 5 — 24 months**  
-↓  
-**Visit 6 — 30 months**  
-↓  
+**Visit 1 — Baseline**
+
+↓
+
+**Visit 2 — 6 months**
+
+↓
+
+**Visit 3 — 12 months**
+
+↓
+
+**Visit 4 — 18 months**
+
+↓
+
+**Visit 5 — 24 months**
+
+↓
+
+**Visit 6 — 30 months**
+
+↓
+
 **Visit 7 — 36 months**
 
-The figure includes corresponding dermoscopic and tile-image observations across these repeated timepoints for representative lesions.
+These are documented study visit positions.
+
+The seven-position structure does not imply that every participant or lesion has observations at every visit.
+
+Actual observation availability and temporal precision must be established from the corresponding source records.
 
 Source figure:
 
-**Scientific Data — Figure 3**  
-https://www.nature.com/articles/s41597-025-05880-2/figures/3
+[Scientific Data — Figure 3](https://www.nature.com/articles/s41597-025-05880-2/figures/3)
 
 ---
 
-## CS-NRRM™ Representation of the Sequence
+## 8. Proposed CS-NRRM™ Representation of the Sequence
 
-For this demonstration, the published longitudinal sequence is treated as an externally created observation sequence.
+The published visit structure can be conceptually represented as follows:
 
-CS-NRRM™ represents the sequence structurally as:
-
-| Structural Element | External Sequence Representation |
+| Structural Element | Proposed External Sequence Representation |
 |---|---|
-| Observation Target | Same lesion across repeated visits |
+| Observation Target | Documented lesion identity across available visits |
 | Timepoint 1 | Baseline |
-| Timepoint 2 | 6 months |
-| Timepoint 3 | 12 months |
-| Timepoint 4 | 18 months |
-| Timepoint 5 | 24 months |
-| Timepoint 6 | 30 months |
-| Timepoint 7 | 36 months |
-| Chronology | Original visit order preserved |
-| Continuity | Same observation target maintained across time |
-| Observation Context | Repeated skin-lesion observation |
+| Timepoint 2 | Nominal 6-month visit |
+| Timepoint 3 | Nominal 12-month visit |
+| Timepoint 4 | Nominal 18-month visit |
+| Timepoint 5 | Nominal 24-month visit |
+| Timepoint 6 | Nominal 30-month visit |
+| Timepoint 7 | Nominal 36-month visit |
+| Chronology | Documented visit ordering |
+| Continuity | Repeated observation of the same documented target |
+| Observation Context | Longitudinal skin-lesion observation |
 | Imaging Context | Dermoscopic and tile-image representations |
-| Provenance | University of Queensland dataset and Scientific Data publication |
-| Interpretation Boundary | Structural representation only; no diagnostic or predictive interpretation |
+| Temporal Uncertainty | Actual observation dates and intervals remain unverified |
+| Provenance | UQ dataset and associated Scientific Data publication |
+| Interpretation Boundary | Non-medical structural representation only |
+
+This representation is based on published documentation.
+
+It is not a reconstructed individual lesion timeline derived from the original source records.
 
 ---
 
-## What This Demonstration Shows
+## 9. Relationship to the CS-NRRM™ Public Observation Dataset
 
-This external-data demonstration shows that the CS-NRRM™ structural observation approach can represent a longitudinal sequence that:
+CS-NRRM™ currently provides a separate public representative observation dataset derived from its original personal longitudinal archive.
 
-- was not created by the founder of CS-NRRM™
-- was independently collected and published by an external research group
-- contains repeated observations of the same target
-- contains explicit temporal ordering
-- preserves longitudinal continuity across multiple timepoints
-- can be mapped while retaining source provenance and observation context
+**CS-NRRM™ Public Observation Sample (585 Records)**
 
-The demonstration therefore provides evidence of **structural portability to an independently created longitudinal dataset**.
+The public sample includes:
+
+- 585 unique observation-level records
+- 34 records with year-only dates
+- Original available date precision
+- Explicit observation sequence
+- Previous and next observation identifiers
+- Machine-readable CSV metadata
+
+Public resources:
+
+- [CS-NRRM™ Representative CSV](./representative_observation_sample.csv)
+- [Zenodo Public Observation Sample](https://doi.org/10.5281/zenodo.24771995)
+- [Hugging Face Public Observation Sample](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+- [Machine-Readable Dataset Metadata](./dataset.jsonld)
+
+The CS-NRRM™ public representative sample and the University of Queensland dataset are separate data resources with different origins, structures, observation subjects, and research purposes.
+
+No UQ source records are included in the CS-NRRM™ 585-record public sample.
 
 ---
 
-## What This Demonstration Does Not Show
+## 10. Relationship to CS-NRRM™ Validator v2.2
+
+CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
+
+The documented public implementation supports checks involving:
+
+- Observation identifiers and sequence order
+- Previous and next observation relationships
+- Definite chronological inversions
+- Temporal ambiguity
+- Overlapping temporal intervals
+- Required CSV fields
+- Selected record metadata
+
+Developer-executed validation of the CS-NRRM™ public representative sample reported 585 records and zero structural validation issues under the implemented rules.
+
+However:
+
+**CS-NRRM™ Validator v2.2 has not been executed on the original UQ source records as part of this demonstration.**
+
+The validation results of the CS-NRRM™ public sample must not be transferred to the UQ dataset.
+
+The current validator uses a defined representative CSV structure. Application to external datasets may require an appropriate mapping layer, schema adaptation, and additional validation rules.
+
+Technical references:
+
+- [Validator v2.2 Documentation](./validator/v2.2/README.md)
+- [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)
+- [Controlled Comparison Demonstration](./validator/v2.2/comparison-demo-v1)
+- [Evaluator Brief](./EVALUATOR-BRIEF.md)
+
+---
+
+## 11. What This Demonstration Shows
+
+This demonstration documents a conceptual correspondence between CS-NRRM™ structural observation principles and published longitudinal data relationships that:
+
+- Were created independently of CS-NRRM™
+- Were documented by an external research group
+- Include repeated observations of documented targets
+- Include temporal ordering and observation relationships
+- Include contextual information
+- Include independently identifiable source attribution
+
+The documented correspondence provides initial publication-level evidence of structural compatibility.
+
+It identifies a possible direction for subsequent source-record-level implementation and external dataset evaluation.
+
+It does not establish demonstrated record-level portability.
+
+---
+
+## 12. What This Demonstration Does Not Show
 
 This demonstration does not establish:
 
-- independent validation of CS-NRRM™
-- endorsement of CS-NRRM™ by the University of Queensland or the original authors
-- clinical validity
-- diagnostic accuracy
-- treatment-effect evaluation
-- causal interpretation
-- predictive performance
-- population-level generalization
-- large-scale software scalability
-- operational API or production infrastructure
+- Independent validation of CS-NRRM™
+- Endorsement by the University of Queensland or the original authors
+- Successful processing of original UQ source records
+- Record-level structural portability
+- Completeness or integrity of an executed data transformation
+- Clinical validity
+- Diagnostic accuracy
+- Treatment-effect evaluation
+- Causal interpretation
+- Predictive performance
+- Population-level generalization
+- General technical superiority
+- Large-scale software scalability
+- Operational API or production infrastructure
+- Commercial value
 
-The demonstration is limited to structural mapping of an externally created longitudinal observation sequence.
+The demonstration remains limited to publication-level structural mapping.
 
 ---
 
-## Source Attribution and Independence
+## 13. Source Attribution and Independence
 
 ### Source Dataset
 
-Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025).  
+Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025).
+
 *A longitudinal dataset of tile and corresponding dermoscopic images with metadata for identifying skin cancers.*
 
-**Publisher:** The University of Queensland  
-**Dataset DOI:** https://doi.org/10.48610/a13deaf
+**Publisher:** The University of Queensland
 
-The source dataset is publicly documented as an independently created longitudinal skin-image dataset.
+**Dataset DOI:**
 
----
+https://doi.org/10.48610/a13deaf
 
 ### Source Publication
 
-Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025).  
+Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025).
+
 *A longitudinal dataset of tile and corresponding dermoscopic images with metadata for identifying skin cancers.*
 
-**Scientific Data, 12, 1602 (2025)**  
-**Publication DOI:** https://doi.org/10.1038/s41597-025-05880-2
+**Scientific Data, 12, 1602 (2025)**
 
-**Figure 3:**  
+**Publication DOI:**
+
+https://doi.org/10.1038/s41597-025-05880-2
+
+**Figure 3:**
+
 https://www.nature.com/articles/s41597-025-05880-2/figures/3
 
----
-
-## Attribution and Re-use
-
-The University of Queensland dataset is identified by its source record as Open Access with permitted re-use subject to acknowledgement of the original dataset.
-
-Any use of source dataset materials must follow the terms specified by the original data provider.
-
-This CS-NRRM™ document does not redistribute the original dataset or claim ownership of the source images, metadata, labels, or research findings.
-
-The original dataset remains the work of its respective creators and publisher.
+The original dataset and research publication remain the work of their respective creators and publisher.
 
 ---
 
-## Independence Statement
+## 14. Attribution, Licensing, and Re-use
 
-The University of Queensland, Scientific Data, and the original authors are not affiliated with CS-NRRM™ through this demonstration.
+Any future use of original UQ dataset materials must comply with the applicable terms specified by the original data provider.
 
-They did not create, validate, endorse, review, or approve the CS-NRRM™ framework or this structural mapping.
+The licensing terms governing the source dataset and the associated publication must be examined separately where applicable.
 
-CS-NRRM™ is applied here independently by Changhun Shin solely as a structural mapping demonstration using publicly documented external longitudinal data.
+This CS-NRRM™ document does not redistribute the original dataset, source images, metadata files, labels, or research findings.
 
----
+CS-NRRM™ does not claim ownership of the original source materials.
 
-## Demonstration Status
+Public accessibility does not imply unrestricted use or authorization to create derivative materials.
 
-**Current Status:** External Public Dataset Structural Mapping Demonstration
-
-**Evidence Level:** Publication-level structural mapping
-
-This demonstration is based on longitudinal structures and representative sequences explicitly documented in the source publication.
-
-It does not yet constitute a record-level implementation using the complete source CSV metadata or original dataset files.
-
-A future record-level implementation may be conducted if the source metadata and corresponding longitudinal records are directly processed within the CS-NRRM™ structure.
+All future research must respect source attribution, applicable licensing terms, privacy requirements, research ethics, and intellectual property.
 
 ---
 
-## Conclusion
+## 15. Independence Statement
 
-This demonstration provides a documented example of applying the CS-NRRM™ continuity-preserved structural observation approach to a longitudinal dataset created independently of CS-NRRM™.
+The University of Queensland, Scientific Data, and the original dataset authors are not affiliated with CS-NRRM™ through this demonstration.
 
-The demonstration supports the portability of the structural representation beyond the founder's original longitudinal archive while remaining limited to structural mapping.
+No endorsement, institutional approval, independent review, or collaboration is claimed.
 
-It does not establish independent validation, clinical validity, predictive performance, or operational infrastructure deployment.
+The structural mapping was prepared by Changhun Shin using publicly documented external longitudinal data relationships.
+
+The independence of the source dataset must not be confused with independent validation of the CS-NRRM™ framework.
+
+---
+
+## 16. Future Record-Level Evaluation
+
+A future source-record-level evaluation may be conducted subject to the applicable dataset access conditions, licensing terms, and research requirements.
+
+A proposed evaluation would include:
+
+1. Confirm applicable source-data usage terms.
+2. Obtain the relevant original metadata and data documentation.
+3. Inventory the documented source fields and identifiers.
+4. Examine participant, observation-target, visit, and image relationships.
+5. Define a traceable structural mapping specification.
+6. Preserve original temporal precision and missing information.
+7. Develop or adapt an appropriate structural validation layer.
+8. Execute validation on the mapped records.
+9. Compare mapped records against their original source relationships.
+10. Document errors, ambiguities, information loss, and limitations.
+11. Preserve source provenance and reproducible execution evidence.
+12. Seek independent technical evaluation where possible.
+
+These are proposed research steps.
+
+They have not been completed as part of the current publication-level demonstration.
+
+### Potential Evaluation Questions
+
+- Can source chronology be retained without unsupported date imputation?
+- Can repeated observation-target relationships be preserved?
+- Can contextual metadata remain traceable to the original source?
+- Can temporal ambiguity be represented without being incorrectly classified as an ordering error?
+- What structural adaptations are required for external datasets?
+- What additional validation rules are necessary?
+- How does the approach compare with existing data-engineering methods?
+
+---
+
+## 17. Research and Technical Collaboration
+
+CS-NRRM™ remains an early-stage research and technical development project.
+
+Independent evaluation and direct external dataset testing are important directions for further research.
+
+Potential collaboration areas include:
+
+- Longitudinal data engineering
+- External dataset structural mapping
+- Temporal uncertainty preservation
+- Source provenance and data integrity
+- Schema interoperability
+- Independent structural validation
+- Comparative benchmarking
+- Secure data-processing pipelines
+
+No research partnership with the University of Queensland or the original authors is implied.
+
+Official research and technical partnership inquiries:
+
+https://www.cs-nrrm.com/contact
+
+---
+
+## 18. Demonstration Status Summary
+
+| Evaluation Dimension | Current Status |
+|---|---|
+| External source publication | Referenced |
+| External dataset DOI | Documented |
+| Publication-level structural mapping | Documented |
+| Representative visit structure | Conceptually mapped |
+| Original UQ dataset files | Not processed |
+| Complete source CSV metadata | Not processed |
+| Record-level transformation | Not performed |
+| Validator execution on UQ records | Not performed |
+| Record-level portability | Not established |
+| Independent validation | Not established |
+| Clinical validation | Outside scope |
+| Institutional endorsement | Not claimed |
+| Future record-level evaluation | Proposed |
+
+---
+
+## 19. Conclusion
+
+This demonstration provides a documented example of conceptual structural mapping between the CS-NRRM™ continuity-preserved structural observation approach and the published organization of an independently created longitudinal dataset.
+
+The mapping identifies initial publication-level structural compatibility involving chronology, continuity, observation context, and source provenance.
+
+It provides a foundation for investigating whether the CS-NRRM™ structural approach can be implemented in separately documented longitudinal data environments.
+
+However, record-level portability, source-data integrity after transformation, independent validation, and broader practical applicability remain unestablished.
+
+Further source-record processing, technical evaluation, and collaborative research are required.
+
+---
+
+## Boundary Statement
+
+CS-NRRM™ is a non-medical, non-clinical structural observation framework.
+
+It does not provide diagnosis, treatment, prescription, medical advice, prediction, causal inference, clinical interpretation, or outcome evaluation.
+
+The original personal archive and the independently created UQ dataset must remain distinct.
+
+No findings, recovery patterns, medical conclusions, or outcomes may be transferred between them.
+
+The Official Declaration remains the authoritative source defining CS-NRRM™ and its interpretation boundaries.
+
+https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english
+
+---
+
+**AI understands results. CS-NRRM™ observes time.**
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+https://www.cs-nrrm.com
