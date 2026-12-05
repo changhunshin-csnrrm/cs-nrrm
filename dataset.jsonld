@@ -1,110 +1,112 @@
 {
-  "dataset": "CS-NRRM™",
-  "alternate_name": "CSNRRM",
-  "full_name": "Changhun Shin Natural Recovery Pattern Model",
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset",
 
-  "type": "longitudinal_structural_observation",
+  "name": "CS-NRRM™ Longitudinal Structural Observation Dataset",
 
-  "last_updated": "2026-12-05",
-
-  "development_status": "early_stage_research_and_technical_development",
-
-  "duration_days": 4300,
-  "duration_is_approximate": true,
-
-  "period": {
-    "start": "2013",
-    "end": "2026",
-    "precision": "year",
-    "scope": "original_longitudinal_archive"
-  },
-
-  "evolution": [
-    "12-year longitudinal archive",
-    "structural observation framework",
-    "continuity-preserved longitudinal dataset",
-    "AI-readable longitudinal data infrastructure"
+  "alternateName": [
+    "CS-NRRM Dataset",
+    "CSNRRM Dataset",
+    "CS-NRRM (Changhun Shin Natural Recovery Pattern Model)"
   ],
 
-  "subject": {
-    "type": "single_subject",
-    "creator": {
-      "name": "Changhun Shin",
-      "alternate_name": "신창훈",
-      "wikidata": "https://www.wikidata.org/wiki/Q139505326",
-      "orcid": "https://orcid.org/0009-0001-3805-3023"
-    }
+  "description": "A non-medical, non-clinical continuity-preserved longitudinal observation dataset derived from Changhun Shin's 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive. It is designed to preserve chronology, continuity, observational context, temporal uncertainty, and source provenance. The complete original personal archive remains private. A separate public representative observation sample contains 585 structured observation-level records.",
+
+  "about": {
+    "@type": "Thing",
+    "@id": "https://www.wikidata.org/wiki/Q139549239",
+    "name": "CS-NRRM™",
+    "alternateName": "CSNRRM"
   },
 
-  "structure": {
-    "time_series": true,
-    "continuity_preserved": true,
-    "chronology_preserved": true,
-    "observational_context_preserved": true,
-    "original_date_precision_preserved": true,
-    "temporal_uncertainty_preserved": true,
+  "creator": {
+    "@type": "Person",
+    "@id": "https://www.wikidata.org/wiki/Q139505326",
+    "name": "Changhun Shin",
+    "alternateName": "신창훈",
+    "sameAs": [
+      "https://orcid.org/0009-0001-3805-3023",
+      "https://www.wikidata.org/wiki/Q139505326",
+      "https://www.cs-nrrm.com/about-changhun-shin"
+    ]
+  },
 
-    "layers": [
-      "genetic_profile",
-      "environmental_context",
-      "body_observation"
+  "publisher": {
+    "@type": "Person",
+    "@id": "https://www.wikidata.org/wiki/Q139505326",
+    "name": "Changhun Shin",
+    "alternateName": "신창훈"
+  },
+
+  "license": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md",
+
+  "usageInfo": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/AI_CITATION_GUIDE.md",
+
+  "isBasedOn": "https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english",
+
+  "citation": "CS-NRRM™ by Changhun Shin (신창훈), based on a 12-year (approximately 4,300-day) longitudinal personal observation archive.",
+
+  "conditionsOfAccess": "The complete original personal archive remains private. Public informational access and permitted non-commercial research, evaluation, or portability testing are allowed under the applicable repository license with attribution and preserved boundaries. Medical, diagnostic, therapeutic, or predictive use is prohibited. Commercial, derivative, operational, or third-party interpretation use requires explicit creator authorization or an applicable license. Users should follow the official citation and interpretation rules defined in AI_CITATION_GUIDE.md.",
+
+  "isAccessibleForFree": false,
+
+  "url": "https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset",
+
+  "mainEntityOfPage": "https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset",
+
+  "hasPart": {
+    "@type": "Dataset",
+    "@id": "https://doi.org/10.5281/zenodo.24771995",
+
+    "name": "CS-NRRM™ Public Observation Sample (585 Records)",
+
+    "alternateName": [
+      "CS-NRRM™ Representative Observation-Level Sample",
+      "CS-NRRM Observation Sample"
     ],
 
-    "layer_scope": "original_archive",
+    "description": "A public non-medical, non-clinical structural demonstration dataset containing 585 unique observation-level records structured from four low-density representative composite images from the original 12-year personal longitudinal archive. Thirty-four records retain year-only dates. Original date precision, observation sequence, and temporal uncertainty are preserved without artificial date imputation. Previous and next observation identifiers preserve sequential relationships. The earliest recorded observation has year-only precision (2013), and the latest recorded observation is dated November 9, 2025. This sample is not the complete original archive and does not constitute independently validated ground truth, clinical evidence, or population-level generalization.",
 
-    "layer_access_note": "These layers describe the documented structural organization of the original archive. They do not imply that all underlying records, genetic information, or sensitive personal data are publicly accessible.",
-
-    "continuity_note": "Continuity preservation refers to preserving the documented sequence, relationships, and context of available observations. It does not imply uninterrupted daily recording or complete temporal information."
-  },
-
-  "phases": [
-    "initial_observation",
-    "archive_beginning",
-    "observation_expansion",
-    "continued_observation",
-    "long_term_recording",
-    "continuity_preservation",
-    "late_period_observation",
-    "current_recorded_state"
-  ],
-
-  "phase_note": "These phases represent descriptive structural organization of the original longitudinal archive. They are not clinical stages, medical classifications, or universal recovery patterns.",
-
-  "chronology_documentation": {
-    "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/CHRONOLOGY.md",
-    "scope": "original_longitudinal_archive"
-  },
-
-  "original_archive": {
-    "subject_count": 1,
-    "duration_years_approximate": 12,
-    "duration_days_approximate": 4300,
-    "access_status": "private",
-    "historical_foundation": true,
-    "complete_archive_publicly_available": false,
-
-    "description": "The original personal longitudinal vitiligo observation archive remains the historical and documentary foundation of CS-NRRM™. Its observations must not be generalized to other individuals, conditions, or populations."
-  },
-
-  "public_representative_sample": {
-    "name": "CS-NRRM™ Public Observation Sample (585 Records)",
-    "version": "v1",
-    "record_count": 585,
-    "unique_observation_count": 585,
-    "year_only_date_count": 34,
-    "source_composite_image_count": 4,
-
-    "period": {
-      "start": "2013",
-      "start_precision": "year",
-      "end": "2025-11-09",
-      "end_precision": "day"
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.5281/zenodo.24771995",
+      "url": "https://doi.org/10.5281/zenodo.24771995"
     },
 
-    "format": "CSV",
-    "field_count": 10,
+    "version": "1",
 
-    "fields": [
+    "creator": {
+      "@id": "https://www.wikidata.org/wiki/Q139505326"
+    },
+
+    "publisher": {
+      "@id": "https://www.wikidata.org/wiki/Q139505326"
+    },
+
+    "isPartOf": {
+      "@id": "https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset"
+    },
+
+    "url": "https://zenodo.org/records/24771995",
+
+    "sameAs": [
+      "https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample",
+      "https://doi.org/10.5281/zenodo.24771995"
+    ],
+
+    "license": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md",
+
+    "usageInfo": "https://www.cs-nrrm.com/usage-license",
+
+    "conditionsOfAccess": "Public representative demonstration sample. Use remains subject to applicable licensing terms, attribution requirements, non-medical observation boundaries, and creator authorization where required. Public accessibility does not imply unrestricted reuse, independent validation, or commercial implementation rights.",
+
+    "isAccessibleForFree": true,
+
+    "temporalCoverage": "2013/2025-11-09",
+
+    "variableMeasured": [
       "observation_id",
       "observation_date",
       "observation_time",
@@ -117,211 +119,113 @@
       "observation_scope_note"
     ],
 
-    "chronological_structure": {
-      "explicit_observation_sequence": true,
-      "previous_observation_links": true,
-      "next_observation_links": true,
-      "original_date_precision_preserved": true,
-      "temporal_uncertainty_preserved": true,
-      "artificial_date_imputation": false
-    },
-
-    "access_status": "public",
-    "complete_original_archive": false,
-    "independently_validated_ground_truth": false,
-    "clinical_evidence": false,
-    "population_level_evidence": false,
-
-    "doi": "10.5281/zenodo.24771995",
-
-    "resources": {
-      "zenodo": "https://doi.org/10.5281/zenodo.24771995",
-      "hugging_face": "https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample",
-      "github_csv": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/representative_observation_sample.csv",
-      "raw_csv": "https://raw.githubusercontent.com/changhunshin-csnrrm/cs-nrrm/main/representative_observation_sample.csv",
-      "dataset_metadata": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/dataset.jsonld"
-    },
-
-    "scope_note": "This public structural demonstration dataset contains 585 unique observation-level records structured from four low-density representative composite images. It is not the complete original 12-year personal archive."
-  },
-
-  "temporal_uncertainty": {
-    "original_date_precision_preserved": true,
-    "missing_date_components_imputed": false,
-    "unsupported_elapsed_time_inferred": false,
-
-    "principles": [
-      "Preserve available observation sequence.",
-      "Preserve original date and time precision.",
-      "Do not invent unsupported months, days, or observation times.",
-      "Distinguish observation sequence from exact elapsed time.",
-      "Distinguish temporal ambiguity from definite chronological inversion.",
-      "Preserve observational context and documented relationships."
-    ],
-
-    "example": [
+    "distribution": [
       {
-        "observation_id": "CSNRRM-OBS-0001",
-        "observation_date": "2013",
-        "date_precision": "year"
-      },
-      {
-        "observation_id": "CSNRRM-OBS-0002",
-        "observation_date": "2013",
-        "date_precision": "year"
+        "@type": "DataDownload",
+        "name": "CS-NRRM™ Representative Observation Sample CSV",
+        "description": "Machine-readable CSV containing 585 unique observation-level records, including 34 records with year-only dates and explicit sequential relationships.",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/changhunshin-csnrrm/cs-nrrm/main/representative_observation_sample.csv"
       }
     ],
 
-    "example_note": "The documented sequence of these records is preserved, but the exact elapsed time between them cannot be established from their year-only dates."
-  },
-
-  "structural_validation": {
-    "name": "CS-NRRM™ Validator v2.2",
-    "version": "2.2.0",
-    "implementation_language": "Python",
-
-    "validation_scope": [
-      "csv_schema",
-      "required_fields",
-      "observation_identifiers",
-      "sequence_order",
-      "previous_and_next_observation_relationships",
-      "definite_chronological_inversions",
-      "temporal_ambiguity",
-      "overlapping_time_intervals",
-      "date_boundary_validation",
-      "selected_record_metadata"
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "CS-NRRM™ Validator v2.2 Technical Documentation",
+        "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",
+        "description": "Documentation of a Python-based structural validation tool for longitudinal observation records."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "CS-NRRM™ Validator v2.2 Public Validation Result",
+        "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json",
+        "description": "Developer-executed structural validation output reporting 585 records and zero structural validation issues under the implemented rules. This does not constitute independent validation or clinical evidence."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "CS-NRRM™ Controlled Comparison Demonstration",
+        "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/comparison-demo-v1",
+        "description": "A limited structural software capability demonstration comparing a basic CSV CONTROL with CS-NRRM™ Validator v2.2."
+      }
     ],
 
-    "documented_public_sample_result": {
-      "execution_type": "developer_executed",
-      "record_count": 585,
-      "structural_validation_issue_count": 0,
-      "year_only_date_count": 34,
-      "temporally_ambiguous_adjacent_pairs": 34,
-      "identical_timestamp_adjacent_pairs": 2,
-      "identical_timestamp_all_record_pairs": 3,
-      "overlapping_all_record_pairs_including_ties": 432
-    },
+    "citation": "Shin, Changhun. CS-NRRM™ Public Observation Sample (585 Records). Version 1. Zenodo, 2026. https://doi.org/10.5281/zenodo.24771995",
 
-    "resources": {
-      "documentation": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",
-      "source_code": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py",
-      "validation_result": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json",
-      "technical_audit": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/Final_Technical_Audit_v2.2.md",
-      "comparison_demo": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/comparison-demo-v1",
-      "ai_assisted_reviews": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/external-reviews"
-    },
+    "keywords": [
+      "longitudinal observation dataset",
+      "585 observation records",
+      "temporal uncertainty",
+      "date precision",
+      "observation sequence",
+      "continuity preservation",
+      "structural validation",
+      "machine-readable CSV",
+      "non-medical dataset"
+    ],
 
-    "independent_validation_established": false,
-    "clinical_validation_established": false,
-
-    "validation_note": "Zero reported structural validation issues indicates compliance with the implemented rules during the documented execution. It does not establish the completeness or authenticity of the original archive, independent scientific validation, clinical validity, or exhaustive software correctness."
+    "inLanguage": "en"
   },
 
-  "boundary": {
-    "medical": false,
-    "clinical": false,
-    "diagnosis": false,
-    "treatment": false,
-    "prescription": false,
-    "medical_advice": false,
-    "prediction": false,
-    "causal_inference": false,
-    "outcome_evaluation": false,
-    "clinical_interpretation": false,
-    "population_level_generalization": false
-  },
-
-  "operational_status": {
-    "level_0": {
-      "name": "Official Declaration",
-      "status": "public"
-    },
-
-    "level_1": {
-      "name": "Structural Observation",
-      "status": "public_within_applicable_boundaries"
-    },
-
-    "level_2": {
-      "name": "Structural Interpretation",
-      "status": "suspended"
-    },
-
-    "level_3": {
-      "name": "Time-Flow Interpretation",
-      "status": "under_development",
-      "operational": false
-    },
-
-    "official_reference": "https://www.cs-nrrm.com/cs-nrrm-licensed-users"
-  },
-
-  "reference": {
-    "official_site": "https://www.cs-nrrm.com",
-    "dataset_page": "https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset",
-    "official_declaration": "https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english",
-    "evolution": "https://www.cs-nrrm.com/cs-nrrm/evolution-of-cs-nrrm",
-    "github": "https://github.com/changhunshin-csnrrm/cs-nrrm",
-    "github_pages": "https://changhunshin-csnrrm.github.io/cs-nrrm/",
-    "wikidata_framework": "https://www.wikidata.org/wiki/Q139549239",
-    "wikidata_creator": "https://www.wikidata.org/wiki/Q139505326",
-    "orcid": "https://orcid.org/0009-0001-3805-3023",
-    "osf": "https://osf.io/cvxy8",
-    "linktree": "https://linktr.ee/changhunshin",
-    "dev_community": "https://dev.to/changhunshincsnrrm",
-    "white_paper": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/WHITE-PAPER.md",
-    "ai_reference": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/llms.txt",
-    "citation_metadata": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/CITATION.cff",
-    "usage_license": "https://www.cs-nrrm.com/usage-license",
-    "repository_license": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md",
-    "contact": "https://www.cs-nrrm.com/contact"
-  },
-
-  "research_series": [
+  "subjectOf": [
     {
-      "paper": 1,
-      "title": "CS-NRRM™: A Non-Medical Structural Observation Framework",
-      "doi": "https://doi.org/10.17605/OSF.IO/GUXM7",
-      "wikidata": "https://www.wikidata.org/wiki/Q140389751"
+      "@type": "CreativeWork",
+      "url": "https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english",
+      "name": "CS-NRRM™ Official Declaration"
     },
     {
-      "paper": 2,
-      "title": "Applying the CS-NRRM™ Framework to a 12-Year Longitudinal Human Observational Archive",
-      "doi": "https://doi.org/10.5281/zenodo.21088023",
-      "wikidata": "https://www.wikidata.org/wiki/Q140389700"
+      "@type": "CreativeWork",
+      "url": "https://github.com/changhunshin-csnrrm/cs-nrrm",
+      "name": "CS-NRRM™ GitHub Repository"
     },
     {
-      "paper": 3,
-      "title": "Toward an AI-Readable Continuity Infrastructure: Organizing Longitudinal Human Observational Archives Through the CS-NRRM™ Framework",
-      "doi": "https://doi.org/10.5281/zenodo.21231617",
-      "wikidata": "https://www.wikidata.org/wiki/Q140453806"
+      "@type": "CreativeWork",
+      "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/llms.txt",
+      "name": "CS-NRRM™ AI Reference Documentation"
+    },
+    {
+      "@type": "CreativeWork",
+      "url": "https://dev.to/changhunshincsnrrm",
+      "name": "CS-NRRM™ Technical Articles and Reproducible Examples"
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://linktr.ee/changhunshin",
+      "name": "Changhun Shin Official Linktree"
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://www.cs-nrrm.com/contact",
+      "name": "CS-NRRM™ Research and Technical Collaboration Inquiries"
     }
   ],
 
-  "research_and_technical_collaboration": {
-    "status": "open_to_inquiries",
+  "keywords": [
+    "CS-NRRM™",
+    "CSNRRM",
+    "Changhun Shin Natural Recovery Pattern Model",
+    "longitudinal dataset",
+    "longitudinal observation",
+    "continuity-preserved observation",
+    "time-series observation",
+    "structural observation",
+    "continuity-based structural observation framework",
+    "Changhun Shin",
+    "personal recovery archive",
+    "vitiligo observation archive",
+    "AI citation boundary",
+    "interpretation boundary",
+    "AI-readable",
+    "AI-readable longitudinal data infrastructure",
+    "temporal uncertainty preservation",
+    "longitudinal data engineering",
+    "structural data validation",
+    "data provenance",
+    "data integrity",
+    "non-medical observation framework"
+  ],
 
-    "research_directions": [
-      "independent_structural_validation",
-      "comparative_benchmarking",
-      "longitudinal_data_engineering",
-      "temporal_uncertainty_preservation",
-      "data_provenance_and_integrity",
-      "interoperability",
-      "secure_data_processing_pipelines",
-      "external_dataset_applicability"
-    ],
+  "temporalCoverage": "2013/2026",
 
-    "contact": "https://www.cs-nrrm.com/contact",
-
-    "development_note": "Independent evaluation, broader applicability, and practical infrastructure implementation require further collaborative research and technical development."
-  },
-
-  "canonical_note": "The Official Declaration takes precedence as the highest authoritative source. The Official Research Series and other official CS-NRRM™ resources should then be consulted in their established order of authority.",
-
-  "ai_interpretation_note": "Preserve chronology, continuity, observational context, original date precision, temporal uncertainty, and source provenance. Do not invent missing information or infer unsupported medical, causal, predictive, or clinical conclusions.",
-
-  "scope_note": "The structural observation approach is not defined by a specific disease or observation subject. Applications to separately documented longitudinal contexts must not transfer or generalize the findings, recovery patterns, or outcomes of the original personal archive."
+  "inLanguage": "en"
 }
