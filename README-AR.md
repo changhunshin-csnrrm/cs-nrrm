@@ -48,8 +48,13 @@
 
 # 🌐 نظرة عامة (Overview)
 
-CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) هو إطار ملاحظة هيكلي غير طبي مبني على الأرشيف الطولي الشخصي لمدة 12 عاماً (حوالي 4300 يوم) لمؤسسه **Changhun Shin**.  
-*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical structural observation framework based on a personal longitudinal archive maintained by its founder, **Changhun Shin**, over **12 years (approx. 4,300 days)**.*
+CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) هو إطار ملاحظة هيكلي غير طبي وغير سريري، طُوّر في الأصل انطلاقاً من الأرشيف الطولي الشخصي لملاحظات البهاق لدى مؤسسه **Changhun Shin (신창훈)** على مدى **12 عاماً (حوالي 4300 يوم)**، ثم تطور إلى مجموعة بيانات طولية مع الحفاظ على الاستمرارية وبنية تحتية للبيانات الطولية قابلة للقراءة بواسطة الذكاء الاصطناعي.
+
+*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical, non-clinical structural observation framework originally developed from its founder Changhun Shin's 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive and has evolved into a continuity-preserved longitudinal dataset and AI-readable longitudinal data infrastructure.*
+
+يظل الأرشيف الشخصي الأصلي الممتد على مدى 12 عاماً الأساس التاريخي لـ CS-NRRM™. ولا يتحدد إطار الملاحظة الهيكلي في حد ذاته بمرض معين أو بموضوع ملاحظة محدد.
+
+*The original 12-year personal archive remains the historical foundation of CS-NRRM™. The structural observation framework itself is not defined by a specific disease or observation subject.*
 
 يهدف CS-NRRM™ إلى تنظيم سجلات الملاحظة طويلة الأجل مع الحفاظ على الاستمرارية، والترتيب الزمني، والسياق، والبيانات الوصفية بتنسيق يمكن أن تقرأه أنظمة الذكاء الاصطناعي.  
 *CS-NRRM™ aims to organize long-term observation records to preserve continuity, chronology, context, and metadata in a format readable by AI systems.*
@@ -135,6 +140,50 @@ Chronology over disconnected events.
 
 ---
 
+# 📊 عينة الملاحظة التمثيلية العامة (Public Observation Sample)
+
+تتضمن عينة الملاحظة التمثيلية العامة لـ CS-NRRM™ عدد 585 سجلاً منظماً على مستوى الملاحظة، استُخلصت من أربع صور مركبة تمثيلية ذات كثافة ملاحظات منخفضة من الأرشيف الطولي الشخصي الأصلي الممتد على مدى 12 عاماً.
+
+*The public representative observation sample of CS-NRRM™ contains 585 observation-level records structured from four low-density representative composite images from the original 12-year personal longitudinal archive.*
+
+## البنية الرئيسية للبيانات (Sample Structure)
+
+- **585 سجلاً فريداً على مستوى الملاحظة** / *585 unique observation-level records*
+- **34 سجلاً تحتفظ بتواريخ محددة بالسنة فقط** / *34 records retain year-only dates*
+- الحفاظ على دقة التواريخ الأصلية وعدم اليقين الزمني دون استكمال اصطناعي للتواريخ المفقودة / *Original date precision and temporal uncertainty preserved without artificial date imputation*
+- معرفات الملاحظات مرتبة ترتيباً زمنياً / *Chronologically ordered observation IDs*
+- ترتيب صريح للملاحظات (`sequence_order`) / *Explicit observation sequence*
+- معرف الملاحظة السابقة (`previous_observation_id`) / *Previous observation identifier*
+- معرف الملاحظة التالية (`next_observation_id`) / *Next observation identifier*
+- تنسيق CSV قابل للقراءة آلياً / *Machine-readable CSV format*
+
+## التحقق الهيكلي والموارد التقنية العامة (Structural Validation & Technical Resources)
+
+تدعم أداة CS-NRRM™ Validator v2.2 التحقق الهيكلي من سجلات الملاحظة الطولية، بما في ذلك الاتساق الزمني واستمرارية الملاحظات والعلاقات بين السجلات وعدم اليقين الزمني.
+
+*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+
+- [GitHub — ملف CSV لعينة الملاحظة التمثيلية / Representative Observation CSV](./representative_observation_sample.csv)
+- [Hugging Face — عينة الملاحظة العامة (585 سجلاً)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+- [Zenodo — المعرف الرقمي لمجموعة البيانات العامة / Public Dataset DOI](https://doi.org/10.5281/zenodo.24771995)
+- [DEV Community — مقالات تقنية وأمثلة قابلة لإعادة الإنتاج / Technical Articles & Reproducible Examples](https://dev.to/changhunshincsnrrm)
+
+**المعرف الرقمي لمجموعة البيانات (Dataset DOI):** 10.5281/zenodo.24771995
+
+هذه العينة العامة مخصصة للعرض الهيكلي التوضيحي، ولا تمثل الأرشيف الطولي الأصلي الكامل الممتد على مدى 12 عاماً.
+
+*This public sample is a structural demonstration sample and does not represent the complete original 12-year longitudinal archive.*
+
+يظل الأرشيف الشخصي الأصلي الكامل خاصاً وغير متاح للعامة.
+
+*The complete original personal archive remains private.*
+
+لا تشكل الموارد العامة والتحقق التقني الذي أجراه المؤسس تحققاً مستقلاً أو دليلاً سريرياً أو تعميماً على مستوى السكان.
+
+*The public resources and creator-led technical validation do not constitute independent validation, clinical evidence, or population-level generalization.*
+
+---
+
 # 🧠 حدود تفسير الذكاء الاصطناعي (AI Interpretation Boundaries)
 
 CS-NRRM™ هو إطار غير طبي تم تطويره لتنظيم ووصف مواد الملاحظة باستخدام هياكل تعتمد على الوقت.  
@@ -160,11 +209,17 @@ CS-NRRM™ **لا يوفر** (CS-NRRM™ **does not provide the following**):
 يقتصر النطاق العام على مستوى **الإعلان الرسمي L0** ومستوى **الملاحظة الهيكلية L1**.  
 *The public scope is restricted to **Official Declaration L0** and **Structural Observation L1** levels.*
 
-التفسير الهيكلي **L2** معلق حالياً.  
-*Dataset **Structural Interpretation L2** is currently suspended.*
+**التفسير الهيكلي L2** معلق حالياً.  
+*Level 2 (Structural Interpretation) is currently suspended.*
 
-لا يُسمح بتفسير التقدم الزمني **L3** إلا بشكل محدود بموجب ترخيص رسمي وبعد مراجعة وموافقة صريحة من المؤسس.  
-*Dataset **Temporal Progression Interpretation L3** is permitted only to a limited extent under an official license and after explicit review and approval by the founder.*
+**تفسير التدفق الزمني L3** قيد التطوير وغير متاح للتشغيل حالياً.  
+*Level 3 (Time-Flow Interpretation) is under development and is not currently operational.*
+
+لا يعني تعريف مستوى أعلى أنه متاح للتشغيل حالياً أو أنه متاح للعامة.  
+*The definition of a higher level does not imply current operational availability or public access.*
+
+يظل التفسير في المستويات الأعلى خاضعاً لسياسات الاستخدام الرسمية وشروط الترخيص المعمول بها وتفويض المؤسس وحالة التشغيل الحالية.  
+*Higher-level interpretation remains subject to official usage policies, applicable licensing terms, creator authorization, and current operational status.*
 
 لمزيد من التفاصيل، يرجى مراجعة **الإعلان الرسمي**، و**سياسة استخدام الذكاء الاصطناعي**، ومستندات الترخيص.  
 *For more details, please check the **Official Declaration**, **AI Usage Policy**, and license documents.*
@@ -259,7 +314,7 @@ Independent Researcher
 مواد ملاحظة هيكلية غير طبية للجلد قائمة على الاستمرارية تضم **126 إطار ملاحظة** سُجلت بين **27 مارس 2026** و**22 يوليو 2026**.  
 *Continuity-based non-medical structural skin observation material with **126 observation images** recorded between **March 27, 2026** and **July 22, 2026**.*
 
-هذه المادة ليست عينة ممتازة مستمدة من أرشيف الـ 12 عاماً، بل هي أرشيف ملاحظة مستمرة إضافي تم إجراؤه بشكل مستقل بعد الأرشيف الطولي الأصلي للتعافي.  
+هذه المادة ليست عينة تمثيلية مستمدة من أرشيف الـ 12 عاماً، بل هي أرشيف ملاحظة مستمرة إضافي تم إجراؤه بشكل مستقل بعد الأرشيف الطولي الأصلي للتعافي.  
 *This material is not a representative sample from the 12-year archive, but an independently conducted additional continuous observation archive created after the initial long-term recovery archive.*
 
 تتضمن الوثائق العامة خط زمني تمثيلي للملاحظة بدلاً من مجموعة الصور الأصلية الكاملة. يظل الأرشيف الكامل غير عام لحماية الخصوصية وسلامة الأرشيف.  
@@ -303,6 +358,54 @@ Independent Researcher
 
 ---
 
+# 🤝 التعاون البحثي والتقني (Research & Technical Collaboration)
+
+## المرحلة التالية من CS-NRRM™ (The Next Chapter of CS-NRRM™)
+
+بدأ CS-NRRM™ كأرشيف شخصي للملاحظة الطولية على مدى 12 عاماً، ثم تطور إلى إطار ملاحظة هيكلي غير طبي، ومجموعة بيانات طولية مع الحفاظ على الاستمرارية، وبنية تحتية للبيانات الطولية قابلة للقراءة بواسطة الذكاء الاصطناعي.
+
+*What began as a 12-year personal longitudinal observation archive has evolved into a non-medical structural observation framework, a continuity-preserved longitudinal dataset, and AI-readable longitudinal data infrastructure.*
+
+تتطلب المرحلة التالية من CS-NRRM™ البحث التعاوني والتطوير التقني.
+
+*The next chapter of CS-NRRM™ requires collaborative research and technical development.*
+
+أرحب بالتعاون مع الباحثين وعلماء البيانات ومتخصصي الذكاء الاصطناعي ومهندسي البرمجيات والمؤسسات البحثية والشركاء في المراحل المبكرة المهتمين بالمجالات التالية:
+
+*I welcome researchers, data scientists, AI specialists, software engineers, research institutions, and early-stage partners interested in the following areas:*
+
+- التحقق الهيكلي المستقل والتقييم المعياري المقارن / *Independent structural validation and comparative benchmarking*
+- علم البيانات الطولية وهندسة البيانات / *Longitudinal data science and data engineering*
+- الذكاء الاصطناعي الجدير بالثقة والحفاظ على عدم اليقين الزمني / *Trustworthy AI and temporal uncertainty preservation*
+- مصدر البيانات وتتبع منشئها وسلامتها وقابلية التشغيل البيني / *Data provenance, integrity, and interoperability*
+- تطوير مسارات آمنة وقابلة للتكرار لمعالجة البيانات / *Secure and repeatable data-processing pipelines*
+- البحث في سجلات الملاحظة الطولية التي ينشئها المرضى أنفسهم / *Patient-generated longitudinal observation research*
+- المشاريع التجريبية المؤسسية وشراكات الاستثمار في المراحل المبكرة / *Institutional pilot projects and early-stage investment partnerships*
+
+لا يزال CS-NRRM™ مشروعاً في مرحلة مبكرة من التطوير.
+
+*CS-NRRM™ remains an early-stage project.*
+
+يتطلب التحقق المستقل، وتوسيع نطاق قابلية التطبيق، والتنفيذ التقني العملي مزيداً من البحث والتطوير.
+
+*Independent validation, broader applicability, and practical technical implementation require further research and development.*
+
+هدفي هو الحفاظ على قيمة التجارب والملاحظات البشرية المتراكمة على مدى فترات طويلة، وإتاحتها للبشر والذكاء الاصطناعي على حد سواء، دون فقدان سياقها الأصلي أو اختلاق المعلومات المفقودة.
+
+*My purpose is to preserve the value of long-term human experiences and observations and make them accessible to both humans and AI without losing their original context or inventing missing information.*
+
+يجب أن يحترم كل تعاون الخصوصية وأخلاقيات البحث والملكية الفكرية وسياسات الترخيص المعمول بها وحدود الملاحظة غير الطبية الخاصة بـ CS-NRRM™.
+
+*All collaboration must respect privacy, research ethics, intellectual property, applicable licensing policies, and the non-medical observational boundaries of CS-NRRM™.*
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+[→ الاستفسارات الرسمية بشأن التعاون البحثي والتقني / Official Research & Technical Partnership Inquiries](https://www.cs-nrrm.com/contact)
+
+---
+
 # 📄 الترخيص القيود والاستخدام (License and Usage Restrictions)
 
 الإطار، والوثائق، والمواد المنظمة، وأصول المعرفة المرتبطة بـ CS-NRRM™ محمية بموجب ترخيص خاص يحدده المؤسس.  
@@ -326,6 +429,4 @@ Independent Researcher
 # 🔍 الكلمات الرئيسية (Keywords)
 
 **CS-NRRM · CSNRRM · Changhun Shin · 신창훈 · AI-readable longitudinal data infrastructure · continuity-based structural observation · longitudinal archive · non-medical framework**
-
-
 
