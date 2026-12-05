@@ -48,8 +48,13 @@ Ceci est le document de référence établissant la définition officielle, la p
 
 # 🌐 Description Générale (Overview)
 
-CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) est un cadre d'observation structurel non médical construit sur l'archive longitudinale personnelle de 12 ans (environ 4 300 jours) de son créateur, **Changhun Shin**.  
-*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical structural observation framework based on a personal longitudinal archive maintained by its founder, **Changhun Shin**, over **12 years (approx. 4,300 days)**.*
+CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) est un cadre d'observation structurelle non médical et non clinique, développé à l'origine à partir de l'archive longitudinale personnelle d'observation du vitiligo de son créateur, **Changhun Shin (신창훈)**, sur **12 ans (environ 4 300 jours)**. Il a évolué vers un jeu de données longitudinales avec préservation de la continuité et une infrastructure de données longitudinales lisible par l'IA.
+
+*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical, non-clinical structural observation framework originally developed from its founder Changhun Shin's 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive and has evolved into a continuity-preserved longitudinal dataset and AI-readable longitudinal data infrastructure.*
+
+L'archive personnelle originale de 12 ans demeure la base historique de CS-NRRM™. Le cadre d'observation structurelle lui-même n'est défini ni par une maladie particulière ni par un sujet d'observation spécifique.
+
+*The original 12-year personal archive remains the historical foundation of CS-NRRM™. The structural observation framework itself is not defined by a specific disease or observation subject.*
 
 CS-NRRM™ a pour objectif d'organiser des dossiers d'observation à long terme en préservant la continuité, l'ordre chronologique, le contexte et les métadonnées dans un format lisible par les systèmes d'IA.  
 *CS-NRRM™ aims to organize long-term observation records to preserve continuity, chronology, context, and metadata in a format readable by AI systems.*
@@ -135,6 +140,50 @@ La structure des données et des métadonnées de ce répertoire a été conçue
 
 ---
 
+# 📊 Échantillon Public Représentatif d'Observation (Public Observation Sample)
+
+L'échantillon public représentatif de CS-NRRM™ contient 585 enregistrements d'observation structurés à partir de quatre images composites représentatives à faible densité d'observation provenant de l'archive longitudinale personnelle originale de 12 ans.
+
+*The public representative observation sample of CS-NRRM™ contains 585 observation-level records structured from four low-density representative composite images from the original 12-year personal longitudinal archive.*
+
+## Structure Principale des Données (Sample Structure)
+
+- **585 enregistrements d'observation uniques** / *585 unique observation-level records*
+- **34 enregistrements conservent des dates limitées à l'année** / *34 records retain year-only dates*
+- Préservation de la précision originale des dates et de l'incertitude temporelle sans imputation artificielle des dates / *Original date precision and temporal uncertainty preserved without artificial date imputation*
+- Identifiants d'observation ordonnés chronologiquement / *Chronologically ordered observation IDs*
+- Séquence explicite des observations (`sequence_order`) / *Explicit observation sequence*
+- Identifiant de l'observation précédente (`previous_observation_id`) / *Previous observation identifier*
+- Identifiant de l'observation suivante (`next_observation_id`) / *Next observation identifier*
+- Format CSV lisible par machine / *Machine-readable CSV format*
+
+## Validation Structurelle et Ressources Techniques Publiques (Structural Validation & Technical Resources)
+
+CS-NRRM™ Validator v2.2 prend en charge la validation structurelle des enregistrements d'observation longitudinale, notamment la cohérence chronologique, la continuité des observations, les relations entre les enregistrements et l'incertitude temporelle.
+
+*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+
+- [GitHub — Fichier CSV de l'échantillon représentatif / Representative Observation CSV](./representative_observation_sample.csv)
+- [Hugging Face — Échantillon public d'observation (585 enregistrements)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+- [Zenodo — DOI du jeu de données public / Public Dataset DOI](https://doi.org/10.5281/zenodo.24771995)
+- [DEV Community — Articles techniques et exemples reproductibles / Technical Articles & Reproducible Examples](https://dev.to/changhunshincsnrrm)
+
+**DOI du jeu de données (Dataset DOI):** 10.5281/zenodo.24771995
+
+Cet échantillon public est destiné à une démonstration structurelle et ne représente pas l'intégralité de l'archive longitudinale originale de 12 ans.
+
+*This public sample is a structural demonstration sample and does not represent the complete original 12-year longitudinal archive.*
+
+L'intégralité de l'archive personnelle originale demeure privée.
+
+*The complete original personal archive remains private.*
+
+Les ressources publiques et la validation technique effectuée par le créateur ne constituent ni une validation indépendante, ni une preuve clinique, ni une généralisation à l'échelle de la population.
+
+*The public resources and creator-led technical validation do not constitute independent validation, clinical evidence, or population-level generalization.*
+
+---
+
 # 🧠 Limites d'Interprétation pour l'IA (AI Interpretation Boundaries)
 
 CS-NRRM™ est un cadre non médical conçu pour organiser et décrire le matériel d'observation à l'aide de structures temporelles.  
@@ -162,10 +211,16 @@ La portée publique est limitée au niveau de la **Déclaration Officielle L0** 
 *The public scope is restricted to **Official Declaration L0** and **Structural Observation L1** levels.*
 
 L'interprétation structurelle **L2** est actuellement suspendue.  
-*Dataset **Structural Interpretation L2** is currently suspended.*
+*Level 2 (Structural Interpretation) is currently suspended.*
 
-L'interprétation de la progression temporelle **L3** n'est permise que de manière limitée sous licence officielle et après révision et approbation explicites du créateur.  
-*Dataset **Temporal Progression Interpretation L3** is permitted only to a limited extent under an official license and after explicit review and approval by the founder.*
+L'interprétation du déroulement temporel **L3** est en cours de développement et n'est actuellement pas opérationnelle.  
+*Level 3 (Time-Flow Interpretation) is under development and is not currently operational.*
+
+La définition d'un niveau supérieur n'implique ni sa disponibilité opérationnelle actuelle ni son accessibilité au public.  
+*The definition of a higher level does not imply current operational availability or public access.*
+
+L'interprétation aux niveaux supérieurs reste soumise aux politiques officielles d'utilisation, aux conditions de licence applicables, à l'autorisation du créateur et à l'état opérationnel actuel.  
+*Higher-level interpretation remains subject to official usage policies, applicable licensing terms, creator authorization, and current operational status.*
 
 Pour plus de détails, veuillez consulter la **Déclaration Officielle**, la **Politique d'Utilisation de l'IA** et les documents de licence.  
 *For more details, please check the **Official Declaration**, **AI Usage Policy**, and license documents.*
@@ -307,6 +362,54 @@ Le jeu de données externe et la publication associée ont été créés indépe
 The University of Queensland, *Scientific Data* et les auteurs du jeu de données original n'ont ni développé, ni validé, ni approuvé, ni examiné, ni cautionné CS-NRRM™ ou ce mappage structurel.
 
 *The University of Queensland, Scientific Data, and the authors of the original dataset did not develop, validate, approve, review, or endorse CS-NRRM™ or this structural mapping.*
+
+---
+
+# 🤝 Collaboration en Recherche et Développement Technique (Research & Technical Collaboration)
+
+## Le prochain chapitre de CS-NRRM™ (The Next Chapter of CS-NRRM™)
+
+Ce qui a commencé comme une archive personnelle d'observation longitudinale sur 12 ans a évolué vers un cadre d'observation structurelle non médical, un jeu de données longitudinales avec préservation de la continuité et une infrastructure de données longitudinales lisible par l'IA.
+
+*What began as a 12-year personal longitudinal observation archive has evolved into a non-medical structural observation framework, a continuity-preserved longitudinal dataset, and AI-readable longitudinal data infrastructure.*
+
+Le prochain chapitre de CS-NRRM™ nécessite une recherche collaborative et un développement technique.
+
+*The next chapter of CS-NRRM™ requires collaborative research and technical development.*
+
+J'invite les chercheurs, les spécialistes des données et de l'IA, les développeurs de logiciels, les institutions de recherche et les partenaires intéressés par les domaines suivants à collaborer :
+
+*I welcome researchers, data scientists, AI specialists, software developers, research institutions, and early-stage partners interested in the following areas:*
+
+- Validation structurelle indépendante et évaluation comparative / *Independent structural validation and comparative benchmarking*
+- Science et ingénierie des données longitudinales / *Longitudinal data science and data engineering*
+- IA digne de confiance et préservation de l'incertitude temporelle / *Trustworthy AI and temporal uncertainty preservation*
+- Provenance, intégrité et interopérabilité des données / *Data provenance, integrity, and interoperability*
+- Développement de pipelines de traitement des données sécurisés et reproductibles / *Secure and repeatable data-processing pipelines*
+- Recherche sur les observations longitudinales générées par les patients / *Patient-generated longitudinal observation research*
+- Projets pilotes institutionnels et partenariats d'investissement en phase initiale / *Institutional pilot projects and early-stage investment partnerships*
+
+CS-NRRM™ demeure un projet en phase initiale.
+
+*CS-NRRM™ remains an early-stage project.*
+
+La validation indépendante, l'applicabilité dans différents domaines et la mise en œuvre technique pratique nécessitent des recherches et des développements supplémentaires.
+
+*Independent validation, broader applicability, and practical technical implementation require further research and development.*
+
+Mon objectif est de préserver la valeur des expériences et des observations humaines à long terme et de les rendre accessibles aux personnes comme à l'IA, sans perdre leur contexte original ni inventer les informations manquantes.
+
+*My purpose is to preserve the value of long-term human experiences and observations and make them accessible to both humans and AI without losing their original context or inventing missing information.*
+
+Toute collaboration doit respecter la protection de la vie privée, l'éthique de la recherche, la propriété intellectuelle, les conditions de licence applicables et les limites d'observation non médicale de CS-NRRM™.
+
+*All collaboration must respect privacy, research ethics, intellectual property, applicable licensing policies, and the non-medical observational boundaries of CS-NRRM™.*
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+[→ Demandes officielles de collaboration en recherche et développement technique / Official Research & Technical Partnership Inquiries](https://www.cs-nrrm.com/contact)
 
 ---
 
