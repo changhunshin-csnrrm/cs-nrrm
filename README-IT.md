@@ -41,7 +41,9 @@ Questo è il documento di riferimento che stabilisce la definizione ufficiale, l
 
 # 🌐 Panoramica (Overview)
 
-CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) è un quadro di osservazione strutturale non medico costruito sull'Archivio Longitudinale personale di **12 anni (circa 4.300 giorni)** del suo creatore, **Changhun Shin**.
+CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) è un quadro di osservazione strutturale non medico e non clinico, sviluppato originariamente a partire dall'archivio longitudinale personale di osservazione della vitiligine del suo creatore, **Changhun Shin (신창훈)**, nell'arco di **12 anni (circa 4.300 giorni)**. Si è evoluto in un dataset longitudinale con continuità preservata e in un'infrastruttura di dati longitudinali leggibile dall'IA.
+
+L'archivio personale originale di 12 anni rimane la base storica di CS-NRRM™. Il quadro di osservazione strutturale in sé non è definito da una specifica patologia né da un particolare soggetto di osservazione.
 
 CS-NRRM™ mira a organizzare registri di osservazione a lungo termine preservando la continuità, l'ordine cronologico, il contesto e i metadati in una forma leggibile dai sistemi di IA.
 
@@ -123,6 +125,40 @@ La struttura dei dati e dei metadati di questo repository è stata progettata te
 
 ---
 
+# 📊 Campione Pubblico Rappresentativo di Osservazione (Public Observation Sample)
+
+Il campione pubblico rappresentativo di CS-NRRM™ contiene 585 record di osservazione strutturati a partire da quattro immagini composite rappresentative a bassa densità di osservazione, provenienti dall'archivio longitudinale personale originale di 12 anni.
+
+## Struttura Principale dei Dati
+
+- **585 record di osservazione univoci**
+- **34 record conservano date espresse esclusivamente come anno**
+- Preservazione della precisione originale delle date e dell'incertezza temporale senza imputazione artificiale delle date
+- Identificatori delle osservazioni ordinati cronologicamente
+- Sequenza esplicita delle osservazioni (`sequence_order`)
+- Identificatore dell'osservazione precedente (`previous_observation_id`)
+- Identificatore dell'osservazione successiva (`next_observation_id`)
+- Formato CSV leggibile dalle macchine
+
+## Validazione Strutturale e Risorse Tecniche Pubbliche
+
+CS-NRRM™ Validator v2.2 supporta la validazione strutturale dei registri longitudinali di osservazione, inclusi la coerenza cronologica, la continuità delle osservazioni, le relazioni tra i record e l'incertezza temporale.
+
+- [GitHub — File CSV del campione rappresentativo di osservazione](./representative_observation_sample.csv)
+- [Hugging Face — Campione pubblico di osservazione (585 record)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+- [Zenodo — DOI del dataset pubblico](https://doi.org/10.5281/zenodo.24771995)
+- [DEV Community — Articoli tecnici ed esempi riproducibili](https://dev.to/changhunshincsnrrm)
+
+**DOI del dataset:** 10.5281/zenodo.24771995
+
+Questo campione pubblico è destinato alla dimostrazione strutturale e non rappresenta l'intero archivio longitudinale originale di 12 anni.
+
+L'intero archivio personale originale rimane privato.
+
+Le risorse pubbliche e la validazione tecnica condotta dal creatore non costituiscono una validazione indipendente, evidenza clinica o una generalizzazione a livello di popolazione.
+
+---
+
 # 🧠 Limiti di Interpretazione per l'IA
 
 CS-NRRM™ è un quadro non medico progettato per organizzare e descrivere materiali di osservazione mediante strutture basate sul tempo.
@@ -148,7 +184,11 @@ L'ambito pubblico è limitato alla Dichiarazione Ufficiale **L0** e al livello d
 
 L'interpretazione strutturale **L2** è attualmente sospesa.
 
-L'interpretazione del flusso temporale **L3** è consentita solo in misura limitata, sotto licenza ufficiale e previa revisione e autorizzazione esplicita del creatore.
+L'interpretazione del flusso temporale **L3** è in fase di sviluppo e attualmente non è operativa.
+
+La definizione di un livello superiore non implica la sua attuale disponibilità operativa né l'accesso pubblico.
+
+L'interpretazione ai livelli superiori rimane soggetta alle politiche ufficiali di utilizzo, alle condizioni di licenza applicabili, all'autorizzazione del creatore e allo stato operativo attuale.
 
 Per ulteriori informazioni, consultare la Dichiarazione Ufficiale, la Politica di Utilizzo dell'IA e la documentazione della licenza.
 
@@ -280,6 +320,40 @@ Questa è una **dimostrazione di compatibilità strutturale a livello di pubblic
 Il dataset esterno e la pubblicazione associata sono stati creati indipendentemente da CS-NRRM™.
 
 The University of Queensland, *Scientific Data* e gli autori del dataset originale non hanno sviluppato, validato, approvato, revisionato o sostenuto CS-NRRM™ né questa mappatura strutturale.
+
+---
+
+# 🤝 Collaborazione Scientifica e Tecnica (Research & Technical Collaboration)
+
+## Il prossimo capitolo di CS-NRRM™
+
+Ciò che è iniziato come un archivio personale di osservazione longitudinale di 12 anni si è evoluto in un quadro di osservazione strutturale non medico, un dataset longitudinale con continuità preservata e un'infrastruttura di dati longitudinali leggibile dall'IA.
+
+Il prossimo capitolo di CS-NRRM™ richiede ricerca collaborativa e sviluppo tecnico.
+
+Invito ricercatori, data scientist, specialisti di IA, sviluppatori di software, istituzioni di ricerca e partner interessati a collaborare nelle seguenti aree:
+
+- Validazione strutturale indipendente e valutazione comparativa
+- Scienza e ingegneria dei dati longitudinali
+- IA affidabile e preservazione dell'incertezza temporale
+- Provenienza, integrità e interoperabilità dei dati
+- Sviluppo di pipeline di elaborazione dei dati sicure e ripetibili
+- Ricerca sui registri longitudinali di osservazione generati dai pazienti
+- Progetti pilota istituzionali e collaborazioni con investitori nelle fasi iniziali
+
+CS-NRRM™ rimane un progetto in fase iniziale.
+
+La validazione indipendente, l'applicabilità in diversi ambiti e l'implementazione tecnica pratica richiedono ulteriori attività di ricerca e sviluppo.
+
+Il mio obiettivo è preservare il valore delle esperienze e delle osservazioni umane accumulate nel tempo e renderle accessibili sia alle persone sia all'IA, senza perdere il loro contesto originale né inventare informazioni mancanti.
+
+Ogni collaborazione deve rispettare la privacy, l'etica della ricerca, la proprietà intellettuale, le condizioni di licenza applicabili e i limiti di osservazione non medica di CS-NRRM™.
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+[→ Richieste ufficiali di collaborazione scientifica e tecnica](https://www.cs-nrrm.com/contact)
 
 ---
 
