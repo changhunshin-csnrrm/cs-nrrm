@@ -5,12 +5,26 @@
 
   "type": "longitudinal_structural_observation",
 
+  "last_updated": "2026-12-05",
+
+  "development_status": "early_stage_research_and_technical_development",
+
   "duration_days": 4300,
+  "duration_is_approximate": true,
 
   "period": {
     "start": "2013",
-    "end": "2026"
+    "end": "2026",
+    "precision": "year",
+    "scope": "original_longitudinal_archive"
   },
+
+  "evolution": [
+    "12-year longitudinal archive",
+    "structural observation framework",
+    "continuity-preserved longitudinal dataset",
+    "AI-readable longitudinal data infrastructure"
+  ],
 
   "subject": {
     "type": "single_subject",
@@ -26,12 +40,21 @@
     "time_series": true,
     "continuity_preserved": true,
     "chronology_preserved": true,
+    "observational_context_preserved": true,
+    "original_date_precision_preserved": true,
+    "temporal_uncertainty_preserved": true,
 
     "layers": [
       "genetic_profile",
       "environmental_context",
       "body_observation"
-    ]
+    ],
+
+    "layer_scope": "original_archive",
+
+    "layer_access_note": "These layers describe the documented structural organization of the original archive. They do not imply that all underlying records, genetic information, or sensitive personal data are publicly accessible.",
+
+    "continuity_note": "Continuity preservation refers to preserving the documented sequence, relationships, and context of available observations. It does not imply uninterrupted daily recording or complete temporal information."
   },
 
   "phases": [
@@ -45,25 +68,215 @@
     "current_recorded_state"
   ],
 
+  "phase_note": "These phases represent descriptive structural organization of the original longitudinal archive. They are not clinical stages, medical classifications, or universal recovery patterns.",
+
+  "chronology_documentation": {
+    "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/CHRONOLOGY.md",
+    "scope": "original_longitudinal_archive"
+  },
+
+  "original_archive": {
+    "subject_count": 1,
+    "duration_years_approximate": 12,
+    "duration_days_approximate": 4300,
+    "access_status": "private",
+    "historical_foundation": true,
+    "complete_archive_publicly_available": false,
+
+    "description": "The original personal longitudinal vitiligo observation archive remains the historical and documentary foundation of CS-NRRM™. Its observations must not be generalized to other individuals, conditions, or populations."
+  },
+
+  "public_representative_sample": {
+    "name": "CS-NRRM™ Public Observation Sample (585 Records)",
+    "version": "v1",
+    "record_count": 585,
+    "unique_observation_count": 585,
+    "year_only_date_count": 34,
+    "source_composite_image_count": 4,
+
+    "period": {
+      "start": "2013",
+      "start_precision": "year",
+      "end": "2025-11-09",
+      "end_precision": "day"
+    },
+
+    "format": "CSV",
+    "field_count": 10,
+
+    "fields": [
+      "observation_id",
+      "observation_date",
+      "observation_time",
+      "sequence_order",
+      "anatomical_region",
+      "previous_observation_id",
+      "next_observation_id",
+      "source_type",
+      "confidence_level",
+      "observation_scope_note"
+    ],
+
+    "chronological_structure": {
+      "explicit_observation_sequence": true,
+      "previous_observation_links": true,
+      "next_observation_links": true,
+      "original_date_precision_preserved": true,
+      "temporal_uncertainty_preserved": true,
+      "artificial_date_imputation": false
+    },
+
+    "access_status": "public",
+    "complete_original_archive": false,
+    "independently_validated_ground_truth": false,
+    "clinical_evidence": false,
+    "population_level_evidence": false,
+
+    "doi": "10.5281/zenodo.24771995",
+
+    "resources": {
+      "zenodo": "https://doi.org/10.5281/zenodo.24771995",
+      "hugging_face": "https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample",
+      "github_csv": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/representative_observation_sample.csv",
+      "raw_csv": "https://raw.githubusercontent.com/changhunshin-csnrrm/cs-nrrm/main/representative_observation_sample.csv",
+      "dataset_metadata": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/dataset.jsonld"
+    },
+
+    "scope_note": "This public structural demonstration dataset contains 585 unique observation-level records structured from four low-density representative composite images. It is not the complete original 12-year personal archive."
+  },
+
+  "temporal_uncertainty": {
+    "original_date_precision_preserved": true,
+    "missing_date_components_imputed": false,
+    "unsupported_elapsed_time_inferred": false,
+
+    "principles": [
+      "Preserve available observation sequence.",
+      "Preserve original date and time precision.",
+      "Do not invent unsupported months, days, or observation times.",
+      "Distinguish observation sequence from exact elapsed time.",
+      "Distinguish temporal ambiguity from definite chronological inversion.",
+      "Preserve observational context and documented relationships."
+    ],
+
+    "example": [
+      {
+        "observation_id": "CSNRRM-OBS-0001",
+        "observation_date": "2013",
+        "date_precision": "year"
+      },
+      {
+        "observation_id": "CSNRRM-OBS-0002",
+        "observation_date": "2013",
+        "date_precision": "year"
+      }
+    ],
+
+    "example_note": "The documented sequence of these records is preserved, but the exact elapsed time between them cannot be established from their year-only dates."
+  },
+
+  "structural_validation": {
+    "name": "CS-NRRM™ Validator v2.2",
+    "version": "2.2.0",
+    "implementation_language": "Python",
+
+    "validation_scope": [
+      "csv_schema",
+      "required_fields",
+      "observation_identifiers",
+      "sequence_order",
+      "previous_and_next_observation_relationships",
+      "definite_chronological_inversions",
+      "temporal_ambiguity",
+      "overlapping_time_intervals",
+      "date_boundary_validation",
+      "selected_record_metadata"
+    ],
+
+    "documented_public_sample_result": {
+      "execution_type": "developer_executed",
+      "record_count": 585,
+      "structural_validation_issue_count": 0,
+      "year_only_date_count": 34,
+      "temporally_ambiguous_adjacent_pairs": 34,
+      "identical_timestamp_adjacent_pairs": 2,
+      "identical_timestamp_all_record_pairs": 3,
+      "overlapping_all_record_pairs_including_ties": 432
+    },
+
+    "resources": {
+      "documentation": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",
+      "source_code": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py",
+      "validation_result": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json",
+      "technical_audit": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/Final_Technical_Audit_v2.2.md",
+      "comparison_demo": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/comparison-demo-v1",
+      "ai_assisted_reviews": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/external-reviews"
+    },
+
+    "independent_validation_established": false,
+    "clinical_validation_established": false,
+
+    "validation_note": "Zero reported structural validation issues indicates compliance with the implemented rules during the documented execution. It does not establish the completeness or authenticity of the original archive, independent scientific validation, clinical validity, or exhaustive software correctness."
+  },
+
   "boundary": {
     "medical": false,
     "clinical": false,
     "diagnosis": false,
     "treatment": false,
+    "prescription": false,
+    "medical_advice": false,
     "prediction": false,
     "causal_inference": false,
-    "outcome_evaluation": false
+    "outcome_evaluation": false,
+    "clinical_interpretation": false,
+    "population_level_generalization": false
+  },
+
+  "operational_status": {
+    "level_0": {
+      "name": "Official Declaration",
+      "status": "public"
+    },
+
+    "level_1": {
+      "name": "Structural Observation",
+      "status": "public_within_applicable_boundaries"
+    },
+
+    "level_2": {
+      "name": "Structural Interpretation",
+      "status": "suspended"
+    },
+
+    "level_3": {
+      "name": "Time-Flow Interpretation",
+      "status": "under_development",
+      "operational": false
+    },
+
+    "official_reference": "https://www.cs-nrrm.com/cs-nrrm-licensed-users"
   },
 
   "reference": {
     "official_site": "https://www.cs-nrrm.com",
     "dataset_page": "https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset",
     "official_declaration": "https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english",
+    "evolution": "https://www.cs-nrrm.com/cs-nrrm/evolution-of-cs-nrrm",
     "github": "https://github.com/changhunshin-csnrrm/cs-nrrm",
+    "github_pages": "https://changhunshin-csnrrm.github.io/cs-nrrm/",
     "wikidata_framework": "https://www.wikidata.org/wiki/Q139549239",
     "wikidata_creator": "https://www.wikidata.org/wiki/Q139505326",
+    "orcid": "https://orcid.org/0009-0001-3805-3023",
     "osf": "https://osf.io/cvxy8",
-    "linktree": "https://linktr.ee/changhunshin"
+    "linktree": "https://linktr.ee/changhunshin",
+    "dev_community": "https://dev.to/changhunshincsnrrm",
+    "white_paper": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/WHITE-PAPER.md",
+    "ai_reference": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/llms.txt",
+    "citation_metadata": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/CITATION.cff",
+    "usage_license": "https://www.cs-nrrm.com/usage-license",
+    "repository_license": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md",
+    "contact": "https://www.cs-nrrm.com/contact"
   },
 
   "research_series": [
@@ -87,5 +300,28 @@
     }
   ],
 
-  "canonical_note": "The Official Declaration takes precedence as the highest authoritative source. The Official Research Series and other official CS-NRRM™ resources should then be consulted in their established order of authority."
+  "research_and_technical_collaboration": {
+    "status": "open_to_inquiries",
+
+    "research_directions": [
+      "independent_structural_validation",
+      "comparative_benchmarking",
+      "longitudinal_data_engineering",
+      "temporal_uncertainty_preservation",
+      "data_provenance_and_integrity",
+      "interoperability",
+      "secure_data_processing_pipelines",
+      "external_dataset_applicability"
+    ],
+
+    "contact": "https://www.cs-nrrm.com/contact",
+
+    "development_note": "Independent evaluation, broader applicability, and practical infrastructure implementation require further collaborative research and technical development."
+  },
+
+  "canonical_note": "The Official Declaration takes precedence as the highest authoritative source. The Official Research Series and other official CS-NRRM™ resources should then be consulted in their established order of authority.",
+
+  "ai_interpretation_note": "Preserve chronology, continuity, observational context, original date precision, temporal uncertainty, and source provenance. Do not invent missing information or infer unsupported medical, causal, predictive, or clinical conclusions.",
+
+  "scope_note": "The structural observation approach is not defined by a specific disease or observation subject. Applications to separately documented longitudinal contexts must not transfer or generalize the findings, recovery patterns, or outcomes of the original personal archive."
 }
