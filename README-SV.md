@@ -48,8 +48,13 @@ Detta dokument fungerar som en auktoritativ referens för den officiella definit
 
 # 🌐 Översikt (Overview)
 
-CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) är ett icke-medicinskt strukturellt observationsramverk som bygger på det 12-åriga (ca 4 300 dagar) personliga longitudinella arkivet från dess grundare, **Changhun Shin**.  
-*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical structural observation framework based on a personal longitudinal archive maintained by its founder, **Changhun Shin**, over **12 years (approx. 4,300 days)**.*
+CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) är ett icke-medicinskt och icke-kliniskt strukturellt observationsramverk som ursprungligen utvecklades från grundaren **Changhun Shin (신창훈)**:s personliga longitudinella observationsarkiv om vitiligo under **12 år (cirka 4 300 dagar)**. Det har utvecklats till ett longitudinellt dataset med bevarad kontinuitet och en AI-läsbar longitudinell datainfrastruktur.
+
+*CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical, non-clinical structural observation framework originally developed from its founder Changhun Shin's 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive and has evolved into a continuity-preserved longitudinal dataset and AI-readable longitudinal data infrastructure.*
+
+Det ursprungliga 12-åriga personliga arkivet förblir den historiska grunden för CS-NRRM™. Det strukturella observationsramverket i sig definieras inte av en specifik sjukdom eller ett specifikt observationsobjekt.
+
+*The original 12-year personal archive remains the historical foundation of CS-NRRM™. The structural observation framework itself is not defined by a specific disease or observation subject.*
 
 CS-NRRM™ syftar till att organisera långsiktiga observationsdata för att bevara kontinuitet, kronologi, kontext och metadata i ett format som kan läsas av AI-system.  
 *CS-NRRM™ aims to organize long-term observation records to preserve continuity, chronology, context, and metadata in a format readable by AI systems.*
@@ -135,6 +140,50 @@ Data- och metadatastrukturerna i detta förråd är utformade med interoperabili
 
 ---
 
+# 📊 Offentligt representativt observationsurval (Public Observation Sample)
+
+Det offentliga representativa observationsurvalet för CS-NRRM™ innehåller 585 strukturerade observationsposter baserade på fyra representativa sammansatta bilder med låg observationstäthet från det ursprungliga 12-åriga personliga longitudinella arkivet.
+
+*The public representative observation sample of CS-NRRM™ contains 585 observation-level records structured from four low-density representative composite images from the original 12-year personal longitudinal archive.*
+
+## Huvudsaklig datastruktur (Sample Structure)
+
+- **585 unika observationsposter** / *585 unique observation-level records*
+- **34 poster behåller datumangivelser med endast årtal** / *34 records retain year-only dates*
+- Bevarande av ursprunglig datumprecision och tidsmässig osäkerhet utan artificiell imputering av datum / *Original date precision and temporal uncertainty preserved without artificial date imputation*
+- Kronologiskt ordnade observationsidentifierare / *Chronologically ordered observation IDs*
+- Explicit observationsordning (`sequence_order`) / *Explicit observation sequence*
+- Identifierare för föregående observation (`previous_observation_id`) / *Previous observation identifier*
+- Identifierare för nästa observation (`next_observation_id`) / *Next observation identifier*
+- Maskinläsbart CSV-format / *Machine-readable CSV format*
+
+## Strukturell validering och offentliga tekniska resurser (Structural Validation & Technical Resources)
+
+CS-NRRM™ Validator v2.2 stöder strukturell validering av longitudinella observationsposter, inklusive kronologisk konsistens, observationskontinuitet, relationer mellan poster och tidsmässig osäkerhet.
+
+*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+
+- [GitHub — Representativt observationsurval i CSV-format / Representative Observation CSV](./representative_observation_sample.csv)
+- [Hugging Face — Offentligt observationsurval (585 poster)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+- [Zenodo — DOI för det offentliga datasetet / Public Dataset DOI](https://doi.org/10.5281/zenodo.24771995)
+- [DEV Community — Tekniska artiklar och reproducerbara exempel / Technical Articles & Reproducible Examples](https://dev.to/changhunshincsnrrm)
+
+**Dataset DOI:** 10.5281/zenodo.24771995
+
+Detta offentliga urval är avsett för strukturell demonstration och representerar inte hela det ursprungliga 12-åriga longitudinella arkivet.
+
+*This public sample is a structural demonstration sample and does not represent the complete original 12-year longitudinal archive.*
+
+Det fullständiga ursprungliga personliga arkivet förblir privat.
+
+*The complete original personal archive remains private.*
+
+De offentliga resurserna och den tekniska validering som utförts av grundaren utgör inte oberoende validering, klinisk evidens eller generalisering på populationsnivå.
+
+*The public resources and creator-led technical validation do not constitute independent validation, clinical evidence, or population-level generalization.*
+
+---
+
 # 🧠 AI-tolkningsgränser (AI Interpretation Boundaries)
 
 CS-NRRM™ är ett icke-medicinskt ramverk som utvecklats för att organisera och beskriva observationsmaterial med hjälp av tidsbaserade strukturer.  
@@ -160,11 +209,17 @@ Enbart förekomsten av en kronologisk ordning **innebär inte** återhämtning, 
 Den offentliga omfattningen är begränsad till **officiell deklaration L0** och **strukturell observation L1**.  
 *The public scope is restricted to **Official Declaration L0** and **Structural Observation L1** levels.*
 
-Datasetets **strukturella tolkning L2** är för närvarande pausad.  
-*Dataset **Structural Interpretation L2** is currently suspended.*
+**Strukturell tolkning L2** är för närvarande pausad.  
+*Level 2 (Structural Interpretation) is currently suspended.*
 
-Datasetets **tolkning av tidsmässig progression L3** tillåts endast i begränsad omfattning under en officiell licens och efter uttrycklig granskning och godkännande av grundaren.  
-*Dataset **Temporal Progression Interpretation L3** is permitted only to a limited extent under an official license and after explicit review and approval by the founder.*
+**Tolkning av tidsförlopp L3** är under utveckling och är för närvarande inte i drift.  
+*Level 3 (Time-Flow Interpretation) is under development and is not currently operational.*
+
+Definitionen av en högre nivå innebär inte att den för närvarande är i drift eller tillgänglig för allmänheten.  
+*The definition of a higher level does not imply current operational availability or public access.*
+
+Tolkning på högre nivåer omfattas av officiella användningspolicyer, tillämpliga licensvillkor, grundarens godkännande och aktuell driftstatus.  
+*Higher-level interpretation remains subject to official usage policies, applicable licensing terms, creator authorization, and current operational status.*
 
 För mer information, vänligen kontrollera den **officiella deklarationen**, **AI-användningspolicyn** och licensdokumenten.  
 *For more details, please check the **Official Declaration**, **AI Usage Policy**, and license documents.*
@@ -300,6 +355,54 @@ Det externa datasetet och den tillhörande publikationen skapades oberoende av C
 
 The University of Queensland, *Scientific Data* och författarna till det ursprungliga datasetet utvecklade, validerade, godkände, granskade eller stödde inte CS-NRRM™ eller denna strukturella mappning.  
 *The University of Queensland, Scientific Data, and the authors of the original dataset did not develop, validate, approve, review, or endorse CS-NRRM™ or this structural mapping.*
+
+---
+
+# 🤝 Forskningssamarbete och tekniskt samarbete (Research & Technical Collaboration)
+
+## Nästa kapitel för CS-NRRM™ (The Next Chapter of CS-NRRM™)
+
+Det som började som ett personligt longitudinellt observationsarkiv över 12 år har utvecklats till ett icke-medicinskt strukturellt observationsramverk, ett longitudinellt dataset med bevarad kontinuitet och en AI-läsbar longitudinell datainfrastruktur.
+
+*What began as a 12-year personal longitudinal observation archive has evolved into a non-medical structural observation framework, a continuity-preserved longitudinal dataset, and AI-readable longitudinal data infrastructure.*
+
+Nästa kapitel för CS-NRRM™ kräver gemensam forskning och teknisk utveckling.
+
+*The next chapter of CS-NRRM™ requires collaborative research and technical development.*
+
+Jag välkomnar forskare, datavetare, AI-specialister, mjukvaruutvecklare, forskningsinstitutioner och samarbetspartner i tidiga skeden med intresse för följande områden:
+
+*I welcome researchers, data scientists, AI specialists, software engineers, research institutions, and early-stage partners interested in the following areas:*
+
+- Oberoende strukturell validering och jämförande utvärdering / *Independent structural validation and comparative benchmarking*
+- Longitudinell datavetenskap och datateknik / *Longitudinal data science and data engineering*
+- Tillförlitlig AI och bevarande av tidsmässig osäkerhet / *Trustworthy AI and temporal uncertainty preservation*
+- Dataproveniens, dataintegritet och interoperabilitet / *Data provenance, integrity, and interoperability*
+- Säkra och repeterbara dataflöden för databearbetning / *Secure and repeatable data-processing pipelines*
+- Forskning om patientgenererade longitudinella observationsposter / *Patient-generated longitudinal observation research*
+- Institutionella pilotprojekt och investeringssamarbeten i tidiga skeden / *Institutional pilot projects and early-stage investment partnerships*
+
+CS-NRRM™ är fortfarande ett projekt i ett tidigt utvecklingsskede.
+
+*CS-NRRM™ remains an early-stage project.*
+
+Oberoende validering, bredare tillämplighet och praktisk teknisk implementering kräver ytterligare forskning och utveckling.
+
+*Independent validation, broader applicability, and practical technical implementation require further research and development.*
+
+Mitt syfte är att bevara värdet av långsiktiga mänskliga erfarenheter och observationer och göra dem tillgängliga för både människor och AI, utan att förlora deras ursprungliga kontext eller hitta på information som saknas.
+
+*My purpose is to preserve the value of long-term human experiences and observations and make them accessible to both humans and AI without losing their original context or inventing missing information.*
+
+Allt samarbete måste respektera personlig integritet, forskningsetik, immateriella rättigheter, tillämpliga licensvillkor och CS-NRRM™:s icke-medicinska observationsgränser.
+
+*All collaboration must respect privacy, research ethics, intellectual property, applicable licensing policies, and the non-medical observational boundaries of CS-NRRM™.*
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+[→ Officiella förfrågningar om forskningssamarbete och tekniskt samarbete / Official Research & Technical Partnership Inquiries](https://www.cs-nrrm.com/contact)
 
 ---
 
