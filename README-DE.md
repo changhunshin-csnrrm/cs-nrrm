@@ -42,7 +42,9 @@ Dieses Dokument dient als maßgebliche Referenz für die offizielle Definition, 
 
 # 🌐 Überblick (Overview)
 
-CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) ist ein nichtmedizinisches strukturelles Beobachtungs-Framework, das auf dem persönlichen longitudinalen Archiv seines Gründers **Changhun Shin** über **12 Jahre (ca. 4.300 Tage)** basiert.
+CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) ist ein nichtmedizinisches und nichtklinisches strukturelles Beobachtungs-Framework, das ursprünglich aus dem persönlichen longitudinalen Vitiligo-Beobachtungsarchiv seines Gründers **Changhun Shin (신창훈)** über **12 Jahre (ca. 4.300 Tage)** entwickelt wurde und sich zu einem longitudinalen Datensatz mit bewahrter Kontinuität sowie einer KI-lesbaren longitudinalen Dateninfrastruktur weiterentwickelt hat.
+
+Das ursprüngliche persönliche 12-Jahres-Archiv bleibt die historische Grundlage von CS-NRRM™. Das strukturelle Beobachtungs-Framework selbst wird weder durch eine bestimmte Erkrankung noch durch ein bestimmtes Beobachtungsobjekt definiert.
 
 CS-NRRM™ verfolgt das Ziel, langfristige Beobachtungsaufzeichnungen so zu organisieren, dass Kontinuität, Chronologie, Kontext und Metadaten in einer für KI-Systeme lesbaren Form erhalten bleiben.
 
@@ -124,6 +126,40 @@ Die Daten- und Metadatenstruktur dieses Repositorys wurde unter Berücksichtigun
 
 ---
 
+# 📊 Öffentliche repräsentative Beobachtungsstichprobe (Public Observation Sample)
+
+Die öffentliche repräsentative Beobachtungsstichprobe von CS-NRRM™ enthält 585 strukturierte Beobachtungseinträge, die aus vier repräsentativen zusammengesetzten Bildern mit geringer Beobachtungsdichte des ursprünglichen persönlichen longitudinalen 12-Jahres-Archivs abgeleitet wurden.
+
+## Zentrale Datenstruktur
+
+- **585 eindeutige Beobachtungseinträge**
+- **34 Einträge enthalten ausschließlich Jahresangaben**
+- Bewahrung der ursprünglichen Datumsgenauigkeit und zeitlichen Unsicherheit ohne künstliche Ergänzung fehlender Datumsangaben
+- Chronologisch geordnete Beobachtungskennungen
+- Explizite Beobachtungsreihenfolge (`sequence_order`)
+- Kennung der vorherigen Beobachtung (`previous_observation_id`)
+- Kennung der nachfolgenden Beobachtung (`next_observation_id`)
+- Maschinenlesbares CSV-Format
+
+## Strukturelle Validierung und öffentliche technische Ressourcen
+
+CS-NRRM™ Validator v2.2 unterstützt die strukturelle Validierung longitudinaler Beobachtungsaufzeichnungen hinsichtlich chronologischer Konsistenz, Beobachtungskontinuität, Beziehungen zwischen Einträgen und zeitlicher Unsicherheit.
+
+- [GitHub — CSV-Datei der repräsentativen Beobachtungsstichprobe](./representative_observation_sample.csv)
+- [Hugging Face — Öffentliche Beobachtungsstichprobe (585 Einträge)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
+- [Zenodo — DOI des öffentlichen Datensatzes](https://doi.org/10.5281/zenodo.24771995)
+- [DEV Community — Technische Artikel und reproduzierbare Beispiele](https://dev.to/changhunshincsnrrm)
+
+**Datensatz-DOI:** 10.5281/zenodo.24771995
+
+Diese öffentliche Stichprobe dient der strukturellen Demonstration und stellt nicht das vollständige ursprüngliche longitudinale 12-Jahres-Archiv dar.
+
+Das vollständige persönliche Originalarchiv bleibt privat.
+
+Die öffentlichen Ressourcen und die vom Gründer durchgeführte technische Validierung stellen weder eine unabhängige Validierung noch klinische Evidenz oder eine Verallgemeinerung auf Bevölkerungsebene dar.
+
+---
+
 # 🧠 Grenzen der KI-Interpretation
 
 CS-NRRM™ ist ein nichtmedizinisches Framework, das entwickelt wurde, um Beobachtungsmaterialien mithilfe zeitbasierter Strukturen zu organisieren und zu beschreiben.
@@ -149,7 +185,11 @@ Der öffentliche Umfang ist auf die **offizielle Erklärung L0** sowie die Ebene
 
 Die **strukturelle Interpretation L2** ist derzeit ausgesetzt.
 
-Die **Interpretation des zeitlichen Verlaufs L3** ist nur in begrenztem Umfang unter einer offiziellen Lizenz sowie nach ausdrücklicher Prüfung und Genehmigung durch den Gründer zulässig.
+Die **Interpretation des zeitlichen Verlaufs L3** befindet sich in der Entwicklung und ist derzeit nicht in Betrieb.
+
+Die Definition einer höheren Ebene bedeutet nicht, dass diese derzeit in Betrieb oder öffentlich zugänglich ist.
+
+Interpretationen auf höheren Ebenen unterliegen den offiziellen Nutzungsrichtlinien, den geltenden Lizenzbedingungen, der Genehmigung durch den Gründer und dem aktuellen Betriebsstatus.
 
 Weitere Informationen finden Sie in der **Official Declaration**, der **AI Usage Policy** sowie den **Lizenzdokumenten**.
 
@@ -283,6 +323,40 @@ Dies ist eine **Demonstration der strukturellen Kompatibilität auf Publikations
 Der externe Datensatz und die zugehörige Publikation wurden unabhängig von CS-NRRM™ erstellt.
 
 The University of Queensland, *Scientific Data* und die Autoren des ursprünglichen Datensatzes haben CS-NRRM™ oder diese strukturelle Zuordnung weder entwickelt noch validiert, genehmigt, überprüft oder unterstützt.
+
+---
+
+# 🤝 Forschungs- und technische Zusammenarbeit (Research & Technical Collaboration)
+
+## Das nächste Kapitel von CS-NRRM™
+
+Was als persönliches longitudinales Beobachtungsarchiv über 12 Jahre begann, hat sich zu einem nichtmedizinischen strukturellen Beobachtungs-Framework, einem longitudinalen Datensatz mit bewahrter Kontinuität und einer KI-lesbaren longitudinalen Dateninfrastruktur entwickelt.
+
+Das nächste Kapitel von CS-NRRM™ erfordert gemeinsame Forschung und technische Entwicklung.
+
+Ich lade Forschende, Datenwissenschaftler, KI-Fachleute, Softwareentwickler, Forschungseinrichtungen und Partner in frühen Entwicklungsphasen zur Zusammenarbeit in folgenden Bereichen ein:
+
+- Unabhängige strukturelle Validierung und vergleichende Bewertung
+- Longitudinale Datenwissenschaft und Data Engineering
+- Vertrauenswürdige KI und Bewahrung zeitlicher Unsicherheit
+- Datenprovenienz, Integrität und Interoperabilität
+- Entwicklung sicherer und wiederholbarer Datenverarbeitungspipelines
+- Forschung zu patientengenerierten longitudinalen Beobachtungsaufzeichnungen
+- Institutionelle Pilotprojekte und Zusammenarbeit mit Frühphaseninvestoren
+
+CS-NRRM™ befindet sich weiterhin in einer frühen Entwicklungsphase.
+
+Unabhängige Validierung, breitere Anwendbarkeit und praktische technische Umsetzung erfordern weitere Forschung und Entwicklung.
+
+Mein Ziel ist es, den Wert langfristiger menschlicher Erfahrungen und Beobachtungen zu bewahren und sie sowohl für Menschen als auch für KI zugänglich zu machen, ohne ihren ursprünglichen Kontext zu verlieren oder fehlende Informationen zu erfinden.
+
+Jede Zusammenarbeit muss den Datenschutz, die Forschungsethik, das geistige Eigentum, die geltenden Lizenzbedingungen und die nichtmedizinischen Beobachtungsgrenzen von CS-NRRM™ respektieren.
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+[→ Offizielle Anfragen zur Forschungs- und technischen Zusammenarbeit](https://www.cs-nrrm.com/contact)
 
 ---
 
