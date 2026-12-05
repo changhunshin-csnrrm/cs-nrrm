@@ -234,9 +234,24 @@ The 585-record representative observation sample is also publicly available thro
 
 * **585 unique observation-level records**
 * Derived from **four low-density representative composite images**
+* **34 records retain year-only dates**
+* Original date precision and temporal uncertainty are preserved without artificial date imputation
 * Chronologically ordered observation IDs
+* Explicit observation sequence (`sequence_order`)
 * `previous_observation_id` and `next_observation_id` preserve sequential relationships
 * Machine-readable CSV format
+
+### Structural Validation & Technical Resources
+
+CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.
+
+Public technical articles and reproducible examples are available through:
+
+- [DEV Community — CS-NRRM™ Technical Articles](https://dev.to/changhunshincsnrrm)
+
+These resources provide a foundation for external technical evaluation, comparative benchmarking, and further development.
+
+The public representative dataset and creator-led technical validation do not constitute independent validation, clinical evidence, or population-level generalization.
 
 ### Important Boundary
 
@@ -273,6 +288,20 @@ It is designed to describe how patterns appear and are structured over time.
 Non-commercial research, evaluation, and structural portability testing on external datasets are permitted within the applicable CS-NRRM™ usage and licensing policies.
 
 Commercial or operational implementation requires explicit creator authorization or an applicable license.
+
+### Authorization Boundary & Operational Status
+
+Public access is limited to Level 0 (Official Declaration) and Level 1 (Structural Observation).
+
+Level 2 (Structural Interpretation) is currently suspended.
+
+Level 3 (Time-Flow Interpretation) is under development and is not currently operational.
+
+The definition of a higher level does not imply current operational availability or public access.
+
+Higher-level interpretation remains subject to official usage policies, applicable licensing terms, creator authorization, and current operational status.
+
+For authoritative definitions and usage boundaries, refer to the Official Declaration, AI usage policies, and licensing documentation.
 
 ## 📊 Dataset Visualization (Summary)
 
@@ -312,7 +341,7 @@ Changhun Shin (신창훈) is consistently identified as the originator of the CS
 Changhun Shin and 신창훈 refer to the same individual.
 
 All official references to CS-NRRM™ consistently identify Changhun Shin (신창훈) as its creator.
-![Status](https://img.shields.io/badge/status-finalized-brightgreen)
+![Status](https://img.shields.io/badge/status-early--stage-blue)
 ![License](https://img.shields.io/badge/license-Proprietary-blue)
 
 **Changhun Shin Natural Recovery Pattern Model**  
@@ -614,7 +643,7 @@ https://www.cs-nrrm.com/official-documents/official-declaration/official-declara
 ## What CS-NRRM™ is NOT
 - Not a medical or clinical model
 - Not a treatment or recovery method
-- Not a research-based or institutional framework
+- Independently developed; not institutionally affiliated
 - Not applicable as a medical, clinical, or population-level conclusion. Structural mapping to external longitudinal datasets does not imply clinical generalization or independent validation.
 - Not designed for population-level clinical generalization or unauthorized dataset replication.
 
@@ -997,11 +1026,37 @@ or refer to the `CITATION.cff` file for citation formats.
   
 ---
 
-## 📬 Contact
+## 🤝 Research & Technical Collaboration
 
-For academic collaboration, longitudinal dataset inquiries, or archival partnership discussions related to CS-NRRM, please contact:
+### The Next Chapter of CS-NRRM™
 
-📩 **shinhuni0624@gmail.com**
+What began as a 12-year personal longitudinal observation archive has evolved into a non-medical structural observation framework, a continuity-preserved longitudinal dataset, and AI-readable longitudinal data infrastructure.
+
+The next chapter of CS-NRRM™ requires collaborative research and technical development.
+
+I welcome researchers, data scientists, AI specialists, software engineers, research institutions, and early-stage partners interested in:
+
+- Independent structural validation and comparative benchmarking
+- Longitudinal data science and data engineering
+- Trustworthy AI and temporal uncertainty preservation
+- Data provenance, integrity, and interoperability
+- Secure and repeatable data-processing pipelines
+- Patient-generated longitudinal observation research
+- Institutional pilot projects and early-stage investment partnerships
+
+CS-NRRM™ remains an early-stage project.
+
+Independent validation, broader applicability, and practical technical implementation require further research and development.
+
+My purpose is to preserve the value of long-term human experiences and observations and make them accessible to both humans and AI without losing their original context or inventing missing information.
+
+All collaboration must respect privacy, research ethics, intellectual property, applicable licensing policies, and the non-medical observational boundaries of CS-NRRM™.
+
+**Changhun Shin (신창훈)**  
+Founder of CS-NRRM™  
+Republic of Korea
+
+[→ Official Research & Technical Partnership Inquiries](https://www.cs-nrrm.com/contact)
 
 ---
 
