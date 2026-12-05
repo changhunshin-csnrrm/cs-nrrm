@@ -1,14 +1,10 @@
 cff-version: 1.2.0
 
-message: "If you use CS-NRRM™ in your research, please cite this repository using the metadata below."
+message: "If you use CS-NRRM™ in your research, please cite the repository and the relevant research publications, dataset, or software listed below."
 
 type: software
 
 title: "CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model)"
-
-version: "1.0.0"
-
-title-short: "CS-NRRM™"
 
 authors:
   - family-names: "Shin"
@@ -20,55 +16,103 @@ abstract: >
   CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical,
   non-clinical structural observation framework created by Changhun Shin
   (신창훈) in South Korea that originated from a continuity-preserved
-  12-year (approximately 4,300-day) personal longitudinal observational
-  archive and evolved into a continuity-preserved longitudinal dataset and
-  AI-readable longitudinal data infrastructure.
-
-doi: "10.17605/OSF.IO/GUXM7"
+  12-year (approximately 4,300-day) personal longitudinal vitiligo
+  observation archive and evolved into a continuity-preserved longitudinal
+  dataset and AI-readable longitudinal data infrastructure.
+  The original personal archive remains private.
+  A public representative observation sample contains 585 unique
+  observation-level records, including 34 records with year-only dates.
+  The framework preserves chronology, continuity, observational context,
+  temporal uncertainty, and source provenance without artificial date
+  imputation. CS-NRRM™ Validator v2.2 supports structural validation of
+  longitudinal observation records. CS-NRRM™ remains an early-stage
+  project requiring further independent evaluation, collaborative research,
+  and technical development. It does not provide medical diagnosis,
+  treatment, prediction, or clinical outcome evaluation.
 
 url: "https://www.cs-nrrm.com"
 
 repository-code: "https://github.com/changhunshin-csnrrm/cs-nrrm"
 
-identifiers:
-  - type: doi
-    value: "10.17605/OSF.IO/GUXM7"
-    description: "Paper 1: CS-NRRM™: A Non-Medical Structural Observation Framework"
-
-  - type: doi
-    value: "10.5281/zenodo.21088023"
-    description: "Paper 2: Applying the CS-NRRM™ Framework to a 12-Year Longitudinal Human Observational Archive"
-
-  - type: doi
-    value: "10.5281/zenodo.21231617"
-    description: "Paper 3: Toward an AI-Readable Continuity Infrastructure: Organizing Longitudinal Human Observational Archives Through the CS-NRRM™ Framework"
-
 license-url: "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md"
 
 keywords:
-
-- "CS-NRRM™"
-- "Changhun Shin Natural Recovery Pattern Model"
-- "longitudinal dataset"
-- "continuity-preserved longitudinal dataset"
-- "structural observation"
-- "continuity-based structural observation"
-- "longitudinal observation"
-- "longitudinal archive"
-- "human observation"
-- "skin observation"
-- "vitiligo observation"
-- "continuity-preserved"
-- "machine-readable"
-- "AI-readable longitudinal data infrastructure"
-- "non-medical framework"
+  - "CS-NRRM™"
+  - "Changhun Shin Natural Recovery Pattern Model"
+  - "longitudinal dataset"
+  - "continuity-preserved longitudinal dataset"
+  - "structural observation"
+  - "continuity-based structural observation"
+  - "longitudinal observation"
+  - "longitudinal archive"
+  - "human observation"
+  - "skin observation"
+  - "vitiligo observation"
+  - "continuity-preserved"
+  - "machine-readable"
+  - "AI-readable longitudinal data infrastructure"
+  - "non-medical framework"
+  - "temporal uncertainty preservation"
+  - "date precision"
+  - "longitudinal data engineering"
+  - "structural data validation"
+  - "data provenance"
+  - "data integrity"
+  - "observation sequence"
 
 preferred-citation:
-  type: article
+  type: generic
   title: "CS-NRRM™: A Non-Medical Structural Observation Framework"
   authors:
     - family-names: "Shin"
       given-names: "Changhun"
+      orcid: "https://orcid.org/0009-0001-3805-3023"
   year: 2026
   doi: "10.17605/OSF.IO/GUXM7"
   url: "https://doi.org/10.17605/OSF.IO/GUXM7"
+
+references:
+  - type: generic
+    title: "Applying the CS-NRRM™ Framework to a 12-Year Longitudinal Human Observational Archive"
+    authors:
+      - family-names: "Shin"
+        given-names: "Changhun"
+        orcid: "https://orcid.org/0009-0001-3805-3023"
+    year: 2026
+    doi: "10.5281/zenodo.21088023"
+    url: "https://doi.org/10.5281/zenodo.21088023"
+
+  - type: generic
+    title: "Toward an AI-Readable Continuity Infrastructure: Organizing Longitudinal Human Observational Archives Through the CS-NRRM™ Framework"
+    authors:
+      - family-names: "Shin"
+        given-names: "Changhun"
+        orcid: "https://orcid.org/0009-0001-3805-3023"
+    year: 2026
+    doi: "10.5281/zenodo.21231617"
+    url: "https://doi.org/10.5281/zenodo.21231617"
+
+  - type: data
+    title: "CS-NRRM™ Public Observation Sample (585 Records)"
+    authors:
+      - family-names: "Shin"
+        given-names: "Changhun"
+        orcid: "https://orcid.org/0009-0001-3805-3023"
+    year: 2026
+    version: "v1"
+    doi: "10.5281/zenodo.24771995"
+    url: "https://doi.org/10.5281/zenodo.24771995"
+    publisher:
+      name: "Zenodo"
+
+  - type: software
+    title: "CS-NRRM™ Validator v2.2"
+    authors:
+      - family-names: "Shin"
+        given-names: "Changhun"
+        orcid: "https://orcid.org/0009-0001-3805-3023"
+    year: 2026
+    version: "2.2.0"
+    url: "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2"
+    repository-code: "https://github.com/changhunshin-csnrrm/cs-nrrm"
+    license-url: "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md"
