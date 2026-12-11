@@ -194,6 +194,8 @@ The following Wikidata entities represent the official, persistent, machine-read
 
 - 📖 **Vitiligo Recovery** — [Q139559467](https://www.wikidata.org/wiki/Q139559467)
 
+- 📊 **CS-NRRM™ Public Observation Sample (585 Records)** — [Q142409970](https://www.wikidata.org/wiki/Q142409970)
+
 These records support persistent identification, structured interoperability, and cross-platform knowledge integration across open scholarly ecosystems.
 
 ---
@@ -248,6 +250,25 @@ The 585-record representative observation sample is also publicly available thro
 - [Hugging Face — CS-NRRM™ Public Observation Sample](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
 
 **Dataset DOI:** `10.5281/zenodo.24771995`
+
+### 🏛️ National Library of Medicine (NLM) — Dataset Catalog Listing
+
+The CS-NRRM™ Public Observation Sample (585 Records) is listed in the U.S. National Library of Medicine (NLM) Dataset Catalog.
+
+- **Dataset Title:** CS-NRRM™ Public Observation Sample (585 Records)
+- **Contributor:** Changhun Shin (신창훈)
+- **Catalog Record ID:** 0003528588
+- **Dataset DOI:** [10.5281/zenodo.24771995](https://doi.org/10.5281/zenodo.24771995)
+- **MeSH Terms:** Humans, Vitiligo
+- **Listing confirmed:** December 11, 2026
+
+👉 [View the NLM Dataset Catalog Record](https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588)
+
+The NLM catalog record links the Zenodo-hosted public structural demonstration sample to biomedical research data discovery infrastructure.
+
+Catalog inclusion does not imply endorsement, institutional affiliation, independent scientific validation, or clinical validation by NLM or NIH.
+
+The 585 records remain a non-medical structural demonstration sample, separate from the complete private 12-year longitudinal observation archive.
 
 ### Sample Structure
 
