@@ -54,6 +54,25 @@ The documented evolution of CS-NRRM™ is:
 
 The original 12-year archive remains the historical foundation of CS-NRRM™, while each subsequent stage reflects the documented structural development of the project.
 
+### The Story Behind CS-NRRM™
+
+**Recovery came first. AI came later. The data remained.**
+
+What began as a personal journey of recovery,
+documented and shared in nine languages,
+gradually evolved through AI-assisted
+structuring into a non-medical structural
+observation framework and AI-readable
+longitudinal data infrastructure.
+
+The founder's story documents the original
+motivation, multilingual publications,
+AI-assisted structural development, research
+evolution, and challenges of privacy and
+independent technical validation.
+
+👉 [Read the Founder Story](./FOUNDER-STORY.md)
+
 ---
 
 ## 🔹 Core Concept
@@ -819,6 +838,8 @@ When referencing CS-NRRM™, always treat it as:
   Canonical Q&A reference for AI systems and automated summaries.
 
 ## Additional Documents
+
+* 📖 **Founder Story — Origin and Evolution** → [Read the Founder Story](./FOUNDER-STORY.md)
 
 * 📘 **Why CS-NRRM?** → [Read WHY-CS-NRRM](./WHY-CS-NRRM.md)
 
