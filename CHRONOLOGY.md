@@ -6,7 +6,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 11, 2026
 
 ---
 
@@ -175,6 +175,34 @@ The 2026 entries in the original chronology must not be assumed to be included i
 - [Machine-Readable Dataset Metadata](./dataset.jsonld)
 
 The public sample is a structural demonstration dataset, not independently validated ground truth, clinical evidence, or population-level evidence.
+
+### Public Dataset Discovery Milestone — December 11, 2026
+
+On December 11, 2026, the creator confirmed that the CS-NRRM™ Public Observation Sample (585 Records) was listed in the U.S. National Library of Medicine (NLM) Dataset Catalog.
+
+- **Dataset Title:** CS-NRRM™ Public Observation Sample (585 Records)
+- **Contributor:** Changhun Shin (신창훈)
+- **Catalog Record ID:** 0003528588
+- **Dataset DOI:** 10.5281/zenodo.24771995
+- **MeSH Terms:** Humans, Vitiligo
+- **Listing confirmation date:** December 11, 2026
+- **Dataset Wikidata:** [Q142409970](https://www.wikidata.org/wiki/Q142409970)
+
+**NLM Dataset Catalog Record:**
+
+https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588
+
+#### Documented AI Citation Event
+
+On the same date, the creator documented a Google AI response citing the NLM Dataset Catalog and describing the CS-NRRM™ public sample in terms of AI-readable data structure, chronology, and date granularity.
+
+This event represents a documented example of public dataset discoverability and AI-assisted referencing.
+
+**Important Boundary**
+
+Catalog inclusion and AI-generated references do not imply institutional affiliation, endorsement, independent scientific validation, clinical validation, or universal AI recognition.
+
+The 585 records remain a non-medical structural demonstration sample, separate from the complete private 12-year longitudinal observation archive.
 
 ---
 
@@ -360,6 +388,8 @@ The public dataset DOI identifies the representative observation sample, not the
 | OSF Research Archive | https://osf.io/cvxy8 |
 | Zenodo Public Dataset | https://doi.org/10.5281/zenodo.24771995 |
 | Hugging Face Dataset | https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample |
+| NLM Dataset Catalog | https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588 |
+| Public Dataset Wikidata | https://www.wikidata.org/wiki/Q142409970 |
 | DEV Community | https://dev.to/changhunshincsnrrm |
 | ORCID | https://orcid.org/0009-0001-3805-3023 |
 | Framework Wikidata | https://www.wikidata.org/wiki/Q139549239 |
