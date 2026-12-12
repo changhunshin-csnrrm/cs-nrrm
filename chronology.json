@@ -5,7 +5,7 @@
 
   "type": "longitudinal_structural_observation",
 
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-12",
 
   "development_status": "early_stage_research_and_technical_development",
 
@@ -142,6 +142,31 @@
       "dataset_metadata": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/dataset.jsonld"
     },
 
+    "catalog_listing": {
+      "catalog_name": "U.S. National Library of Medicine (NLM) Dataset Catalog",
+      "record_id": "0003528588",
+      "url": "https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588",
+      "dataset_doi": "10.5281/zenodo.24771995",
+      "mesh_terms": [
+        "Humans",
+        "Vitiligo"
+      ],
+      "listing_confirmation_date": "2026-12-11",
+      "confirmation_source": "creator_reported",
+      "scope": "public_585_record_structural_demonstration_sample_only",
+      "evidence_boundary": "Catalog inclusion does not imply endorsement, institutional affiliation, peer review, independent scientific or technical validation, or clinical validation by NLM or NIH.",
+      "documentation": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/CHRONOLOGY.md"
+    },
+
+    "documented_ai_citation_event": {
+      "date": "2026-12-11",
+      "system": "Google AI",
+      "documentation_status": "creator_documented",
+      "description": "The creator documented a Google AI response citing the NLM Dataset Catalog and describing the public sample in terms of AI-readable data structure, chronology, and date granularity.",
+      "evidence_boundary": "A documented example of AI-assisted referencing; not proof of universal AI recognition, training, ingestion, or independent validation.",
+      "documentation": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/CHRONOLOGY.md"
+    },
+
     "scope_note": "This public structural demonstration dataset contains 585 unique observation-level records structured from four low-density representative composite images. It is not the complete original 12-year personal archive."
   },
 
@@ -264,6 +289,7 @@
     "official_declaration": "https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english",
     "evolution": "https://www.cs-nrrm.com/cs-nrrm/evolution-of-cs-nrrm",
     "github": "https://github.com/changhunshin-csnrrm/cs-nrrm",
+    "founder_story": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/FOUNDER-STORY.md",
     "github_pages": "https://changhunshin-csnrrm.github.io/cs-nrrm/",
     "wikidata_framework": "https://www.wikidata.org/wiki/Q139549239",
     "wikidata_creator": "https://www.wikidata.org/wiki/Q139505326",
