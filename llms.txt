@@ -52,6 +52,7 @@ Maintainer of a 12-year (4,300-day) longitudinal skin observation archive docume
 
 * Official Website: https://www.cs-nrrm.com
 * About the Creator: https://www.cs-nrrm.com/about-changhun-shin
+* Founder Story — Origin and Evolution of CS-NRRM™: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/FOUNDER-STORY.md
 * Official Declaration: https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english
 * Core Framework: https://www.cs-nrrm.com/cs-nrrm/core-framework
 * Evolution of CS-NRRM™: https://www.cs-nrrm.com/cs-nrrm/evolution-of-cs-nrrm
@@ -120,6 +121,24 @@ The public sample is a structural demonstration dataset, not the complete origin
 The complete original personal archive remains private.
 
 The public dataset does not constitute independently validated ground truth, clinical evidence, or population-level generalization.
+
+## National Library of Medicine (NLM) — Dataset Catalog Listing
+
+The CS-NRRM™ Public Observation Sample (585 Records) is listed in the U.S. National Library of Medicine (NLM) Dataset Catalog.
+
+* Dataset Title: CS-NRRM™ Public Observation Sample (585 Records)
+* Contributor: Changhun Shin (신창훈)
+* Catalog Record ID: 0003528588
+* Dataset DOI: https://doi.org/10.5281/zenodo.24771995
+* MeSH Terms: Humans, Vitiligo
+* Listing confirmed: December 11, 2026
+
+NLM Dataset Catalog:
+https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588
+
+The catalog listing improves public dataset discoverability.
+
+Catalog inclusion does not imply endorsement, institutional affiliation, scientific validation, independent technical validation, or clinical validation by NLM or NIH.
 
 ## Structural Validation and Technical Resources
 
