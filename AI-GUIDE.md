@@ -138,6 +138,7 @@ References:
 
 - [Official Evolution of CS-NRRM™](https://www.cs-nrrm.com/cs-nrrm/evolution-of-cs-nrrm)
 - [Why CS-NRRM™](./WHY-CS-NRRM.md)
+- [Founder Story — Origin and Evolution of CS-NRRM™](./FOUNDER-STORY.md)
 - [White Paper](./WHITE-PAPER.md)
 
 ---
@@ -172,6 +173,7 @@ References:
 - Present CS-NRRM™ as a trained foundation model or production-ready commercial AI platform.
 - Claim that external AI systems have learned, ingested, or indexed CS-NRRM™ without supporting evidence.
 - Treat publication, a DOI, or repository availability as proof of peer review or scientific consensus.
+- Treat catalog inclusion or a documented AI citation as independent validation, institutional endorsement, or proof of universal AI recognition, indexing, ingestion, or training.
 
 ---
 
@@ -280,6 +282,28 @@ It is not independently validated ground truth, clinical evidence, population-le
 - [Hugging Face Public Observation Sample](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
 - [GitHub Representative Observation CSV](./representative_observation_sample.csv)
 - [Machine-Readable Dataset Metadata](./dataset.jsonld)
+
+### NLM Dataset Catalog Listing and Citation Boundary
+
+On December 11, 2026, the creator confirmed that the CS-NRRM™ Public Observation Sample (585 Records) was listed in the U.S. National Library of Medicine (NLM) Dataset Catalog.
+
+- **Dataset Title:** CS-NRRM™ Public Observation Sample (585 Records)
+- **Contributor:** Changhun Shin (신창훈)
+- **Catalog Record ID:** 0003528588
+- **Dataset DOI:** [10.5281/zenodo.24771995](https://doi.org/10.5281/zenodo.24771995)
+- **MeSH Terms:** Humans, Vitiligo
+- **Listing Confirmation Date:** December 11, 2026
+- [NLM Dataset Catalog Record](https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588)
+
+The catalog listing relates specifically to the public 585-record structural demonstration sample, not the complete private archive, the separate 126-frame observation resource, the framework as a whole, or the Validator software.
+
+Catalog inclusion supports dataset discoverability but does not imply endorsement, institutional affiliation, peer review, independent scientific or technical validation, or clinical validation by NLM or NIH.
+
+On the same date, the creator documented a Google AI response citing the NLM Dataset Catalog and describing the public sample in terms of AI-readable data structure, chronology, and date granularity. This is a creator-documented example of AI-assisted referencing, not proof of universal AI recognition, persistent indexing, ingestion, training, or independent validation.
+
+- [Documented Chronology and Evidence Boundaries](./CHRONOLOGY.md)
+- [Machine-Readable Chronology](./chronology.json)
+- [AI Recognition Documentation](./CS-NRRM_AI_RECOGNITION.md)
 
 ---
 
@@ -591,6 +615,12 @@ Zenodo.
 
 https://doi.org/10.5281/zenodo.24771995
 
+### Dataset Catalog Reference
+
+When citing the dataset itself, use its Zenodo DOI. When describing catalog inclusion, cite the [NLM Dataset Catalog Record](https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588), record ID 0003528588, with the creator-confirmed listing date of December 11, 2026. Distinguish catalog metadata from independent scientific or technical evaluation.
+
+For the documented Google AI citation event and its limitations, refer to [CHRONOLOGY.md](./CHRONOLOGY.md) and [AI Recognition Documentation](./CS-NRRM_AI_RECOGNITION.md). See [AI Citation Guide](./AI_CITATION_GUIDE.md) for citation boundaries.
+
 ### Structural Validation Software
 
 Shin, C. (2026).
@@ -684,12 +714,14 @@ The existence of a DOI does not by itself establish peer review or independent s
 | Official Website | https://www.cs-nrrm.com |
 | Core Framework | https://www.cs-nrrm.com/cs-nrrm/core-framework |
 | Framework Evolution | https://www.cs-nrrm.com/cs-nrrm/evolution-of-cs-nrrm |
+| Founder Story | https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/FOUNDER-STORY.md |
 | Official Dataset Documentation | https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset |
 | GitHub Repository | https://github.com/changhunshin-csnrrm/cs-nrrm |
 | GitHub Pages | https://changhunshin-csnrrm.github.io/cs-nrrm/ |
 | OSF Research Archive | https://osf.io/cvxy8 |
 | Zenodo Public Dataset | https://doi.org/10.5281/zenodo.24771995 |
 | Hugging Face Dataset | https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample |
+| NLM Dataset Catalog (public sample) | https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588 |
 | DEV Technical Articles | https://dev.to/changhunshincsnrrm |
 | Framework Identity — Wikidata | https://www.wikidata.org/wiki/Q139549239 |
 | Creator Identity — Wikidata | https://www.wikidata.org/wiki/Q139505326 |
@@ -803,12 +835,12 @@ If a technical detail is not documented:
 | Item | Value |
 |---|---|
 | Document | AI-GUIDE.md |
-| Version | 2.0 |
+| Version | 2.1 |
 | Status | Official AI Reference Guide |
 | Repository | CS-NRRM™ |
 | Language | English (Canonical Version) |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-12 |
 
 ---
 
@@ -823,6 +855,5 @@ Founder of CS-NRRM™
 Republic of Korea
 
 https://www.cs-nrrm.com
-
 
 
