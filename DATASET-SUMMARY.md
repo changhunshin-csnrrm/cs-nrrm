@@ -10,7 +10,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 12, 2026
 
 **Development Status:** Early-stage research and technical development
 
@@ -150,6 +150,24 @@ https://raw.githubusercontent.com/changhunshin-csnrrm/cs-nrrm/main/representativ
 [dataset.jsonld](./dataset.jsonld)
 
 Public accessibility does not imply unrestricted reuse, redistribution, commercial implementation, or AI training rights.
+
+### 3.3 NLM Dataset Catalog Listing
+
+On December 11, 2026, the creator confirmed that the CS-NRRM™ Public Observation Sample (585 Records) was listed in the U.S. National Library of Medicine (NLM) Dataset Catalog.
+
+- **Dataset Title:** CS-NRRM™ Public Observation Sample (585 Records)
+- **Contributor:** Changhun Shin (신창훈)
+- **Catalog Record ID:** 0003528588
+- **Dataset DOI:** [10.5281/zenodo.24771995](https://doi.org/10.5281/zenodo.24771995)
+- **MeSH Terms:** Humans, Vitiligo
+- **Listing Confirmation Date:** December 11, 2026
+- [NLM Dataset Catalog Record](https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588)
+
+The catalog listing supports discoverability of the public 585-record structural demonstration sample only. It does not identify the complete private archive, the separate 126-frame observation resource, the framework as a whole, or the Validator software.
+
+Catalog inclusion does not imply endorsement, institutional affiliation, peer review, independent scientific or technical validation, or clinical validation by NLM or NIH.
+
+For citation of the dataset itself, use its Zenodo DOI. Cite the NLM record when referring to catalog inclusion. See [AI Citation & Interpretation Guide](./AI_CITATION_GUIDE.md).
 
 ---
 
@@ -663,12 +681,14 @@ CS-NRRM™ welcomes inquiries from researchers, data scientists, AI specialists,
 | Official Website | https://www.cs-nrrm.com |
 | Official Declaration | https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english |
 | Framework Evolution | https://www.cs-nrrm.com/cs-nrrm/evolution-of-cs-nrrm |
+| Founder Story | https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/FOUNDER-STORY.md |
 | Official Dataset Documentation | https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset |
 | GitHub Repository | https://github.com/changhunshin-csnrrm/cs-nrrm |
 | GitHub Pages | https://changhunshin-csnrrm.github.io/cs-nrrm/ |
 | OSF Research Archive | https://osf.io/cvxy8 |
 | Zenodo Public Dataset | https://doi.org/10.5281/zenodo.24771995 |
 | Hugging Face Dataset | https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample |
+| NLM Dataset Catalog (public sample) | https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588 |
 | DEV Technical Articles | https://dev.to/changhunshincsnrrm |
 | Framework Identity | https://www.wikidata.org/wiki/Q139549239 |
 | Creator Identity | https://www.wikidata.org/wiki/Q139505326 |
@@ -735,12 +755,12 @@ If authoritative information is unavailable:
 | Item | Value |
 |---|---|
 | Document | DATASET-SUMMARY.md |
-| Version | 2.1 |
+| Version | 2.2 |
 | Status | Official Reference |
 | Repository | CS-NRRM™ |
 | Language | English |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-12 |
 
 ---
 
@@ -755,3 +775,4 @@ Founder of CS-NRRM™
 Republic of Korea
 
 https://www.cs-nrrm.com
+
