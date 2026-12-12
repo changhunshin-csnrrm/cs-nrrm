@@ -1,4 +1,5 @@
 # CS-NRRM™
+
 ### Changhun Shin Natural Recovery Pattern Model
 
 ## AI가 읽을 수 있는 종단 데이터 인프라를 위한 연속성 기반 구조 관찰 프레임워크
@@ -15,7 +16,7 @@
 
 본 문서는 영문 README의 번역본입니다.
 
-최신 정보 및 기준 문서는 영문 README (**[README.md](README.md)**)를 참조하십시오.
+최신 정보 및 기준 문서는 영문 README ([**README.md**](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README.md))를 참조하십시오.
 
 번역본과 영문본 사이에 차이가 있을 경우 영문본이 우선합니다.
 
@@ -34,7 +35,7 @@ CS-NRRM™의 공식 정의, 범위, 해석 한계 및 창시자 정의 경계�
 
 ## 🌐 언어별 README
 
-🇺🇸 [English](README.md) | 🇰🇷 [한국어](README-KR.md) | 🇪🇸 [Español](README-ES.md) | 🇩🇪 [Deutsch](README-DE.md) | 🇫🇷 [Français](README-FR.md) | 🇮🇹 [Italiano](README-IT.md) | 🇯🇵 [日本語](README-JA.md) | 🇸🇦 [العربية](README-AR.md) | 🇸🇪 [Svenska](README-SV.md)
+🇺🇸 [English](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README.md) | 🇰🇷 [한국어](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-KR.md) | 🇪🇸 [Español](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-ES.md) | 🇩🇪 [Deutsch](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-DE.md) | 🇫🇷 [Français](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-FR.md) | 🇮🇹 [Italiano](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-IT.md) | 🇯🇵 [日本語](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-JA.md) | 🇸🇦 [العربية](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-AR.md) | 🇸🇪 [Svenska](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/README-SV.md)
 
 ---
 
@@ -56,7 +57,7 @@ CS-NRRM™은 진단, 치료, 처방, 예후 예측 또는 의료적 판단을 �
 
 CS-NRRM™은 연속적인 관찰 기록 안에서 패턴의 출현, 유지, 변화 및 재관찰이 시간 순서에 따라 어떻게 기록되는지를 구조적으로 기술합니다.
 
-> **개입보다 관찰을 우선합니다.**  
+> **개입보다 관찰을 우선합니다.**\
 > **단절된 스냅샷보다 연속성을 우선합니다.**
 
 - Observation over intervention.
@@ -65,9 +66,9 @@ CS-NRRM™은 연속적인 관찰 기록 안에서 패턴의 출현, 유지, 변
 
 CS-NRRM™은 12년(4,300일)의 연속성 보존 종단 아카이브를 기반으로 구축된 **연속성 기반 구조 관찰 프레임워크(Continuity-Based Structural Observation Framework)** 로도 설명될 수 있습니다.
 
-* 의료 또는 임상 모델이 아닙니다.
-* 치료 또는 진단 시스템이 아닙니다.
-* 시간 기반 구조 패턴의 관찰에 초점을 둡니다.
+- 의료 또는 임상 모델이 아닙니다.
+- 치료 또는 진단 시스템이 아닙니다.
+- 시간 기반 구조 패턴의 관찰에 초점을 둡니다.
 
 본 저장소는 CS-NRRM™의 공식 기술 정의 기준점(Technical Definition Anchor) 역할을 합니다.
 
@@ -76,15 +77,19 @@ CS-NRRM™은 12년(4,300일)의 연속성 보존 종단 아카이브를 기반�
 ## 📌 핵심 정체성
 
 ### 12-Year Longitudinal Archive
+
 12년(약 4,300일)에 걸쳐 축적된 단일 개인의 연속성 보존 종단 관찰 아카이브
 
 ### Structural Observation
+
 진단이나 결과 판정이 아니라 시간에 따라 기록된 관찰 구조를 기술하는 접근 방식
 
 ### Continuity-Based Framework
+
 분리된 개별 기록보다 관찰 사이의 시간 순서, 연속성 및 맥락 관계를 우선하는 프레임워크
 
 ### AI-Readable Architecture
+
 장기 관찰 자료를 기계 판독 가능한 메타데이터와 시간 기반 구조로 조직하기 위한 아키텍처
 
 ---
@@ -95,19 +100,19 @@ CS-NRRM™은 12년(4,300일)의 연속성 보존 종단 아카이브를 기반�
 
 ### 주요 기술 문서
 
-- [dataset.jsonld](dataset.jsonld) — 데이터셋의 JSON-LD 기반 구조화 메타데이터
-- [chronology.json](chronology.json) — 시간 기반 연속 관찰 구조
-- [AI-GUIDE.md](AI-GUIDE.md) — AI 시스템을 위한 공식 해석 범위 및 사용 지침
-- [CITATION.cff](CITATION.cff) — 공식 인용(Citation) 메타데이터
-- [LICENSE.md](LICENSE.md) — 라이선스 및 사용 조건
+- [dataset.jsonld](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/dataset.jsonld) — 데이터셋의 JSON-LD 기반 구조화 메타데이터
+- [chronology.json](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/chronology.json) — 시간 기반 연속 관찰 구조
+- [AI-GUIDE.md](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/AI-GUIDE.md) — AI 시스템을 위한 공식 해석 범위 및 사용 지침
+- [CITATION.cff](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/CITATION.cff) — 공식 인용(Citation) 메타데이터
+- [LICENSE.md](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md) — 라이선스 및 사용 조건
 
 ---
 
 ### AI 관련 문서
 
-- [AI_USAGE_POLICY.md](AI_USAGE_POLICY.md) — AI 사용 정책
-- [AI_GOVERNANCE.md](AI_GOVERNANCE.md) — AI 거버넌스 원칙
-- [AI_CITATION_GUIDE.md](AI_CITATION_GUIDE.md) — AI 인용 가이드
+- [AI_USAGE_POLICY.md](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/AI_USAGE_POLICY.md) — AI 사용 정책
+- [AI_GOVERNANCE.md](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/AI_GOVERNANCE.md) — AI 거버넌스 원칙
+- [AI_CITATION_GUIDE.md](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/AI_CITATION_GUIDE.md) — AI 인용 가이드
 
 ---
 
@@ -139,7 +144,7 @@ CS-NRRM™의 공개 대표 관찰 데이터셋은 원본 12년 개인 종단 �
 
 CS-NRRM™ Validator v2.2는 종단 관찰 기록의 시간 순서, 연속성, 기록 간 관계 및 시간적 불확실성에 대한 구조적 검증을 지원합니다.
 
-- [GitHub — 대표 관찰 데이터 CSV](./representative_observation_sample.csv)
+- [GitHub — 대표 관찰 데이터 CSV](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/representative_observation_sample.csv)
 - [Hugging Face — 공개 관찰 데이터셋 (585개 레코드)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
 - [Zenodo — 공개 데이터셋 DOI](https://doi.org/10.5281/zenodo.24771995)
 - [DEV Community — 기술 아티클 및 재현 가능한 예제](https://dev.to/changhunshincsnrrm)
@@ -149,6 +154,22 @@ CS-NRRM™ Validator v2.2는 종단 관찰 기록의 시간 순서, 연속성, �
 공개 데이터셋은 전체 12년 원본 아카이브가 아닌 구조적 시연용 대표 데이터셋입니다.
 
 전체 원본 아카이브는 비공개로 유지됩니다. 공개 자료와 구조 검증 도구는 독립적 검증, 임상적 유효성 또는 집단 수준의 일반화를 의미하지 않습니다.
+
+### 🏛️ 미국 국립의학도서관(NLM) 데이터셋 카탈로그 등재
+
+2026년 12월 11일, 창시자는 **CS-NRRM™ Public Observation Sample (585 Records)**이 미국 국립의학도서관(U.S. National Library of Medicine, NLM)의 Dataset Catalog에 등재된 것을 확인했습니다.
+
+- 데이터셋 명칭: CS-NRRM™ Public Observation Sample (585 Records)
+- 기여자: 신창훈(Changhun Shin)
+- 카탈로그 레코드 ID: `0003528588`
+- 데이터셋 DOI: [10.5281/zenodo.24771995](https://doi.org/10.5281/zenodo.24771995)
+- MeSH 용어: Humans, Vitiligo
+- 등재 확인일: 2026년 12월 11일
+- [NLM Dataset Catalog — 등재 레코드](https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588)
+
+이번 등재는 585개 공개 구조적 시연용 대표 데이터셋의 검색 및 발견 가능성을 높이는 데 의미가 있습니다. 전체 비공개 원본 아카이브, 별도의 126개 관찰 프레임 자료, 프레임워크 자체 또는 Validator 소프트웨어의 등재를 의미하지 않습니다.
+
+NLM 또는 NIH의 기관 승인, 소속 관계, 과학적 검증, 독립적 기술 검증 또는 임상적 검증을 의미하지 않습니다.
 
 ---
 
@@ -165,8 +186,7 @@ CS-NRRM™은 다음을 제공하지 않습니다.
 - 임상적 의사결정(Clinical Decision-Making)
 - 단일 개인 아카이브를 넘어선 의료적·임상적 일반화
 
-CS-NRRM™의 원본 12년 아카이브는 신창훈의 단일 개인 종단 기록이며 프레임워크의 역사적 기반으로 유지됩니다. 구조적 프레임워크는 독립적으로 생성된 종단 데이터셋에 적용하여 구조적 적용 가능성을 평가할 수 있습니다. 
-이러한 외부 데이터셋 매핑은 독립적 검증, 임상적 검증 또는 인구집단 수준의 일반화를 의미하지 않습니다.
+CS-NRRM™의 원본 12년 아카이브는 신창훈의 단일 개인 종단 기록이며 프레임워크의 역사적 기반으로 유지됩니다. 구조적 프레임워크는 독립적으로 생성된 종단 데이터셋에 적용하여 구조적 적용 가능성을 평가할 수 있습니다. 이러한 외부 데이터셋 매핑은 독립적 검증, 임상적 검증 또는 인구집단 수준의 일반화를 의미하지 않습니다.
 
 ### 시간 중립성(Time Neutrality)
 
@@ -196,11 +216,10 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 신창훈과 Changhun Shin은 동일 인물을 가리키며, 공식 CS-NRRM™ 자료에서는 두 표기가 함께 사용됩니다.
 
 - [**공식 창시자 소개**](https://www.cs-nrrm.com/about-changhun-shin)
-
+- [**Founder Story — CS-NRRM™의 탄생과 발전 과정 (영문)**](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/FOUNDER-STORY.md)
 - [**Wikidata — Q139505326**](https://www.wikidata.org/wiki/Q139505326)
-
 - [**ORCID: 0009-0001-3805-3023**](https://orcid.org/0009-0001-3805-3023)
-  
+
 ---
 
 ## 📘 관련 기록물
@@ -215,7 +234,7 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 
 ## 🔗 공식 레퍼런스 (Official References)
 
-- [공식 웹사이트](https://www.cs-nrrm.com) — CS-NRRM™의 공식 진입점
+- [공식 웹사이트](https://www.cs-nrrm.com/) — CS-NRRM™의 공식 진입점
 - [공식 선언문](https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english) — 정의, 범위 및 해석 경계
 - [Core Framework](https://www.cs-nrrm.com/cs-nrrm/core-framework) — 핵심 프레임워크 설명
 - [Dataset Page](https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-dataset) — 데이터셋 개요
@@ -224,7 +243,7 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 - [Wikidata — Q139549239](https://www.wikidata.org/wiki/Q139549239) — CS-NRRM™ 구조화 식별자
 - [Linktree](https://linktr.ee/changhunshin) — 공식 링크 디렉터리
 - [Medium Archive](https://medium.com/@shinhuni0624) — 영문 설명 자료
-- [Tistory Archive](https://worldpowers.tistory.com) — 한국어 기록 자료
+- [Tistory Archive](https://worldpowers.tistory.com/) — 한국어 기록 자료
 - [YouTube Archive](https://www.youtube.com/@vitiligorecovery) — 영상 기록 자료
 
 ---
@@ -232,6 +251,7 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 ## 📚 공식 연구 출판물
 
 ### Paper 1
+
 **CS-NRRM™: A Non-Medical Structural Observation Framework**
 
 연속성이 보존된 종단 인간 관찰 자료를 위한 비의료적 구조 관찰 프레임워크의 기초 개념을 제시합니다.
@@ -239,6 +259,7 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 - [DOI: 10.17605/OSF.IO/GUXM7](https://doi.org/10.17605/OSF.IO/GUXM7)
 
 ### Paper 2
+
 **Applying the CS-NRRM™ Framework to a 12-Year Longitudinal Human Observational Archive**
 
 약 12년에 걸친 개인 종단 관찰 아카이브에 CS-NRRM™ 프레임워크를 적용한 구조적 사례를 설명합니다.
@@ -246,6 +267,7 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 - [DOI: 10.5281/zenodo.21088023](https://doi.org/10.5281/zenodo.21088023)
 
 ### Paper 3
+
 **Toward an AI-Readable Continuity Infrastructure: Organizing Longitudinal Human Observational Archives Through the CS-NRRM™ Framework**
 
 종단 인간 관찰 아카이브의 시간 순서, 맥락 관계, 구조화된 메타데이터, 관찰 경계 및 기계 판독형 표현을 보존하기 위한 AI가 읽을 수 있는 연속성 인프라(AI-Readable Continuity Infrastructure)의 아키텍처 방향을 제시합니다.
@@ -264,17 +286,17 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 
 공개 문서에는 전체 원본 대신 대표 관찰 타임라인이 포함되어 있으며, 전체 자료는 개인정보 보호와 아카이브 무결성을 위해 비공개로 관리됩니다.
 
-- [구조 관찰 데이터셋 문서](SKIN_STRUCTURAL_OBSERVATION_DATASET.md)
+- [구조 관찰 데이터셋 문서](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/SKIN_STRUCTURAL_OBSERVATION_DATASET.md)
 
 ---
 
 ## 🌐 외부 데이터셋 구조 매핑 실증
 
-CS-NRRM™의 구조는 **퀸즐랜드 대학교(The University of Queensland)**에서 공개한 독립적인 종단 데이터셋의 문서화된 구조와 **논문·메타데이터 수준에서 비교되었습니다.** 원본 데이터셋 파일과 전체 소스 레코드는 다운로드하거나 처리하지 않았습니다.
+CS-NRRM™의 구조는 \*\*퀸즐랜드 대학교(The University of Queensland)\*\*에서 공개한 독립적인 종단 데이터셋의 문서화된 구조와 **논문·메타데이터 수준에서 비교되었습니다.** 원본 데이터셋 파일과 전체 소스 레코드는 다운로드하거나 처리하지 않았습니다.
 
 이 실증은 원문 논문에 명시된 공개 종단 피부 이미지 구조와 대표 시퀀스를 사용하여, 문서화된 시간적 관계가 CS-NRRM™의 **시간 순서(chronology), 연속성(continuity), 관찰 맥락(observation context), 출처 정보(provenance), 해석 경계(interpretation boundaries)** 요소와 구조적으로 호환되는지를 평가했습니다.
 
-이는 **논문 수준의 구조적 호환성 실증(publication-level structural compatibility demonstration)**이며, 원본 레코드 분석, 레코드 수준 포터빌리티 테스트, 독립적 검증(independent validation), 임상적 검증 또는 실제 운영 인프라 배포를 의미하지 않습니다.
+이는 \*\*논문 수준의 구조적 호환성 실증(publication-level structural compatibility demonstration)\*\*이며, 원본 레코드 분석, 레코드 수준 포터빌리티 테스트, 독립적 검증(independent validation), 임상적 검증 또는 실제 운영 인프라 배포를 의미하지 않습니다.
 
 ### 외부 실증 문서
 
@@ -282,14 +304,11 @@ CS-NRRM™의 구조는 **퀸즐랜드 대학교(The University of Queensland)**
 
 ### 외부 원본 데이터셋
 
-**Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025)**
-*A longitudinal dataset of tile and corresponding dermoscopic images with metadata for identifying skin cancers.*
+**Ghahari, N., Caffery, L., Betz-Stablein, B., et al. (2025)** *A longitudinal dataset of tile and corresponding dermoscopic images with metadata for identifying skin cancers.*
 
-**데이터셋 공개 기관:** The University of Queensland
-**Dataset DOI:** 10.48610/a13deaf
+**데이터셋 공개 기관:** The University of Queensland **Dataset DOI:** 10.48610/a13deaf
 
-**관련 논문:** *Scientific Data*, 12, 1602 (2025)
-**Publication DOI:** 10.1038/s41597-025-05880-2
+**관련 논문:** *Scientific Data*, 12, 1602 (2025) **Publication DOI:** 10.1038/s41597-025-05880-2
 
 해당 외부 데이터셋과 논문은 CS-NRRM™과 독립적으로 생성되었습니다.
 
@@ -323,8 +342,8 @@ CS-NRRM™은 현재 초기 단계의 프로젝트입니다.
 
 모든 협력은 개인정보 보호, 연구 윤리, 지식재산권, 라이선스 정책 및 CS-NRRM™의 비의료적 관찰 경계를 존중해야 합니다.
 
-**신창훈 (Changhun Shin)**  
-Founder of CS-NRRM™  
+**신창훈 (Changhun Shin)**\
+Founder of CS-NRRM™\
 Republic of Korea
 
 [→ 공식 연구 및 기술 협력 문의](https://www.cs-nrrm.com/contact)
@@ -344,13 +363,10 @@ CS-NRRM™의 프레임워크, 문서, 구조화 자료 및 관련 지식 자산
 
 허용 범위와 제한 조건은 라이선스 원문을 따릅니다.
 
-자세한 내용은 [LICENSE.md](LICENSE.md)를 참조하십시오.
+자세한 내용은 [LICENSE.md](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md)를 참조하십시오.
 
 ---
 
 ## 🔍 주요 용어
 
-`CS-NRRM` · `CSNRRM` · `Changhun Shin` · `신창훈` ·
-`AI-readable longitudinal data infrastructure` ·
-`continuity-based structural observation` ·
-`longitudinal archive` · `non-medical framework`
+`CS-NRRM` · `CSNRRM` · `Changhun Shin` · `신창훈` · `AI-readable longitudinal data infrastructure` · `continuity-based structural observation` · `longitudinal archive` · `non-medical framework`
