@@ -131,6 +131,12 @@
 
     "subjectOf": [
       {
+        "@type": "WebPage",
+        "name": "NLM Dataset Catalog Record — CS-NRRM™ Public Observation Sample (585 Records)",
+        "url": "https://datasetcatalog.nlm.nih.gov/dataset?q=0003528588",
+        "description": "U.S. National Library of Medicine (NLM) Dataset Catalog record ID 0003528588 for the public 585-record structural demonstration sample (DOI: 10.5281/zenodo.24771995). Listing confirmed by the creator on December 11, 2026. Catalog inclusion improves dataset discoverability but does not imply endorsement, institutional affiliation, scientific validation, independent technical validation, or clinical validation by NLM or NIH."
+      },
+      {
         "@type": "CreativeWork",
         "name": "CS-NRRM™ Validator v2.2 Technical Documentation",
         "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",
@@ -168,6 +174,11 @@
   },
 
   "subjectOf": [
+    {
+      "@type": "CreativeWork",
+      "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/FOUNDER-STORY.md",
+      "name": "Founder Story — Origin and Evolution of CS-NRRM™"
+    },
     {
       "@type": "CreativeWork",
       "url": "https://www.cs-nrrm.com/official-documents/official-declaration/official-declaration-english",
