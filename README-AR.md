@@ -157,6 +157,14 @@ Chronology over disconnected events.
 - معرف الملاحظة التالية (`next_observation_id`) / *Next observation identifier*
 - تنسيق CSV قابل للقراءة آلياً / *Machine-readable CSV format*
 
+## فحص مستقل لبنية ملف CSV العام
+
+فحص [@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) عدد 585 سجلًا باستخدام برنامج Python مستقل. كانت المعرّفات فريدة وظهر كل رقم ضمن التسلسل 1–585 مرة واحدة وتطابقت الروابط في 584 زوجًا متجاورًا. لم يكشف الفحص عن تعارض في التواريخ بين 34 سجلًا بدقة السنة و551 سجلًا بدقة اليوم.
+
+يقتصر الفحص على الاتساق الداخلي للعينة العامة. وفي تجربة منفصلة أعاد المؤسس اختبار حالتين اصطناعيتين بمساعدة الذكاء الاصطناعي باستخدام Validator v2.2.0.
+
+[نطاق الفحص والنتائج](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ## التحقق الهيكلي والموارد التقنية العامة (Structural Validation & Technical Resources)
 
 تدعم أداة CS-NRRM™ Validator v2.2 التحقق الهيكلي من سجلات الملاحظة الطولية، بما في ذلك الاتساق الزمني واستمرارية الملاحظات والعلاقات بين السجلات وعدم اليقين الزمني.

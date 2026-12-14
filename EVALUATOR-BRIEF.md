@@ -342,6 +342,10 @@ Technical resources:
 - [Comparison Demonstration](./validator/v2.2/comparison-demo-v1)
 - [AI-Assisted Technical Reviews](./validator/v2.2/external-reviews)
 
+### How to assess the independent sample check
+
+Compare the [published script and output](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10) with the [pinned CSV](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv). @nootxlm checked the sample with a separate script. The [founder’s AI-assisted reproduction](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/9) used unchanged Validator v2.2.0 on two synthetic cases. Count the former as evidence of sample consistency only. Neither exercise certifies the validator. [Methods and results](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md).
+
 ---
 
 ## 6. External Dataset Demonstration

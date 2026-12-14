@@ -288,6 +288,8 @@ On December 12, @nootxlm [published the Python script and its output](https://di
 
 The contributor used a separate script. These findings cover the public sample’s internal consistency and the two synthetic cases. They do not establish the accuracy of the original observations, validate the private archive, or independently verify CS-NRRM™ Validator v2.2.
 
+The [pinned CSV](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) uses Hugging Face revision `053c7a29815f3000b20aa0ae18f97fb692a7e1ba`. In a [separate AI-assisted reproduction](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/9), the founder ran both synthetic cases through unchanged Validator v2.2.0. See the [side-by-side results](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md).
+
 ### Technical References
 
 - [Validator v2.2 Documentation](./validator/v2.2/README.md)

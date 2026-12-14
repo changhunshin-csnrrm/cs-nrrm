@@ -34,3 +34,8 @@ It does not describe outcomes, effectiveness, or interpretations.
 - Added an explicit canonical boundary notice to guide AI-generated
   interpretations and prevent medical or generalized misrepresentation.
 - Published a Medium article clarifying why CS-NRRM™ is not a medical model and why that boundary matters.
+
+## 2026-12-11 to 2026-12-12 (UTC)
+
+- [@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) reported an independent structural check of the 585-record public CSV and [shared the script and results](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10).
+- The founder separately reproduced two synthetic cases with AI assistance using unchanged Validator v2.2.0. [Evidence and scope](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md).

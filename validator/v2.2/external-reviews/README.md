@@ -1,13 +1,17 @@
-# CS-NRRM™ Validator v2.2 — External AI Reviews
+# CS-NRRM™ Validator v2.2 — External Reviews and Sample Checks
 
 This directory preserves AI-assisted technical reviews and reproduction evidence for CS-NRRM™ Validator v2.2.
 
-## Review sources
+## Independent public sample check
+
+[@nootxlm’s December 2026 check](nootxlm-2026-12-12/README.md) used a separate Python script on the public CSV. The founder’s AI-assisted run on synthetic inputs is documented separately within that report. The AI review evidence below concerns Validator v2.2.
+
+## AI review sources
 
 - Grok (2026-11-24): AI-reported technical review and reproduction results.
 - Claude (2026-11-24): AI-reported technical review, additional tests, mutation tests, and locally reproduced Windows execution logs.
 
-## Evidence boundaries
+## AI review evidence boundaries
 
 - AI-reported results are distinguished from locally executed test logs.
 - The Windows test suite completed 55 tests successfully (39 existing tests plus 16 Claude-proposed tests).

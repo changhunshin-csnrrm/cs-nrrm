@@ -140,6 +140,14 @@ CS-NRRM™의 공개 대표 관찰 데이터셋은 원본 12년 개인 종단 �
 - 다음 관찰 식별자(next_observation_id)
 - 기계 판독 가능한 CSV 형식
 
+### 공개 CSV 독립 구조 검사
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6)이 별도의 Python 코드로 585건을 점검했습니다. ID는 모두 고유했고 순번 1–585는 각각 한 번씩 나타났습니다. 인접한 584쌍의 양방향 연결이 일치했고, 연도만 있는 34건과 일자까지 있는 551건에서 날짜 충돌이 발견되지 않았습니다.
+
+검사 범위는 공개 표본의 내부 일관성입니다. 창립자는 별도로 AI의 도움을 받아 Validator v2.2.0으로 두 가지 가상 사례를 재현했습니다.
+
+[검사 범위와 결과](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ### 구조 검증 및 공개 기술 자료
 
 CS-NRRM™ Validator v2.2는 종단 관찰 기록의 시간 순서, 연속성, 기록 간 관계 및 시간적 불확실성에 대한 구조적 검증을 지원합니다.

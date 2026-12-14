@@ -126,6 +126,10 @@ These results document developer-executed technical testing within a defined sco
 
 External researchers are encouraged to independently inspect the source code, reproduce the tests, and report discrepancies.
 
+### Independent sample check and founder reproduction
+
+@nootxlm used a [separate script](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10) to check 585 public records. The founder [reproduced two synthetic cases](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/9) with AI assistance using unchanged Validator v2.2.0. The external check did not test this validator. [Compare the results](external-reviews/nootxlm-2026-12-12/README.md).
+
 ## Data and Interpretation Boundaries
 
 The representative CSV is distinct from the founder's original 12-year personal observation archive.

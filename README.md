@@ -281,6 +281,14 @@ The 585 records remain a non-medical structural demonstration sample, separate f
 * `previous_observation_id` and `next_observation_id` preserve sequential relationships
 * Machine-readable CSV format
 
+### Independent check of the public CSV
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) used a separate Python script to check 585 records. All IDs were unique, sequence numbers 1–585 appeared exactly once and links agreed across 584 adjacent pairs. The script found no date conflicts among 34 year-only and 551 day-level records.
+
+The check covers internal consistency only. The founder separately ran two synthetic cases with AI assistance using Validator v2.2.0.
+
+[Scope and results](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ### Structural Validation & Technical Resources
 
 CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.

@@ -169,6 +169,10 @@ Catalog inclusion does not imply endorsement, institutional affiliation, peer re
 
 For citation of the dataset itself, use its Zenodo DOI. Cite the NLM record when referring to catalog inclusion. See [AI Citation & Interpretation Guide](./AI_CITATION_GUIDE.md).
 
+### Independent check of the public sample
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) reported unique IDs for all 585 records, consistent links across 584 adjacent pairs and no date conflicts at [revision `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv). This [structural check](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) concerns internal consistency only. It does not establish source accuracy or cover the private archive.
+
 ---
 
 ## 4. Public Dataset Schema
