@@ -157,6 +157,14 @@ Det offentliga representativa observationsurvalet för CS-NRRM™ innehåller 58
 - Identifierare för nästa observation (`next_observation_id`) / *Next observation identifier*
 - Maskinläsbart CSV-format / *Machine-readable CSV format*
 
+## Oberoende kontroll av den offentliga CSV-filen
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) granskade 585 poster med ett eget Python-skript. Alla ID:n var unika, varje nummer i serien 1–585 förekom en gång och länkarna stämde för alla 584 intilliggande par. Inga datumkonflikter upptäcktes bland 34 poster med enbart årtal och 551 med exakta datum.
+
+Kontrollen gäller bara urvalets interna konsistens. Grundaren reproducerade separat två syntetiska fall med AI-stöd och Validator v2.2.0.
+
+[Omfattning och resultat](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ## Strukturell validering och offentliga tekniska resurser (Structural Validation & Technical Resources)
 
 CS-NRRM™ Validator v2.2 stöder strukturell validering av longitudinella observationsposter, inklusive kronologisk konsistens, observationskontinuitet, relationer mellan poster och tidsmässig osäkerhet.

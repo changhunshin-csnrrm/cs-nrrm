@@ -158,6 +158,14 @@ CS-NRRM™の公開代表観察サンプルは、元の12年間の個人的な�
 - 次の観察識別子 (`next_observation_id`) / *Next observation identifier*
 - 機械可読CSV形式 / *Machine-readable CSV format*
 
+## 公開CSVの独立した構造検査
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) は独自の Python スクリプトで585件を検査しました。IDの重複はなく、連番1–585は各番号が一度ずつ現れ、隣接する584組の双方向リンクはすべて一致しました。年のみの34件と日単位の551件に日付の矛盾は検出されませんでした。
+
+検査対象は公開サンプルの内部整合性に限られます。創設者は別途、AIの支援を受けて Validator v2.2.0 で二つの合成事例を再現しました。
+
+[検査範囲と結果](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ## 構造的検証および公開技術資料 (Structural Validation & Technical Resources)
 
 CS-NRRM™ Validator v2.2は、長期観察記録の時系列の整合性、観察の継続性、レコード間の関係、および時間的不確実性に関する構造的検証を支援します。

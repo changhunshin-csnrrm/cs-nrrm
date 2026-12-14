@@ -140,6 +140,14 @@ Il campione pubblico rappresentativo di CS-NRRM™ contiene 585 record di osserv
 - Identificatore dell'osservazione successiva (`next_observation_id`)
 - Formato CSV leggibile dalle macchine
 
+## Verifica indipendente del CSV pubblico
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) ha esaminato 585 record con un proprio script Python. Gli ID erano univoci, ogni numero della sequenza 1–585 compariva una sola volta e i collegamenti coincidevano per tutte le 584 coppie adiacenti. Nessun conflitto rilevato tra le 34 date con il solo anno e le 551 precise al giorno.
+
+La verifica riguarda solo la coerenza interna del campione. Separatamente, il fondatore ha riprodotto due casi sintetici con il supporto dell’IA e di Validator v2.2.0.
+
+[Ambito e risultati](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ## Validazione Strutturale e Risorse Tecniche Pubbliche
 
 CS-NRRM™ Validator v2.2 supporta la validazione strutturale dei registri longitudinali di osservazione, inclusi la coerenza cronologica, la continuità delle osservazioni, le relazioni tra i record e l'incertezza temporale.

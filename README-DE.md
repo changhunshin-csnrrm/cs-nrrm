@@ -141,6 +141,14 @@ Die öffentliche repräsentative Beobachtungsstichprobe von CS-NRRM™ enthält 
 - Kennung der nachfolgenden Beobachtung (`next_observation_id`)
 - Maschinenlesbares CSV-Format
 
+## Unabhängige Strukturprüfung der öffentlichen CSV-Datei
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) prüfte 585 Einträge mit einem eigenen Python-Skript. Alle IDs waren eindeutig, die Nummern 1–585 kamen je einmal vor und die Verweise aller 584 benachbarten Paare stimmten überein. Bei 34 Jahresangaben und 551 tagesgenauen Daten gab es keine erkannten Datumswidersprüche.
+
+Die Prüfung betrifft nur die interne Konsistenz der Stichprobe. Der Gründer überprüfte separat zwei synthetische Fälle mit KI-Unterstützung und Validator v2.2.0.
+
+[Umfang und Ergebnisse](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ## Strukturelle Validierung und öffentliche technische Ressourcen
 
 CS-NRRM™ Validator v2.2 unterstützt die strukturelle Validierung longitudinaler Beobachtungsaufzeichnungen hinsichtlich chronologischer Konsistenz, Beobachtungskontinuität, Beziehungen zwischen Einträgen und zeitlicher Unsicherheit.

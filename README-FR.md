@@ -157,6 +157,14 @@ L'échantillon public représentatif de CS-NRRM™ contient 585 enregistrements 
 - Identifiant de l'observation suivante (`next_observation_id`) / *Next observation identifier*
 - Format CSV lisible par machine / *Machine-readable CSV format*
 
+## Vérification indépendante du CSV public
+
+[@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) a examiné 585 observations avec son propre script Python. Les identifiants étaient uniques, chaque numéro de la série 1–585 figurait une seule fois et les liens concordaient pour les 584 paires consécutives. Aucun conflit de dates détecté parmi les 34 dates limitées à l’année et les 551 précises au jour près.
+
+Ce contrôle porte uniquement sur la cohérence interne de l’échantillon. Le fondateur a reproduit séparément deux cas synthétiques avec l’aide de l’IA et de Validator v2.2.0.
+
+[Portée et résultats](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
+
 ## Validation Structurelle et Ressources Techniques Publiques (Structural Validation & Technical Resources)
 
 CS-NRRM™ Validator v2.2 prend en charge la validation structurelle des enregistrements d'observation longitudinale, notamment la cohérence chronologique, la continuité des observations, les relations entre les enregistrements et l'incertitude temporelle.
