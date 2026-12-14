@@ -6,7 +6,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 11, 2026
+**Documentation Revision:** December 14, 2026
 
 ---
 
@@ -279,6 +279,14 @@ Temporal ambiguity and overlapping intervals are descriptive structural measurem
 The validator does not independently verify the original private archive, the authenticity of source observations, medical outcomes, or clinical findings.
 
 Row-derived identifiers and sequential links do not independently establish continuity in the original private archive.
+
+### Independent structural check of the public sample — December 11–12, 2026 (UTC)
+
+On December 11, Hugging Face contributor **@nootxlm** [reported an independent check](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) of the public CSV at revision `053c7a2`. All 585 IDs were unique, sequence numbers 1–585 each appeared once, and the previous and next links agreed across all 584 adjacent pairs. The prefix-max check found no chronological conflicts among the 34 year-only and 551 day-level records.
+
+On December 12, @nootxlm [published the Python script and its output](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10). In a separate synthetic test, the prefix-max check caught a date reversal that adjacent comparisons missed. Both checks accepted two consecutive year-only records for 2013.
+
+The contributor used a separate script. These findings cover the public sample’s internal consistency and the two synthetic cases. They do not establish the accuracy of the original observations, validate the private archive, or independently verify CS-NRRM™ Validator v2.2.
 
 ### Technical References
 
