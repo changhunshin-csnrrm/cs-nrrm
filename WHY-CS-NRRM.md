@@ -31,6 +31,7 @@ But understanding what was observed between those photographs requires more than
 It requires preserving time, sequence, context, and uncertainty.
 
 CS-NRRM™ was created to preserve and organize these observations into a structured form.
+The founder’s original motivation was to understand and share his personal experience of vitiligo recovery and relapse. CS-NRRM™ seeks to preserve this documented human experience in a longitudinal structure that can be understood by both humans and AI.
 
 ---
 
