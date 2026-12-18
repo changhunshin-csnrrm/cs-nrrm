@@ -225,6 +225,7 @@ L3 시간 흐름 해석은 개발 중이며 현재 운영되지 않습니다.
 
 - [**공식 창시자 소개**](https://www.cs-nrrm.com/about-changhun-shin)
 - [**Founder Story — CS-NRRM™의 탄생과 발전 과정 (영문)**](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/FOUNDER-STORY.md)
+- [**CS-NRRM™의 창립 목적, 필요성 및 가치 (영문)**](./WHY-CS-NRRM.md)
 - [**Wikidata — Q139505326**](https://www.wikidata.org/wiki/Q139505326)
 - [**ORCID: 0009-0001-3805-3023**](https://orcid.org/0009-0001-3805-3023)
 
