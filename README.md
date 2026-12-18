@@ -72,6 +72,7 @@ evolution, and challenges of privacy and
 independent technical validation.
 
 👉 [Read the Founder Story](./FOUNDER-STORY.md)
+👉 [Read the Founder's Vision — From One Person's 12 Years to a Map of Human Time](https://www.cs-nrrm.com/about-changhun-shin/founders-vision)
 
 ---
 
