@@ -74,6 +74,16 @@ independent technical validation.
 👉 [Read the Founder Story](./FOUNDER-STORY.md)
 👉 [Read the Founder's Vision — From One Person's 12 Years to a Map of Human Time](https://www.cs-nrrm.com/about-changhun-shin/founders-vision)
 
+### CS-NRRM™ Time Map v0.6.1
+
+A non-medical research prototype designed to preserve recorded observation sequence, original date precision, explicit relationships, and temporal uncertainty.
+
+**Status:** Prepared for limited external technical review.
+
+Access to the executable prototype requires explicit founder approval.
+
+[Official Time Map Overview and Technical Review Invitation](https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-time-map)
+
 ---
 
 ## 🔹 Core Concept
