@@ -8,6 +8,8 @@
 
 **Documentation Revision:** December 14, 2026
 
+> **Dated clarification — December 23, 2026:** The historical text below is preserved. For current interpretation the original personal observation archive covers 2013–2025; the framework began before dataset completion in March 2026, and infrastructure research continued thereafter. Earlier references to 2013–2026 as the original archive period should be read in light of this [founder-confirmed development history](RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md). The separately documented 2026 research-era observations do not extend the original archive period.
+
 ---
 
 ## 1. Overview
@@ -289,6 +291,20 @@ On December 12, @nootxlm [published the Python script and its output](https://di
 The contributor used a separate script. These findings cover the public sample’s internal consistency and the two synthetic cases. They do not establish the accuracy of the original observations, validate the private archive, or independently verify CS-NRRM™ Validator v2.2.
 
 The [pinned CSV](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) uses Hugging Face revision `053c7a29815f3000b20aa0ae18f97fb692a7e1ba`. In a [separate AI-assisted reproduction](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/9), the founder ran both synthetic cases through unchanged Validator v2.2.0. See the [side-by-side results](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md).
+
+### Project development and external research milestones — December 13–22, 2026
+
+The following entries concern project development and technical discussion, rather than dates of original personal observations.
+
+**December 13, 2026 — Cross-domain structural comparison.** In an [AI-assisted comparison](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/14) using HeadlineArena US Macro RLVR Preview v0.3, the founder reported that an availability-time sidecar reproduced 121 snapshot hashes without changing the original records. Under the tested conditions, explicit sequence numbers and bidirectional links added no accuracy or error-detection benefit over the existing timestamp-based baseline. This is a bounded comparison, not a general demonstration of portability or independent validation.
+
+**December 14, 2026 (UTC) — Separate external Validator review.** In a [public forum report](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/19), @nootxlm reported reviewing Validator v2.2.0 at revision `b3468e263fc0b9d03a65c265474193c9e0ef8b2a` with synthetic cases. The reviewer reported 39/39 existing tests passing, conducted 15 additional behavioral cases and three scale sizes, and identified limitations. This was a preliminary external technical assessment, not certification or an independent assessment of the private archive. See the [external review summary](validator/v2.2/external-reviews/README.md).
+
+**December 22, 2026 — Time Map research prototype.** The founder introduced [CS-NRRM™ Time Map v0.6.1](https://www.cs-nrrm.com/cs-nrrm/cs-nrrm-time-map) as a non-medical research prototype for preserving recorded sequence, date precision, explicit relationships and temporal uncertainty. It reached internal stabilization and was prepared for limited external technical review. Executable access requires explicit founder approval; it is not a public executable release or a production-ready system. See also the [Founder's Vision](https://www.cs-nrrm.com/about-changhun-shin/founders-vision).
+
+**December 22, 2026 — External research contribution.** Changhun Shin's question about date precision and AI evaluation prompted a small follow-up experiment by Benny Goldstein of the Benny Labs Foundation. Section 8.1 of the working paper compares a rule-based date check with AI graders on synthetic records. The paper's Credits acknowledge the question under Shin's Hugging Face username, `changhunshin`. This is acknowledgment of a research question, not co-authorship, institutional endorsement or independent validation of CS-NRRM™. [Working paper, Section 8.1](https://bennylabs.org/answer-checked-ledger/paper/#s8-rule) · [Forum report](https://discuss.huggingface.co/t/how-much-do-you-trust-model-graded-evals-for-open-ended-responses/193761/34).
+
+The [founder’s research and development milestones](https://www.cs-nrrm.com/about-changhun-shin) provide additional context. These entries do not change the original observation data, chronology links, date precision, governance or licensing boundaries.
 
 ### Technical References
 

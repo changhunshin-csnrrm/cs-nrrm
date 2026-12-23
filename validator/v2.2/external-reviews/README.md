@@ -6,6 +6,21 @@ This directory preserves AI-assisted technical reviews and reproduction evidence
 
 [@nootxlm’s December 2026 check](nootxlm-2026-12-12/README.md) used a separate Python script on the public CSV. The founder’s AI-assisted run on synthetic inputs is documented separately within that report. The AI review evidence below concerns Validator v2.2.
 
+## Separate external Validator review — December 14, 2026 (UTC)
+
+[@nootxlm's public forum report](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/19) describes a later assessment of Validator v2.2.0 itself at revision `b3468e263fc0b9d03a65c265474193c9e0ef8b2a`, using synthetic records only. This is distinct from the December 11–12 public CSV check with the contributor's own script.
+
+### Reviewer-reported findings
+
+- The reviewer reported that the validator file matched the published hash and the existing suite passed 39/39 on Python 3.12.3.
+- The reviewer described 15 additional behavioral cases and three scale sizes. The original scripts and execution logs for this later review are not reproduced in this summary.
+- The reviewer noted that interval overlap and an indeterminate order are counted together in the ambiguity metric, even in some cases where an inversion is impossible.
+- Month precision, timezone-suffixed times and leap seconds are outside the tested implementation's supported precision set.
+- Certain provenance metadata checks establish field presence rather than semantic correctness; reporting denominators can include invalid records.
+- The all-pairs overlap calculation has quadratic growth, which places a limitation on scaling to substantially larger datasets.
+
+These are the reviewer's reported observations, not results independently reproduced for this documentation update. This preliminary external assessment is not certification of the software or independent scientific validation of the private archive. No validator implementation changes are proposed here.
+
 ## AI review sources
 
 - Grok (2026-11-24): AI-reported technical review and reproduction results.
