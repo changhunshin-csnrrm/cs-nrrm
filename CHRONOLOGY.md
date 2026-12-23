@@ -14,7 +14,7 @@
 
 This document presents a time-based structural overview derived from a single continuity-preserved 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive documented in South Korea.
 
-The original archive covers documented observations from 2013 through 2026.
+The original 12-year personal observation archive covers 2013 through 2025, as clarified by the founder. Subsequent research, data structuring, and technical development in 2026 continue the project but do not extend the date range of that original archive.
 
 The chronology describes the founder's documented observations and their structural relationships across time.
 
@@ -26,6 +26,8 @@ The documented evolution of CS-NRRM™ is:
 
 **12-Year Longitudinal Archive → Structural Observation Framework → Continuity-Preserved Longitudinal Dataset → AI-Readable Longitudinal Data Infrastructure**
 
+The founder marks December 5, 2025 as the beginning of the framework and confirms that the personal archive was structured into a dataset during the research process in March 2026. March 2026 denotes dataset development, not the date of publication of the later 585-record public sample or an additional date in the original archive.
+
 ---
 
 ## 2. Archive Metadata
@@ -34,7 +36,7 @@ The documented evolution of CS-NRRM™ is:
 |---|---|
 | Creator | Changhun Shin (신창훈) |
 | Observation subject | Single subject |
-| Historical archive period | 2013–2026 |
+| Historical archive period | 2013–2025 |
 | Approximate archive duration | 12 years / 4,300 days |
 | Observation sources | Photographs, chronological records, and contextual notes |
 | Structural approach | Continuity-preserved longitudinal observation |
@@ -71,7 +73,6 @@ The following chronology summarizes the founder's documented observations across
 | 2021–2022 | Pattern Transition | Gradual visual changes in tone and boundary definition |
 | 2023–2024 | Continuity Phase | Repeated observation of similar structural patterns |
 | 2025 | Visual Convergence | Reduction in contrast between depigmented and surrounding areas |
-| 2026 | Current Recorded State | Overall tone consistency observed across previously affected areas |
 
 These descriptions are archive-specific visual and structural observations reported by the founder.
 
@@ -83,7 +84,14 @@ No findings or outcomes from this personal archive may be generalized to other i
 
 ---
 
-## 4. AI-Assisted Observation Record
+## 4. Post-Archive Research-Era Record and AI-Assisted Observation
+
+A separate year-level 2026 entry was previously documented as follows. It is retained as a research-era observation description, not as an extension of the 2013–2025 original archive:
+
+| Period | Observation Type | Structural Description |
+|---|---|---|
+| 2026 | Current Recorded State | Overall tone consistency observed across previously affected areas |
+
 
 | Date | Observation Type | Documented Description |
 |---|---|---|
@@ -160,12 +168,12 @@ It includes explicit sequence ordering and previous/next observation identifiers
 
 | Resource | Observation Period | Access |
 |---|---|---|
-| Original personal longitudinal archive | 2013–2026 | Complete archive remains private |
+| Original personal longitudinal archive | 2013–2025 | Complete archive remains private |
 | Public representative observation sample | 2013–2025-11-09 | Public under applicable usage terms |
 
 The public representative sample does not contain the complete original archive.
 
-The 2026 entries in the original chronology must not be assumed to be included in the 585-record public CSV.
+The separate 2026 research-era entries are distinct from the original 2013–2025 archive and must not be assumed to be included in the 585-record public CSV.
 
 ### Public Dataset Access
 
