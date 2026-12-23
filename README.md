@@ -54,6 +54,8 @@ The documented evolution of CS-NRRM™ is:
 
 The original 12-year archive remains the historical foundation of CS-NRRM™, while each subsequent stage reflects the documented structural development of the project.
 
+**December 23, 2026 — Founder clarification:** The original archive covered 2013–2025. The framework began in December 2025, before the archive-based dataset was completed in March 2026. The completed dataset became the basis for ongoing infrastructure research and subsequent Time Map development. The complete original archive remains private. [Dated research and development history](RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 ### The Story Behind CS-NRRM™
 
 **Recovery came first. AI came later. The data remained.**

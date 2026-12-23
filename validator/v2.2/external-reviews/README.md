@@ -1,6 +1,6 @@
 # CS-NRRM™ Validator v2.2 — External Reviews and Sample Checks
 
-This directory indexes external technical feedback, public-sample checks, AI-assisted technical reviews and reproduction evidence for CS-NRRM™ Validator v2.2.
+This directory preserves AI-assisted technical reviews and reproduction evidence for CS-NRRM™ Validator v2.2.
 
 ## Independent public sample check
 
