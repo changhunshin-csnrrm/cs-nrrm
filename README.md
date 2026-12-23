@@ -300,6 +300,20 @@ The check covers internal consistency only. The founder separately ran two synth
 
 [Scope and results](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md) · [CSV `053c7a2`](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample/resolve/053c7a29815f3000b20aa0ae18f97fb692a7e1ba/representative_observation_sample.csv) · [Python](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10)
 
+### Separate external Validator review — December 14, 2026 (UTC)
+
+In a later [forum report](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/19), @nootxlm described a review of Validator v2.2.0 itself at revision `b3468e263fc0b9d03a65c265474193c9e0ef8b2a`, using synthetic records. The reviewer reported that all 39 existing tests passed and described 15 additional behavioral cases and three scale sizes, including limitations in temporal ambiguity reporting, supported date precision, provenance fields, and scalability.
+
+This is a preliminary, reviewer-reported technical assessment, separate from the December 11–12 public CSV check. It is not certification of the validator or independent validation of the complete archive. [Review scope and limitations](validator/v2.2/external-reviews/README.md).
+
+### External research contribution — December 22, 2026
+
+A question by Changhun Shin about AI-generated dates exceeding the precision of a source record prompted a follow-up experiment by Benny Goldstein (Benny Labs Foundation). The experiment is described in Section 8.1 of his December 2026 working paper, *Can AIs Predict Which Ideas Will Work? An Answer-Checked Ledger for AI Roundtables*, and acknowledges Shin's question in the Credits under the username `changhunshin`.
+
+The experiment used short synthetic records with the sources available to the AI graders. It is an external research contribution by question, not co-authorship of the paper or validation of CS-NRRM™ or its dataset.
+
+[Working paper, Section 8.1](https://bennylabs.org/answer-checked-ledger/paper/#s8-rule) · [Hugging Face discussion](https://discuss.huggingface.co/t/how-much-do-you-trust-model-graded-evals-for-open-ended-responses/193761/34) · [Research milestones](CHRONOLOGY.md)
+
 ### Structural Validation & Technical Resources
 
 CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.
