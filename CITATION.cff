@@ -24,8 +24,10 @@ abstract: >
   observation-level records, including 34 records with year-only dates.
   The framework preserves chronology, continuity, observational context,
   temporal uncertainty, and source provenance without artificial date
-  imputation. CS-NRRM™ Validator v2.2 supports structural validation of
-  longitudinal observation records. CS-NRRM™ remains an early-stage
+  imputation. CS-NRRM™ Validator v2.3.0 (released 2026-12-31) supports
+  structural validation of longitudinal observation records; v2.2 is
+  preserved as the previous release. AI-assisted technical review does not
+  constitute independent human verification or formal certification. CS-NRRM™ remains an early-stage
   project requiring further independent evaluation, collaborative research,
   and technical development. It does not provide medical diagnosis,
   treatment, prediction, or clinical outcome evaluation.
@@ -114,5 +116,17 @@ references:
     year: 2026
     version: "2.2.0"
     url: "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2"
+    repository-code: "https://github.com/changhunshin-csnrrm/cs-nrrm"
+    license-url: "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md"
+
+  - type: software
+    title: "CS-NRRM™ Validator v2.3.0"
+    authors:
+      - family-names: "Shin"
+        given-names: "Changhun"
+        orcid: "https://orcid.org/0009-0001-3805-3023"
+    year: 2026
+    version: "2.3.0"
+    url: "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3"
     repository-code: "https://github.com/changhunshin-csnrrm/cs-nrrm"
     license-url: "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/LICENSE.md"

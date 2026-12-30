@@ -53,7 +53,7 @@ The publication of machine-readable resources does not establish that external A
 | Original Archive Access | Private |
 | Public Representative Sample | 585 observation-level records |
 | Machine-Readable Formats | CSV, JSON, JSON-LD |
-| Structural Validation Software | CS-NRRM™ Validator v2.2.0 |
+| Structural Validation Software | [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md); v2.2.0 preserved |
 | Canonical Authority | Official Declaration |
 | Creator ORCID | 0009-0001-3805-3023 |
 
@@ -354,7 +354,8 @@ These resources form part of the documented development of CS-NRRM™ toward AI-
 | [skin-structural-observation.jsonld](./skin-structural-observation.jsonld) | Separate skin structural observation metadata |
 | [llms.txt](./llms.txt) | AI reference documentation |
 | [CITATION.cff](./CITATION.cff) | Research, dataset, and software citation metadata |
-| [validator/v2.2](./validator/v2.2) | Structural validation implementation and technical evidence |
+| [validator/v2.3](./validator/v2.3) | Current structural validator, release notes and reproducibility evidence |
+| [validator/v2.2](./validator/v2.2) | Previous structural validation implementation and historical technical evidence |
 
 The machine-readable resources support inspection, reference, and potential technical evaluation under applicable usage terms.
 
@@ -362,7 +363,15 @@ Their availability does not establish automatic AI ingestion, independent valida
 
 ---
 
-## 10. CS-NRRM™ Validator v2.2
+## 10. CS-NRRM™ Validator
+
+### Current release v2.3.0 — December 31, 2026 (KST)
+
+Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent. These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation.
+
+[Current validator](./validator/v2.3/README.md) · [Release notes](./validator/v2.3/RELEASE_NOTES_v2.3.0.md) · [Technical review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
+
+### Previous release v2.2 (historical)
 
 CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
 

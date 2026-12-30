@@ -1,0 +1,124 @@
+$ python3 compare_v2_2_v2_3.py --csv /home/claude/repo/validator/v2.2/representative_observation_sample.csv --reference /home/claude/repo/validator/v2.2/validation_result_v2_2.json --output evidence/06_compare_v2_2_v2_3.json
+# started 2026-12-30T14:34:25Z
+{
+  "runtime": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39"
+  },
+  "sha256": {
+    "v2.2": "d5f79ffbbfc648e1c1b8f3e8eda95b88290e68600edc7ccf1604eb71364b2e5d",
+    "v2.3": "5382b69d9e8c40851d94bf682ea45057c71e2e943681fa8f98872e00c5402ec7",
+    "public_csv": "745beb502ee5ed4641ce1b4226315b45973effec304ba965e9513ad7292dfa13"
+  },
+  "ignored_fields": [
+    "runtime",
+    "validator_sha256",
+    "validator_version"
+  ],
+  "source": {
+    "interval_function_identical": true,
+    "record_checks_and_temporal_logic_identical": true
+  },
+  "public_csv": {
+    "expected_count_585": {
+      "record_count": [
+        585,
+        585
+      ],
+      "issue_total": [
+        0,
+        0
+      ],
+      "differing_v2.2_fields": [],
+      "fields_only_in_v2.3": [
+        "warnings"
+      ],
+      "v2.3_warnings": 0,
+      "counts": {
+        "v2.2": {
+          "confidence_high": 503,
+          "confidence_low": 34,
+          "confidence_medium": 48,
+          "identical_timestamp_adjacent_pairs": 2,
+          "identical_timestamp_all_record_pairs": 3,
+          "overlapping_all_record_pairs_including_ties": 432,
+          "temporally_ambiguous_adjacent_pairs": 34,
+          "unknown_region": 49,
+          "unknown_time": 36,
+          "year_only_date": 34
+        },
+        "v2.3": {
+          "confidence_high": 503,
+          "confidence_low": 34,
+          "confidence_medium": 48,
+          "identical_timestamp_adjacent_pairs": 2,
+          "identical_timestamp_all_record_pairs": 3,
+          "overlapping_all_record_pairs_including_ties": 432,
+          "temporally_ambiguous_adjacent_pairs": 34,
+          "unknown_region": 49,
+          "unknown_time": 36,
+          "year_only_date": 34
+        }
+      }
+    },
+    "no_options": {
+      "record_count": [
+        585,
+        585
+      ],
+      "issue_total": [
+        0,
+        0
+      ],
+      "differing_v2.2_fields": [],
+      "fields_only_in_v2.3": [
+        "warnings"
+      ],
+      "v2.3_warnings": 0
+    },
+    "max_date_2020-01-01": {
+      "record_count": [
+        585,
+        585
+      ],
+      "issue_total": [
+        299,
+        299
+      ],
+      "differing_v2.2_fields": [],
+      "fields_only_in_v2.3": [
+        "warnings"
+      ],
+      "v2.3_warnings": 0
+    }
+  },
+  "checked_in_reference_json": {
+    "sha256": "b5417f43472a65e6a931edbdd5ad4cc11ce531c2a313a6e5acda415d0f295224",
+    "differing_fields": []
+  },
+  "synthetic": {
+    "seed": 20261230,
+    "cases": 5000,
+    "cases_without_issues": 107,
+    "cases_per_issue_type": {
+      "date_after_max_date": 1832,
+      "date_interval_exceeds_max_date": 1100,
+      "definite_chronological_inversion": 3985,
+      "duplicate_id": 30,
+      "id_sequence": 170,
+      "invalid_confidence_level": 146,
+      "invalid_timestamp": 1393,
+      "missing_or_extra_field": 743,
+      "next_link": 279,
+      "nonadjacent_chronological_inversion": 3638,
+      "noncanonical_region_whitespace": 4159,
+      "previous_link": 285,
+      "sequence_order": 166,
+      "unexpected_record_count": 2288
+    },
+    "mismatch_count": 0,
+    "mismatches": []
+  },
+  "behaviour_preserved": true
+}
+# exit code 0

@@ -1,0 +1,141 @@
+{
+  "runtime": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39"
+  },
+  "all_as_listed": true,
+  "probes": {
+    "control: valid CSV": {
+      "v2.2": {
+        "exit_code": 0,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {},
+        "last_stderr_line": ""
+      },
+      "v2.3": {
+        "exit_code": 0,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {},
+        "last_stderr_line": ""
+      }
+    },
+    "P01 unterminated quote hides 100 lines, expected count 1": {
+      "v2.2": {
+        "exit_code": 0,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {},
+        "last_stderr_line": ""
+      },
+      "v2.3": {
+        "exit_code": 1,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {
+          "csv_parse_error": 1,
+          "empty_dataset": 1,
+          "schema": 1,
+          "unexpected_record_count": 1
+        },
+        "last_stderr_line": ""
+      }
+    },
+    "P02 output is a hard link to the input": {
+      "v2.2": {
+        "exit_code": 0,
+        "traceback": false,
+        "input_preserved": false,
+        "last_stderr_line": ""
+      },
+      "v2.3": {
+        "exit_code": 2,
+        "traceback": false,
+        "input_preserved": true,
+        "last_stderr_line": "validate_csnrrm_v2_3.py: error: --output cannot overwrite input CSV (same file, including links)"
+      }
+    },
+    "P03 output file already exists": {
+      "v2.2": {
+        "exit_code": 0,
+        "traceback": false,
+        "input_preserved": true,
+        "existing_file_preserved": false,
+        "last_stderr_line": ""
+      },
+      "v2.3": {
+        "exit_code": 2,
+        "traceback": false,
+        "input_preserved": true,
+        "existing_file_preserved": true,
+        "last_stderr_line": "validate_csnrrm_v2_3.py: error: --output already exists; choose a new file name"
+      }
+    },
+    "P04 output directory is missing": {
+      "v2.2": {
+        "exit_code": 1,
+        "traceback": true,
+        "input_preserved": true,
+        "last_stderr_line": "FileNotFoundError: [Errno 2] No such file or directory: '<tmp>/missing/out.json'"
+      },
+      "v2.3": {
+        "exit_code": 3,
+        "traceback": false,
+        "input_preserved": true,
+        "last_stderr_line": "error: output directory does not exist: <tmp>/missing"
+      }
+    },
+    "P05 empty --max-date": {
+      "v2.2": {
+        "exit_code": 0,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {},
+        "last_stderr_line": ""
+      },
+      "v2.3": {
+        "exit_code": 2,
+        "traceback": false,
+        "input_preserved": true,
+        "last_stderr_line": "validate_csnrrm_v2_3.py: error: --max-date must be a valid YYYY-MM-DD"
+      }
+    },
+    "P11 cutoff earlier than the record (control)": {
+      "v2.2": {
+        "exit_code": 1,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {
+          "date_after_max_date": 1
+        },
+        "last_stderr_line": ""
+      },
+      "v2.3": {
+        "exit_code": 1,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {
+          "date_after_max_date": 1
+        },
+        "last_stderr_line": ""
+      }
+    },
+    "P14 non-ASCII output name on a cp1252 console": {
+      "v2.2": {
+        "exit_code": 1,
+        "traceback": true,
+        "input_preserved": true,
+        "issue_counts": {},
+        "last_stderr_line": "UnicodeEncodeError: 'charmap' codec can't encode characters in position 17-18: character maps to <undefined>"
+      },
+      "v2.3": {
+        "exit_code": 0,
+        "traceback": false,
+        "input_preserved": true,
+        "issue_counts": {},
+        "last_stderr_line": ""
+      }
+    }
+  }
+}

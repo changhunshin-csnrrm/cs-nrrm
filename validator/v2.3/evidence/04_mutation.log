@@ -1,0 +1,114 @@
+$ python3 mutate_v2_3.py --json evidence/04_mutation.json
+# started 2026-12-30T14:31:47Z
+Baseline: PASS (101 tests passed)
+ok  [A] KILLED   adjacent inversion > to >= -- failures=6, skipped=1; first: test_midnight_overlap_both_directions
+ok  [A] KILLED   adjacent overlap inclusive to strict -- failures=1, skipped=1; first: test_midnight_overlap_both_directions
+ok  [A] KILLED   nonadjacent > to >= -- failures=1, skipped=1; first: test_nonadjacent_equal_boundary_is_not_inversion
+ok  [A] KILLED   nonadjacent candidate > to >= -- failures=1, skipped=1; first: test_equal_latest_start_keeps_first_witness
+ok  [A] KILLED   global overlap inclusive to strict -- failures=4, skipped=1; first: test_midnight_overlap_both_directions
+ok  [A] KILLED   drop previous_link check -- failures=1, skipped=1; first: test_previous_link
+ok  [A] KILLED   drop next_link check -- failures=1, skipped=1; first: test_next_link
+ok  [A] KILLED   drop sequence_order check -- failures=1, skipped=1; first: test_sequence_order
+ok  [A] KILLED   drop id_sequence check -- failures=10, skipped=1; first: test_id_sequence
+ok  [A] KILLED   drop duplicate_id check -- failures=2, skipped=1; first: test_duplicate
+ok  [A] KILLED   drop schema check -- failures=1, skipped=1; first: test_schema
+ok  [A] KILLED   drop max_date after check -- failures=3, skipped=1; first: test_max_date
+ok  [A] KILLED   drop max_date interval straddle -- failures=1, skipped=1; first: test_max_date
+ok  [A] KILLED   drop missing_or_extra_field -- failures=4, skipped=1; first: test_missing_field
+ok  [A] KILLED   confidence set add unknown -- failures=1, skipped=1; first: test_confidence
+ok  [A] KILLED   year range 1..9998 to 0..9999 -- failures=1, skipped=1; first: test_year_zero_and_9999_report_validator_message
+ok  [A] KILLED   year-only requires unknown drop -- failures=1, skipped=1; first: test_bad_dates
+ok  [A] KILLED   unknown_region case insensitive to sensitive -- errors=1, skipped=1; first: test_counts_unknown
+ok  [A] KILLED   tie both sites to starts equal -- failures=3, skipped=1; first: test_midnight_overlap_both_directions
+ok  [A] KILLED   drop empty_dataset -- failures=1, skipped=1; first: test_empty
+ok  [A] KILLED   drop expected_count -- failures=2, skipped=1; first: test_cli
+ok  [A] KILLED   drop confidence tally -- errors=1, skipped=1; first: test_valid_and_hashes
+ok  [A] KILLED   drop year_only tally -- errors=1, skipped=1; first: test_counts_unknown
+ok  [A] KILLED   drop unknown_time tally -- errors=1, skipped=1; first: test_counts_unknown
+ok  [A] KILLED   replace csv sha256 -- failures=1, skipped=1; first: test_valid_and_hashes
+ok  [A] KILLED   replace validator sha256 -- failures=1, skipped=1; first: test_valid_and_hashes
+ok  [A] KILLED   drop ambiguous append -- failures=2, skipped=1; first: test_midnight_overlap_both_directions
+ok  [A] KILLED   drop exact ties count -- failures=2, skipped=1; first: test_ties
+ok  [A] KILLED   drop whitespace region check -- failures=1, skipped=1; first: test_region_whitespace
+ok  [A] KILLED   drop invalid encoding issue -- failures=1, skipped=1; first: test_invalid_encoding
+ok  [B] KILLED   X01 adjacent None-skip continue->pass -- errors=5, skipped=1; first: test_all_rows_invalid
+ok  [B] KILLED   X02 nonadj candidate None guard removed -- errors=1, skipped=1; first: test_invalid_first_and_last_rows
+ok  [B] KILLED   X03 nonadj bounds None guard removed -- errors=1, skipped=1; first: test_invalid_row_after_two_valid_rows
+ok  [B] KILLED   X04 global a None skip removed -- errors=3, skipped=1; first: test_invalid_first_and_last_rows
+ok  [B] KILLED   X05 global b None guard removed -- errors=4, skipped=1; first: test_invalid_first_and_last_rows
+ok  [B] KILLED   X06 global overlap drops a[0]<=b[1] clause -- failures=2, skipped=1; first: test_definite_inversion_is_not_counted_as_overlap
+ok  [B] KILLED   X07 global tie requires only a[0]==b[0] in tie-count -- failures=2, skipped=1; first: test_point_vs_containing_day_is_overlap_not_exact_tie
+ok  [B] SURVIVED X08 short-row isinstance guard removed -- expected, equivalent: DictReader gives each of the ten columns a str or None, and both versions flag None and blank text.
+ok  [B] KILLED   X09 extra-field detection (None in row) removed -- failures=1, skipped=1; first: test_extra_field
+ok  [B] KILLED   X10 year-only count regex ASCII->\d -- failures=1, skipped=1; first: test_year_only_count_ignores_non_ascii_digit_year
+ok  [B] KILLED   X11 year-only interval regex fullmatch->match -- failures=49, errors=3, skipped=1; first: test_documented_range_includes_0001_to_0999
+ok  [B] KILLED   X12 time regex ASCII->\d -- failures=1, skipped=1; first: test_mixed_ascii_and_non_ascii_digit_time_rejected
+ok  [B] KILLED   X13 date regex ASCII->\d (canonical check backstops) -- failures=1, skipped=1; first: test_non_ascii_date_gets_the_format_message
+ok  [B] KILLED   X14 day end -1us -> -1s (equiv at 1s granularity?) -- failures=1, skipped=1; first: test_exact_bounds
+ok  [B] KILLED   X15 year-only end -1us -> -1s -- failures=1, skipped=1; first: test_exact_bounds
+ok  [B] KILLED   X16 report record_count -> 0 -- failures=1, skipped=1; first: test_report_fields
+ok  [B] KILLED   X17 report ambiguous pair list -> [] -- failures=1, skipped=1; first: test_report_fields
+ok  [B] KILLED   X18 report max_date param -> None -- failures=2, skipped=1; first: test_report_fields
+ok  [B] KILLED   X19 report columns -> [] -- failures=1, skipped=1; first: test_report_fields
+ok  [B] SURVIVED X20 except drops OverflowError (reachable?) -- expected, equivalent: Years are limited to 1..9998, so adding one day or one year cannot overflow; the branch is defensive.
+ok  [B] SURVIVED X21 remove canonical-date backstop -- expected, equivalent: The ASCII ####-##-## pattern plus strptime already implies the canonical spelling.
+ok  [B] KILLED   X22 cutoff end-of-day -> start-of-day -- failures=1, skipped=1; first: test_max_date_boundaries
+ok  [B] KILLED   X23 interval invalid_timestamp detail dropped -- errors=1, skipped=1; first: test_issue_payloads
+ok  [B] KILLED   X24 unknown_region startswith -> == -- errors=2, skipped=1; first: test_counts_unknown
+ok  [B] KILLED   X25 exit code always 0 -- failures=21, skipped=1; first: test_cli
+ok  [B] KILLED   X26 adjacent loop range start 1->2 -- failures=4, skipped=1; first: test_adjacent_inversion
+ok  [B] KILLED   X27 nonadj threshold i>=2 -> i>=3 -- failures=4, skipped=1; first: test_nonadjacent_inversion
+ok  [B] KILLED   X28 nonadj uses intervals[i-1] -- failures=2, skipped=1; first: test_nonadjacent_inversion
+ok  [B] KILLED   X29 duplicate-id report id dropped -- failures=1, skipped=1; first: test_duplicate_id_payload
+ok  [B] KILLED   X30 sequence_order compare str(i+1)->str(i) -- failures=38, skipped=1; first: test_cli
+ok  [B] KILLED   X31 invalid_confidence value field dropped -- failures=1, skipped=1; first: test_issue_payloads
+ok  [B] KILLED   X32 year-only requires unknown time: raise->pass -- failures=1, skipped=1; first: test_bad_dates
+ok  [C] KILLED   C01 drop strict parsing -- failures=6, skipped=1; first: test_error_in_first_record_points_after_the_header
+ok  [C] KILLED   C02 drop NUL rejection -- failures=1, skipped=1; first: test_nul_is_rejected_on_every_python_version
+ok  [C] KILLED   C03 drop warning for LF -- failures=8, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines
+ok  [C] KILLED   C04 drop warning for CR -- failures=2, skipped=1; first: test_legal_line_break_in_field_is_a_warning_not_an_issue
+ok  [C] KILLED   C05 report no warnings -- failures=12, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines
+ok  [C] KILLED   C06 parse error keeps partial rows -- failures=2, skipped=1; first: test_p01_hidden_lines_do_not_pass_the_expected_count
+ok  [C] KILLED   C07 last-line tracking dropped -- failures=1, skipped=1; first: test_p01_hidden_lines_do_not_pass_the_expected_count
+ok  [C] KILLED   C08 header line tracking dropped -- failures=1, skipped=1; first: test_error_in_first_record_points_after_the_header
+ok  [C] KILLED   C09 exclusive create to overwrite -- failures=2, skipped=1; first: test_file_appearing_during_validation_is_preserved
+ok  [C] KILLED   C10 delete by path after failed write (R23-01) -- failures=3, errors=1, skipped=1; first: test_r23_01_failed_write_keeps_the_incomplete_file_and_says_so
+ok  [C] KILLED   C11 drop same-file check -- failures=3, skipped=1; first: test_p02_hard_link_to_input
+ok  [C] KILLED   C12 same-file check back to path equality -- failures=1, skipped=1; first: test_p02_hard_link_to_input
+ok  [C] KILLED   C13 drop early existing-output check -- failures=1, skipped=1; first: test_existing_output_is_refused_before_validation_starts
+ok  [C] KILLED   C14 existing check follows links -- failures=1, skipped=1; first: test_existing_output_is_refused_before_validation_starts
+ok  [C] KILLED   C15 drop missing-directory check -- failures=1, skipped=1; first: test_p04_missing_output_directory
+ok  [C] KILLED   C16 empty max-date ignored again (P05) -- failures=2, skipped=1; first: test_p05_empty_or_blank_max_date_is_rejected
+ok  [C] KILLED   C17 cutoff not forwarded (P11) -- failures=1, skipped=1; first: test_p11_cli_forwards_cutoff_to_validation
+ok  [C] KILLED   C18 expected count not forwarded -- failures=1, skipped=1; first: test_cli
+ok  [C] KILLED   C19 OSError handler returns 1 -- failures=6, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr
+ok  [C] KILLED   C20 missing directory returns 1 -- failures=7, skipped=1; first: test_e1_to_e4_with_real_streams
+ok  [C] KILLED   C21 internal error returns 1 -- failures=3, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr
+ok  [C] KILLED   C22 internal error returns 0 -- failures=3, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr
+ok  [C] KILLED   C23 drop console encoding fallback -- failures=1, skipped=1; first: test_p14_console_encoding_cannot_fail_the_run
+ok  [C] KILLED   C24 console failure not caught -- failures=11, skipped=1; first: test_e1_to_e4_with_real_streams
+ok  [C] KILLED   C25 file-name bytes crash JSON encoding -- failures=1, skipped=1; first: test_undecodable_input_name_still_gives_valid_json
+ok  [C] KILLED   C26 late FileExistsError not handled -- failures=1, skipped=1; first: test_file_appearing_during_validation_is_preserved
+ok  [C] KILLED   C27 warnings not printed -- failures=10, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines
+ok  [C] KILLED   C28 noncanonical max-date accepted -- failures=1, skipped=1; first: test_cli_argument_guards
+ok  [C] KILLED   C29 expected-count lower bound dropped -- failures=1, skipped=1; first: test_cli_argument_guards
+ok  [C] KILLED   C30 missing input not refused -- failures=1, skipped=1; first: test_missing_input_is_a_usage_error
+ok  [C] KILLED   C31 failed write swallowed -- failures=5, skipped=1; first: test_e4_failed_write_on_unwritable_stderr_keeps_the_original_error
+ok  [C] KILLED   C32 incomplete file not mentioned -- failures=3, skipped=1; first: test_r23_01_failed_write_keeps_the_incomplete_file_and_says_so
+ok  [C] KILLED   C33 record ID printed raw (R23-02) -- failures=10, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines
+ok  [C] KILLED   C34 record ID escaped as JSON only -- failures=10, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines
+ok  [C] KILLED   C35 warning ID altered in the JSON -- failures=12, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines
+ok  [C] KILLED   C36 closed stdout not handled (E1) -- failures=11, skipped=1; first: test_e1_closed_stdout
+ok  [C] KILLED   C37 stderr failure not caught (E2, E3, E4) -- failures=7, errors=6, skipped=1; first: test_e2_warning_on_unwritable_stderr
+ok  [C] KILLED   C38 failed stderr not replaced -- failures=4, skipped=1; first: test_e1_to_e4_with_real_streams
+ok  [C] KILLED   C39 closed stderr falls back to stdout -- failures=2, skipped=1; first: test_e1_to_e4_with_real_streams
+ok  [C] KILLED   C40 warning printed directly (E2) -- failures=5, skipped=1; first: test_e1_to_e4_with_real_streams
+ok  [C] KILLED   C41 console failure notice printed directly (E3) -- failures=9, skipped=1; first: test_e1_to_e4_with_real_streams
+ok  [C] KILLED   C42 file error printed directly (E4) -- failures=1, errors=1, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr
+ok  [C] KILLED   C43 internal error printed directly (E4) -- failures=1, errors=1, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr
+set A: mutants=30 killed=30 survived=0 timeout=0 invalid=0 skipped=0 declared_equivalent=0
+set B: mutants=32 killed=29 survived=3 timeout=0 invalid=0 skipped=0 declared_equivalent=3
+set C: mutants=43 killed=43 survived=0 timeout=0 invalid=0 skipped=0 declared_equivalent=0
+set all: mutants=105 killed=102 survived=3 timeout=0 invalid=0 skipped=0 declared_equivalent=3
+unexpected outcomes: 0; exit code 0
+# exit code 0

@@ -359,7 +359,11 @@ However, its date-precision statistics must not be attributed to this separate 1
 
 ---
 
-## 12. Relationship to CS-NRRM™ Validator v2.2
+## 12. Relationship to CS-NRRM™ Validator
+
+[Validator v2.3.0](./validator/v2.3/README.md) was released on December 31, 2026 (KST), preserving the structural and temporal checks and improving CSV parsing, file protection and exit codes. Its [technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md) documents the 585-record public sample only. Neither v2.3.0 nor the historical v2.2 results below establish record-level validation of the 126-frame collection or clinical validity.
+
+### Historical v2.2 results
 
 CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
 

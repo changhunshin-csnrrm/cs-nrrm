@@ -1,0 +1,2 @@
+# Keep every file byte for byte, so that SHA256SUMS.txt also matches after a checkout on Windows.
+* -text

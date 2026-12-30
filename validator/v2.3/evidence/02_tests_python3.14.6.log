@@ -1,0 +1,8 @@
+$ /root/.local/bin/python3.14 -m unittest test_validate_csnrrm_v2_3 test_v2_1_mutation_gaps test_audit_new test_audit_bug_repro test_claude_2026_11_24 test_v2_3_regressions test_mutation_runner
+# started 2026-12-30T14:31:20Z
+.....................................................................s......................................
+----------------------------------------------------------------------
+Ran 108 tests in 14.886s
+
+OK (skipped=1)
+# exit code 0

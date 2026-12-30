@@ -150,7 +150,13 @@ CS-NRRM™의 공개 대표 관찰 데이터셋은 원본 12년 개인 종단 �
 
 ### 구조 검증 및 공개 기술 자료
 
-CS-NRRM™ Validator v2.2는 종단 관찰 기록의 시간 순서, 연속성, 기록 간 관계 및 시간적 불확실성에 대한 구조적 검증을 지원합니다.
+[CS-NRRM™ Validator v2.3.0](validator/v2.3/README.md)은 종단 관찰 기록의 시간 순서, 연속성, 기록 간 관계 및 시간적 불확실성에 대한 구조적 검증을 지원하는 최신 공개 버전입니다. [기존 v2.2](validator/v2.2/README.md)와 이전 검토 기록은 변경 없이 보존합니다.
+
+**Validator v2.3.0 정식 공개 — 2026년 12월 31일 (KST)**
+
+비정상 CSV 처리, 출력 파일 보호 및 종료 코드 처리를 개선했으며 기존 구조·시간 검증 로직은 유지했습니다. Linux 일반 사용자 시험은 108/108 통과, 창시자의 Windows 시험은 104개 통과·운영체제별 예상 제외 4개·실패 0개였습니다. 공개 CSV 585건의 구조적 이슈와 경고는 0건이며, 선택한 변이 105개 중 102개를 탐지했습니다(3개는 동등한 변이로 판단). Claude가 개발·시험하고 ChatGPT가 교차 검토했습니다. 이는 명시한 시험 범위의 결과이며 독립적인 인간 전문가 검증, 공식 인증, 소프트웨어의 완전한 검증 또는 임상적 검증이 아닙니다.
+
+[릴리스 노트](validator/v2.3/RELEASE_NOTES_v2.3.0.md) · [기술 검토 및 한계](validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md) · [재현 증거](validator/v2.3/cross_review/README.md) · [공개 CSV 결과](validator/v2.3/evidence/validation_result_v2_3.json)
 
 - [GitHub — 대표 관찰 데이터 CSV](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/representative_observation_sample.csv)
 - [Hugging Face — 공개 관찰 데이터셋 (585개 레코드)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)

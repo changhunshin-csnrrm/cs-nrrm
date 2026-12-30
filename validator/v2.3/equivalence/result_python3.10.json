@@ -1,0 +1,66 @@
+{
+  "python": "3.10.20",
+  "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+  "validator_sha256": "5382b69d9e8c40851d94bf682ea45057c71e2e943681fa8f98872e00c5402ec7",
+  "mutants": {
+    "X08": {
+      "name": "X08 short-row isinstance guard removed",
+      "original_text": "any(not isinstance(row.get(k), str) or not row.get(k, '').strip() for k in FIELDS)",
+      "mutated_text": "any(not (row.get(k) or '').strip() for k in FIELDS)"
+    },
+    "X20": {
+      "name": "X20 except drops OverflowError (reachable?)",
+      "original_text": "except (ValueError, OverflowError) as exc:",
+      "mutated_text": "except ValueError as exc:"
+    },
+    "X21": {
+      "name": "X21 remove canonical-date backstop",
+      "original_text": "    if f'{day.year:04d}-{day.month:02d}-{day.day:02d}' != date:\n        raise ValueError('invalid canonical date')\n",
+      "mutated_text": ""
+    }
+  },
+  "interval_inputs": {
+    "all 4-digit years": 10000,
+    "all real dates": 3652059,
+    "all month-day spellings, 9 years": 90000,
+    "all time spellings": 1000000
+  },
+  "interval_outcomes": {
+    "ValueError: year outside supported range 0001..9998": 732,
+    "accepted": 3750650,
+    "ValueError: invalid calendar date": 87077,
+    "ValueError: invalid clock time": 913600
+  },
+  "overflow_errors": 0,
+  "canonical_backstop_triggered": 0,
+  "random_csv_cases": 20000,
+  "seed": 20261230,
+  "field_value_types": {
+    "str": 528514,
+    "NoneType": 69536
+  },
+  "random_cases_per_issue_type": {
+    "date_after_max_date": 5309,
+    "date_interval_exceeds_max_date": 443,
+    "definite_chronological_inversion": 1400,
+    "duplicate_id": 426,
+    "id_sequence": 4369,
+    "invalid_confidence_level": 11403,
+    "invalid_timestamp": 18001,
+    "missing_or_extra_field": 17500,
+    "next_link": 10960,
+    "nonadjacent_chronological_inversion": 1183,
+    "noncanonical_region_whitespace": 1863,
+    "previous_link": 10535,
+    "schema": 5916,
+    "sequence_order": 7490
+  },
+  "public_csv_same_report": {
+    "X08": true,
+    "X20": true,
+    "X21": true
+  },
+  "difference_count": 0,
+  "differences": [],
+  "no_difference": true
+}

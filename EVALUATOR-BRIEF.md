@@ -34,7 +34,7 @@ Its current public technical foundation includes:
 - 34 records preserving year-only date precision
 - Explicit observation sequence and previous/next observation relationships
 - Machine-readable CSV and JSON-LD metadata
-- CS-NRRM™ Validator v2.2
+- CS-NRRM™ Validator v2.3.0 (v2.2 preserved)
 - Documented automated tests and mutation testing
 - A controlled chronological comparison demonstration
 - Three official research publications and a DOI-identified public dataset
@@ -54,8 +54,8 @@ The public implementation provides a foundation for further technical evaluation
 | Public Dataset | 585 unique observation-level records | [Representative CSV](./representative_observation_sample.csv) |
 | Temporal Uncertainty | 34 year-only dates preserved without artificial date imputation | Public CSV and Validator |
 | Machine Readability | Schema.org Dataset and DefinedTerm metadata | [dataset.jsonld](./dataset.jsonld) |
-| Structural Validation | Python-based Validator v2.2 | [Validator Documentation](./validator/v2.2/README.md) |
-| Technical Testing | Documented automated and mutation tests | [Technical Audit](./validator/v2.2/Final_Technical_Audit_v2.2.md) |
+| Structural Validation | Python-based Validator v2.3.0 | [Validator Documentation](./validator/v2.3/README.md) |
+| Technical Testing | Documented automated and mutation tests | [v2.3.0 Technical Review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md); [historical v2.2 audit](./validator/v2.2/Final_Technical_Audit_v2.2.md) |
 | Comparative Evaluation | Deliberately introduced chronological inversion | [Comparison Demo](./validator/v2.2/comparison-demo-v1) |
 | AI Compatibility | Machine-readable organization and explicit interpretation constraints | [AI-GUIDE.md](./AI-GUIDE.md) |
 | Boundary Control | Non-medical and non-clinical framework definition | [WHITE-PAPER.md](./WHITE-PAPER.md) |
@@ -132,7 +132,8 @@ Continuity preservation does not imply uninterrupted daily recording or complete
 | [CITATION.cff](./CITATION.cff) | Research and software citation metadata |
 | [WHITE-PAPER.md](./WHITE-PAPER.md) | Framework architecture, technical evidence, and limitations |
 | [WHY-CS-NRRM.md](./WHY-CS-NRRM.md) | Origin, motivation, and documented evolution |
-| [validator/v2.2](./validator/v2.2) | Structural validation implementation and technical evidence |
+| [validator/v2.3](./validator/v2.3) | Current structural validation implementation and reproducibility evidence |
+| [validator/v2.2](./validator/v2.2) | Previous structural validation implementation and historical evidence |
 
 ---
 
@@ -197,7 +198,9 @@ It does not constitute independently validated ground truth, clinical evidence, 
 
 ## 5. Structural Validation and Technical Evidence
 
-### 5.1 CS-NRRM™ Validator v2.2
+### 5.1 CS-NRRM™ Validator v2.2 (historical evaluation)
+
+**Current release:** [Validator v2.3.0](./validator/v2.3/README.md), published 2026-12-31 (KST). Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent. These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation. [Technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md). The following v2.2 results remain historical.
 
 **Software version:** 2.2.0
 

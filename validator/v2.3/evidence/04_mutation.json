@@ -1,0 +1,894 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+  "tests": [
+    "test_validate_csnrrm_v2_3",
+    "test_v2_1_mutation_gaps",
+    "test_audit_new",
+    "test_audit_bug_repro",
+    "test_claude_2026_11_24",
+    "test_v2_3_regressions"
+  ],
+  "summary": {
+    "A": {
+      "mutants": 30,
+      "killed": 30,
+      "survived": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "skipped": 0,
+      "declared_equivalent": 0
+    },
+    "B": {
+      "mutants": 32,
+      "killed": 29,
+      "survived": 3,
+      "timeout": 0,
+      "invalid": 0,
+      "skipped": 0,
+      "declared_equivalent": 3
+    },
+    "C": {
+      "mutants": 43,
+      "killed": 43,
+      "survived": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "skipped": 0,
+      "declared_equivalent": 0
+    },
+    "all": {
+      "mutants": 105,
+      "killed": 102,
+      "survived": 3,
+      "timeout": 0,
+      "invalid": 0,
+      "skipped": 0,
+      "declared_equivalent": 3
+    }
+  },
+  "unexpected": 0,
+  "exit_code": 0,
+  "mutants": [
+    {
+      "set": "A",
+      "name": "adjacent inversion > to >=",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=6, skipped=1; first: test_midnight_overlap_both_directions"
+    },
+    {
+      "set": "A",
+      "name": "adjacent overlap inclusive to strict",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_midnight_overlap_both_directions"
+    },
+    {
+      "set": "A",
+      "name": "nonadjacent > to >=",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_nonadjacent_equal_boundary_is_not_inversion"
+    },
+    {
+      "set": "A",
+      "name": "nonadjacent candidate > to >=",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_equal_latest_start_keeps_first_witness"
+    },
+    {
+      "set": "A",
+      "name": "global overlap inclusive to strict",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=4, skipped=1; first: test_midnight_overlap_both_directions"
+    },
+    {
+      "set": "A",
+      "name": "drop previous_link check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_previous_link"
+    },
+    {
+      "set": "A",
+      "name": "drop next_link check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_next_link"
+    },
+    {
+      "set": "A",
+      "name": "drop sequence_order check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_sequence_order"
+    },
+    {
+      "set": "A",
+      "name": "drop id_sequence check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=10, skipped=1; first: test_id_sequence"
+    },
+    {
+      "set": "A",
+      "name": "drop duplicate_id check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_duplicate"
+    },
+    {
+      "set": "A",
+      "name": "drop schema check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_schema"
+    },
+    {
+      "set": "A",
+      "name": "drop max_date after check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=3, skipped=1; first: test_max_date"
+    },
+    {
+      "set": "A",
+      "name": "drop max_date interval straddle",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_max_date"
+    },
+    {
+      "set": "A",
+      "name": "drop missing_or_extra_field",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=4, skipped=1; first: test_missing_field"
+    },
+    {
+      "set": "A",
+      "name": "confidence set add unknown",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_confidence"
+    },
+    {
+      "set": "A",
+      "name": "year range 1..9998 to 0..9999",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_year_zero_and_9999_report_validator_message"
+    },
+    {
+      "set": "A",
+      "name": "year-only requires unknown drop",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_bad_dates"
+    },
+    {
+      "set": "A",
+      "name": "unknown_region case insensitive to sensitive",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=1, skipped=1; first: test_counts_unknown"
+    },
+    {
+      "set": "A",
+      "name": "tie both sites to starts equal",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=3, skipped=1; first: test_midnight_overlap_both_directions"
+    },
+    {
+      "set": "A",
+      "name": "drop empty_dataset",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_empty"
+    },
+    {
+      "set": "A",
+      "name": "drop expected_count",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_cli"
+    },
+    {
+      "set": "A",
+      "name": "drop confidence tally",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=1, skipped=1; first: test_valid_and_hashes"
+    },
+    {
+      "set": "A",
+      "name": "drop year_only tally",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=1, skipped=1; first: test_counts_unknown"
+    },
+    {
+      "set": "A",
+      "name": "drop unknown_time tally",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=1, skipped=1; first: test_counts_unknown"
+    },
+    {
+      "set": "A",
+      "name": "replace csv sha256",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_valid_and_hashes"
+    },
+    {
+      "set": "A",
+      "name": "replace validator sha256",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_valid_and_hashes"
+    },
+    {
+      "set": "A",
+      "name": "drop ambiguous append",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_midnight_overlap_both_directions"
+    },
+    {
+      "set": "A",
+      "name": "drop exact ties count",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_ties"
+    },
+    {
+      "set": "A",
+      "name": "drop whitespace region check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_region_whitespace"
+    },
+    {
+      "set": "A",
+      "name": "drop invalid encoding issue",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_invalid_encoding"
+    },
+    {
+      "set": "B",
+      "name": "X01 adjacent None-skip continue->pass",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=5, skipped=1; first: test_all_rows_invalid"
+    },
+    {
+      "set": "B",
+      "name": "X02 nonadj candidate None guard removed",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=1, skipped=1; first: test_invalid_first_and_last_rows"
+    },
+    {
+      "set": "B",
+      "name": "X03 nonadj bounds None guard removed",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=1, skipped=1; first: test_invalid_row_after_two_valid_rows"
+    },
+    {
+      "set": "B",
+      "name": "X04 global a None skip removed",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=3, skipped=1; first: test_invalid_first_and_last_rows"
+    },
+    {
+      "set": "B",
+      "name": "X05 global b None guard removed",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=4, skipped=1; first: test_invalid_first_and_last_rows"
+    },
+    {
+      "set": "B",
+      "name": "X06 global overlap drops a[0]<=b[1] clause",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_definite_inversion_is_not_counted_as_overlap"
+    },
+    {
+      "set": "B",
+      "name": "X07 global tie requires only a[0]==b[0] in tie-count",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_point_vs_containing_day_is_overlap_not_exact_tie"
+    },
+    {
+      "set": "B",
+      "name": "X08 short-row isinstance guard removed",
+      "outcome": "SURVIVED",
+      "expected": true,
+      "equivalent_reason": "DictReader gives each of the ten columns a str or None, and both versions flag None and blank text.",
+      "detail": "101 tests passed"
+    },
+    {
+      "set": "B",
+      "name": "X09 extra-field detection (None in row) removed",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_extra_field"
+    },
+    {
+      "set": "B",
+      "name": "X10 year-only count regex ASCII->\\d",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_year_only_count_ignores_non_ascii_digit_year"
+    },
+    {
+      "set": "B",
+      "name": "X11 year-only interval regex fullmatch->match",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=49, errors=3, skipped=1; first: test_documented_range_includes_0001_to_0999"
+    },
+    {
+      "set": "B",
+      "name": "X12 time regex ASCII->\\d",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_mixed_ascii_and_non_ascii_digit_time_rejected"
+    },
+    {
+      "set": "B",
+      "name": "X13 date regex ASCII->\\d (canonical check backstops)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_non_ascii_date_gets_the_format_message"
+    },
+    {
+      "set": "B",
+      "name": "X14 day end -1us -> -1s (equiv at 1s granularity?)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_exact_bounds"
+    },
+    {
+      "set": "B",
+      "name": "X15 year-only end -1us -> -1s",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_exact_bounds"
+    },
+    {
+      "set": "B",
+      "name": "X16 report record_count -> 0",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_report_fields"
+    },
+    {
+      "set": "B",
+      "name": "X17 report ambiguous pair list -> []",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_report_fields"
+    },
+    {
+      "set": "B",
+      "name": "X18 report max_date param -> None",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_report_fields"
+    },
+    {
+      "set": "B",
+      "name": "X19 report columns -> []",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_report_fields"
+    },
+    {
+      "set": "B",
+      "name": "X20 except drops OverflowError (reachable?)",
+      "outcome": "SURVIVED",
+      "expected": true,
+      "equivalent_reason": "Years are limited to 1..9998, so adding one day or one year cannot overflow; the branch is defensive.",
+      "detail": "101 tests passed"
+    },
+    {
+      "set": "B",
+      "name": "X21 remove canonical-date backstop",
+      "outcome": "SURVIVED",
+      "expected": true,
+      "equivalent_reason": "The ASCII ####-##-## pattern plus strptime already implies the canonical spelling.",
+      "detail": "101 tests passed"
+    },
+    {
+      "set": "B",
+      "name": "X22 cutoff end-of-day -> start-of-day",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_max_date_boundaries"
+    },
+    {
+      "set": "B",
+      "name": "X23 interval invalid_timestamp detail dropped",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=1, skipped=1; first: test_issue_payloads"
+    },
+    {
+      "set": "B",
+      "name": "X24 unknown_region startswith -> ==",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "errors=2, skipped=1; first: test_counts_unknown"
+    },
+    {
+      "set": "B",
+      "name": "X25 exit code always 0",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=21, skipped=1; first: test_cli"
+    },
+    {
+      "set": "B",
+      "name": "X26 adjacent loop range start 1->2",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=4, skipped=1; first: test_adjacent_inversion"
+    },
+    {
+      "set": "B",
+      "name": "X27 nonadj threshold i>=2 -> i>=3",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=4, skipped=1; first: test_nonadjacent_inversion"
+    },
+    {
+      "set": "B",
+      "name": "X28 nonadj uses intervals[i-1]",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_nonadjacent_inversion"
+    },
+    {
+      "set": "B",
+      "name": "X29 duplicate-id report id dropped",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_duplicate_id_payload"
+    },
+    {
+      "set": "B",
+      "name": "X30 sequence_order compare str(i+1)->str(i)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=38, skipped=1; first: test_cli"
+    },
+    {
+      "set": "B",
+      "name": "X31 invalid_confidence value field dropped",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_issue_payloads"
+    },
+    {
+      "set": "B",
+      "name": "X32 year-only requires unknown time: raise->pass",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_bad_dates"
+    },
+    {
+      "set": "C",
+      "name": "C01 drop strict parsing",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=6, skipped=1; first: test_error_in_first_record_points_after_the_header"
+    },
+    {
+      "set": "C",
+      "name": "C02 drop NUL rejection",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_nul_is_rejected_on_every_python_version"
+    },
+    {
+      "set": "C",
+      "name": "C03 drop warning for LF",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=8, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines"
+    },
+    {
+      "set": "C",
+      "name": "C04 drop warning for CR",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_legal_line_break_in_field_is_a_warning_not_an_issue"
+    },
+    {
+      "set": "C",
+      "name": "C05 report no warnings",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=12, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines"
+    },
+    {
+      "set": "C",
+      "name": "C06 parse error keeps partial rows",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_p01_hidden_lines_do_not_pass_the_expected_count"
+    },
+    {
+      "set": "C",
+      "name": "C07 last-line tracking dropped",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_p01_hidden_lines_do_not_pass_the_expected_count"
+    },
+    {
+      "set": "C",
+      "name": "C08 header line tracking dropped",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_error_in_first_record_points_after_the_header"
+    },
+    {
+      "set": "C",
+      "name": "C09 exclusive create to overwrite",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_file_appearing_during_validation_is_preserved"
+    },
+    {
+      "set": "C",
+      "name": "C10 delete by path after failed write (R23-01)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=3, errors=1, skipped=1; first: test_r23_01_failed_write_keeps_the_incomplete_file_and_says_so"
+    },
+    {
+      "set": "C",
+      "name": "C11 drop same-file check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=3, skipped=1; first: test_p02_hard_link_to_input"
+    },
+    {
+      "set": "C",
+      "name": "C12 same-file check back to path equality",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_p02_hard_link_to_input"
+    },
+    {
+      "set": "C",
+      "name": "C13 drop early existing-output check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_existing_output_is_refused_before_validation_starts"
+    },
+    {
+      "set": "C",
+      "name": "C14 existing check follows links",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_existing_output_is_refused_before_validation_starts"
+    },
+    {
+      "set": "C",
+      "name": "C15 drop missing-directory check",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_p04_missing_output_directory"
+    },
+    {
+      "set": "C",
+      "name": "C16 empty max-date ignored again (P05)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_p05_empty_or_blank_max_date_is_rejected"
+    },
+    {
+      "set": "C",
+      "name": "C17 cutoff not forwarded (P11)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_p11_cli_forwards_cutoff_to_validation"
+    },
+    {
+      "set": "C",
+      "name": "C18 expected count not forwarded",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_cli"
+    },
+    {
+      "set": "C",
+      "name": "C19 OSError handler returns 1",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=6, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr"
+    },
+    {
+      "set": "C",
+      "name": "C20 missing directory returns 1",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=7, skipped=1; first: test_e1_to_e4_with_real_streams"
+    },
+    {
+      "set": "C",
+      "name": "C21 internal error returns 1",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=3, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr"
+    },
+    {
+      "set": "C",
+      "name": "C22 internal error returns 0",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=3, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr"
+    },
+    {
+      "set": "C",
+      "name": "C23 drop console encoding fallback",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_p14_console_encoding_cannot_fail_the_run"
+    },
+    {
+      "set": "C",
+      "name": "C24 console failure not caught",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=11, skipped=1; first: test_e1_to_e4_with_real_streams"
+    },
+    {
+      "set": "C",
+      "name": "C25 file-name bytes crash JSON encoding",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_undecodable_input_name_still_gives_valid_json"
+    },
+    {
+      "set": "C",
+      "name": "C26 late FileExistsError not handled",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_file_appearing_during_validation_is_preserved"
+    },
+    {
+      "set": "C",
+      "name": "C27 warnings not printed",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=10, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines"
+    },
+    {
+      "set": "C",
+      "name": "C28 noncanonical max-date accepted",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_cli_argument_guards"
+    },
+    {
+      "set": "C",
+      "name": "C29 expected-count lower bound dropped",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_cli_argument_guards"
+    },
+    {
+      "set": "C",
+      "name": "C30 missing input not refused",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, skipped=1; first: test_missing_input_is_a_usage_error"
+    },
+    {
+      "set": "C",
+      "name": "C31 failed write swallowed",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=5, skipped=1; first: test_e4_failed_write_on_unwritable_stderr_keeps_the_original_error"
+    },
+    {
+      "set": "C",
+      "name": "C32 incomplete file not mentioned",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=3, skipped=1; first: test_r23_01_failed_write_keeps_the_incomplete_file_and_says_so"
+    },
+    {
+      "set": "C",
+      "name": "C33 record ID printed raw (R23-02)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=10, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines"
+    },
+    {
+      "set": "C",
+      "name": "C34 record ID escaped as JSON only",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=10, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines"
+    },
+    {
+      "set": "C",
+      "name": "C35 warning ID altered in the JSON",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=12, skipped=1; first: test_r23_02_record_id_cannot_forge_or_control_console_lines"
+    },
+    {
+      "set": "C",
+      "name": "C36 closed stdout not handled (E1)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=11, skipped=1; first: test_e1_closed_stdout"
+    },
+    {
+      "set": "C",
+      "name": "C37 stderr failure not caught (E2, E3, E4)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=7, errors=6, skipped=1; first: test_e2_warning_on_unwritable_stderr"
+    },
+    {
+      "set": "C",
+      "name": "C38 failed stderr not replaced",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=4, skipped=1; first: test_e1_to_e4_with_real_streams"
+    },
+    {
+      "set": "C",
+      "name": "C39 closed stderr falls back to stdout",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=2, skipped=1; first: test_e1_to_e4_with_real_streams"
+    },
+    {
+      "set": "C",
+      "name": "C40 warning printed directly (E2)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=5, skipped=1; first: test_e1_to_e4_with_real_streams"
+    },
+    {
+      "set": "C",
+      "name": "C41 console failure notice printed directly (E3)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=9, skipped=1; first: test_e1_to_e4_with_real_streams"
+    },
+    {
+      "set": "C",
+      "name": "C42 file error printed directly (E4)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, errors=1, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr"
+    },
+    {
+      "set": "C",
+      "name": "C43 internal error printed directly (E4)",
+      "outcome": "KILLED",
+      "expected": true,
+      "equivalent_reason": null,
+      "detail": "failures=1, errors=1, skipped=1; first: test_e4_file_and_internal_errors_on_unwritable_stderr"
+    }
+  ]
+}

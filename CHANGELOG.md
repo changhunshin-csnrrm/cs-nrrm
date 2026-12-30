@@ -39,3 +39,9 @@ It does not describe outcomes, effectiveness, or interpretations.
 
 - [@nootxlm](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/6) reported an independent structural check of the 585-record public CSV and [shared the script and results](https://discuss.huggingface.co/t/how-do-we-preserve-temporal-uncertainty-in-longitudinal-datasets/193259/10).
 - The founder separately reproduced two synthetic cases with AI assistance using unchanged Validator v2.2.0. [Evidence and scope](validator/v2.2/external-reviews/nootxlm-2026-12-12/README.md).
+
+## 2026-12-31 (KST) — Validator v2.3.0
+
+- Published [CS-NRRM™ Validator v2.3.0](validator/v2.3/README.md) with stricter CSV parsing, output-file protection, and improved exit-code handling. The v2.2 directory and its evidence remain unchanged.
+- The release validator and tests are byte-identical to RC3. Linux unit tests passed 108/108 in non-root runs; the founder's Windows run passed 104 tests with 4 expected skips and no failures. The public 585-record CSV reported 0 structural issues and 0 warnings.
+- Claude developed and tested the changes; ChatGPT cross-reviewed them. [Release notes](validator/v2.3/RELEASE_NOTES_v2.3.0.md) and [technical review](validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md) document the scope, known limitations and evidence. These are not independent human verification, certification or clinical validation.

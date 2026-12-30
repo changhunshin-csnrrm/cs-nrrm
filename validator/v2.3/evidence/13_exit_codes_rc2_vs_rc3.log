@@ -1,0 +1,43 @@
+$ sh e14.sh PUBLIC_CSV   (script follows)
+| # E1..E4 on RC2 and RC3; $1 = public CSV. warn.csv: record 5 has a line break in its note.
+| d=$(mktemp -d); cp "$1" $d/ok.csv
+| python3 - $d <<'P'
+| import csv,sys
+| d=sys.argv[1]; r=list(csv.reader(open(d+'/ok.csv',encoding='utf-8-sig',newline=''))); r[5][9]='a\nb'
+| csv.writer(open(d+'/warn.csv','w',encoding='utf-8',newline='')).writerows(r)
+| P
+| sha256sum $R2/validate_csnrrm_v2_3.py $R3/validate_csnrrm_v2_3.py | sed 's|/home.*/CS|CS|'
+| for m in default PYTHONUNBUFFERED; do
+| [ $m = default ] && unset PYTHONUNBUFFERED || export PYTHONUNBUFFERED=1; echo "== mode: $m"
+| for v in RC2 RC3; do [ $v = RC2 ] && V=$R2 || V=$R3; V=$V/validate_csnrrm_v2_3.py
+| python3 $V $d/ok.csv --output $d/$m.$v.1 >&- 2>/dev/null; echo "$v E1 stdout closed:                      exit $? (correct 0)"
+| python3 $V $d/warn.csv --output $d/$m.$v.2 >/dev/null 2>/dev/full; echo "$v E2 line-break warning, stderr full:   exit $? (correct 0)"
+| python3 $V $d/ok.csv --output $d/$m.$v.3 >/dev/full 2>/dev/full; echo "$v E3 stdout and stderr full:            exit $? (correct 0)"
+| python3 $V $d/ok.csv --output $d/none/x >/dev/null 2>/dev/full; echo "$v E4 missing output folder, stderr full: exit $? (correct 3)"
+| python3 -c "import json,sys;print('$v saved JSON: issues', [len(json.load(open(p))['issues']) for p in sys.argv[1:]])" $d/$m.$v.1 $d/$m.$v.2 $d/$m.$v.3
+| done; done; rm -rf $d
+# started 2026-12-30T14:36:09Z
+d51355c3c2bd9f410d6169ba4e147ae0c3776695d8423f407d44d16817dcb4b6  CS-NRRM_Validator_v2.3.0_RC2/validate_csnrrm_v2_3.py
+5382b69d9e8c40851d94bf682ea45057c71e2e943681fa8f98872e00c5402ec7  CS-NRRM_Validator_v2.3.0_RC3/validate_csnrrm_v2_3.py
+== mode: default
+RC2 E1 stdout closed:                      exit 4 (correct 0)
+RC2 E2 line-break warning, stderr full:   exit 120 (correct 0)
+RC2 E3 stdout and stderr full:            exit 120 (correct 0)
+RC2 E4 missing output folder, stderr full: exit 120 (correct 3)
+RC2 saved JSON: issues [0, 0, 0]
+RC3 E1 stdout closed:                      exit 0 (correct 0)
+RC3 E2 line-break warning, stderr full:   exit 0 (correct 0)
+RC3 E3 stdout and stderr full:            exit 0 (correct 0)
+RC3 E4 missing output folder, stderr full: exit 3 (correct 3)
+RC3 saved JSON: issues [0, 0, 0]
+== mode: PYTHONUNBUFFERED
+RC2 E1 stdout closed:                      exit 4 (correct 0)
+RC2 E2 line-break warning, stderr full:   exit 1 (correct 0)
+RC2 E3 stdout and stderr full:            exit 1 (correct 0)
+RC2 E4 missing output folder, stderr full: exit 1 (correct 3)
+RC2 saved JSON: issues [0, 0, 0]
+RC3 E1 stdout closed:                      exit 0 (correct 0)
+RC3 E2 line-break warning, stderr full:   exit 0 (correct 0)
+RC3 E3 stdout and stderr full:            exit 0 (correct 0)
+RC3 E4 missing output folder, stderr full: exit 3 (correct 3)
+RC3 saved JSON: issues [0, 0, 0]

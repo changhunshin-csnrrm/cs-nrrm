@@ -142,7 +142,16 @@ Catalog inclusion does not imply endorsement, institutional affiliation, scienti
 
 ## Structural Validation and Technical Resources
 
-### CS-NRRM™ Validator v2.2
+### CS-NRRM™ Validator v2.3.0 (current release)
+
+Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent. These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation.
+
+* Validator v2.3.0 Documentation: https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3
+* Release Notes: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/RELEASE_NOTES_v2.3.0.md
+* Technical Review: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md
+* Public Validation Result: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/evidence/validation_result_v2_3.json
+
+### CS-NRRM™ Validator v2.2 (previous release; historical evidence)
 
 CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
 

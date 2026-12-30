@@ -318,7 +318,13 @@ The experiment used short synthetic records with the sources available to the AI
 
 ### Structural Validation & Technical Resources
 
-CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.
+[CS-NRRM™ Validator v2.3.0](validator/v2.3/README.md) is the current release for structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty. [Validator v2.2](validator/v2.2/README.md) and its historical evidence remain unchanged.
+
+**Validator v2.3.0 — December 31, 2026 (KST)**
+
+Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent. These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation.
+
+[Release notes](validator/v2.3/RELEASE_NOTES_v2.3.0.md) · [Technical review and limitations](validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md) · [Reproducibility evidence](validator/v2.3/cross_review/README.md) · [Public CSV result](validator/v2.3/evidence/validation_result_v2_3.json)
 
 Public technical articles and reproducible examples are available through:
 

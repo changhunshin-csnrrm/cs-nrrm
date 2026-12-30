@@ -1,0 +1,36 @@
+$ sh -c cd /tmp/l1 && python3 mutate_v2_2_with_gaps.py
+# started 2026-12-30T14:34:30Z
+Baseline: PASS
+KILLED   adjacent inversion > to >=
+KILLED   adjacent overlap inclusive to strict
+KILLED   nonadjacent > to >=
+KILLED   nonadjacent candidate > to >=
+KILLED   global overlap inclusive to strict
+KILLED   drop previous_link check
+KILLED   drop next_link check
+KILLED   drop sequence_order check
+KILLED   drop id_sequence check
+KILLED   drop duplicate_id check
+KILLED   drop schema check
+KILLED   drop max_date after check
+KILLED   drop max_date interval straddle
+KILLED   drop missing_or_extra_field
+KILLED   confidence set add unknown
+KILLED   year range 1..9998 to 0..9999
+KILLED   year-only requires unknown drop
+KILLED   unknown_region case insensitive to sensitive
+KILLED   tie both sites to starts equal
+KILLED   drop empty_dataset
+KILLED   drop expected_count
+KILLED   drop confidence tally
+KILLED   drop year_only tally
+KILLED   drop unknown_time tally
+KILLED   replace csv sha256
+KILLED   replace validator sha256
+KILLED   drop ambiguous append
+KILLED   drop exact ties count
+KILLED   drop whitespace region check
+KILLED   drop invalid encoding issue
+
+mutants=30 killed=30 survived=0 skipped=0 score=100%
+# exit code 0

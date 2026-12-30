@@ -1,0 +1,81 @@
+$ python3 cross_review/independent_probes.py /home/claude/rc3/CS-NRRM_Validator_v2.3.0_RC3
+# started 2026-12-30T14:34:45Z
+error: writing failed; an incomplete file may remain at '/tmp/tmpm1ulq0ea/race.json'; it is not a valid result
+{
+  "P01_585_plus_100_lines": {
+    "exit": 1,
+    "record_count": 0,
+    "issue_counts": {
+      "csv_parse_error": 1,
+      "empty_dataset": 1,
+      "schema": 1,
+      "unexpected_record_count": 1
+    },
+    "passed": true
+  },
+  "P02_hardlink": {
+    "exit": 2,
+    "input_preserved": true,
+    "passed": true
+  },
+  "P03_existing": {
+    "exit": 2,
+    "existing_preserved": true,
+    "passed": true
+  },
+  "legal_multiline": {
+    "exit": 0,
+    "warnings": [
+      {
+        "type": "embedded_line_break",
+        "id": "CSNRRM-OBS-0001"
+      }
+    ],
+    "issue_counts": {},
+    "passed": true
+  },
+  "nul": {
+    "exit": 1,
+    "issue_counts": {
+      "csv_parse_error": 1,
+      "empty_dataset": 1,
+      "schema": 1
+    },
+    "passed": true
+  },
+  "P05_empty_cutoff": {
+    "exit": 2,
+    "passed": true
+  },
+  "P11_cutoff_forwarded": {
+    "exit": 1,
+    "issue_counts": {
+      "date_after_max_date": 1
+    },
+    "passed": true
+  },
+  "new_concurrent_cleanup_race": {
+    "simulated_error": "simulated disk write failure after concurrent replacement",
+    "replacement_file_survived": true,
+    "valuable_bytes_lost_from_original_and_destination": false,
+    "original_created_file_exists_at_moved_path": true,
+    "expected_safe": true,
+    "passed": true
+  },
+  "new_warning_log_boundary": {
+    "exit": 1,
+    "issue_counts": {
+      "id_sequence": 1
+    },
+    "stderr": "warning: embedded_line_break in record 'bad-id\\nFAKE: message'\n",
+    "unescaped_injected_line": false,
+    "passed": true
+  },
+  "independent_time_oracle": {
+    "seed": 76130,
+    "count": 1200,
+    "mismatches": [],
+    "passed": true
+  }
+}
+# exit code 0
