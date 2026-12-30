@@ -26,6 +26,15 @@ These are the reviewer's reported observations, not results independently reprod
 - Grok (2026-11-24): AI-reported technical review and reproduction results.
 - Claude (2026-11-24): AI-reported technical review, additional tests, mutation tests, and locally reproduced Windows execution logs.
 
+## Multi-AI technical review and targeted reproduction — December 30, 2026 (KST)
+
+- [Multi-AI review and scoped reproduction evidence](multi-ai-2026-12-30/CS-NRRM_Validator_v2.2_Public_Review_Synthesis_2026-12-30.md)
+- [Targeted issue reproduction report, including execution logs and code](multi-ai-2026-12-30/CS-NRRM_Validator_v2.2_Public_Issue_Reproduction_2026-12-30.md)
+
+The documented automated tests, predefined mutation set and public 585-record CSV results were reproduced at the pinned Validator v2.2 revision in AI-assisted sessions and a subsequent AI-performed local execution. The supplied validation JSON objects matched except for runtime metadata. This supports scoped reproducibility, not independent correctness or human expert certification. A separate historical 32-mutation set detected only 10/32 with the existing test suite (26/32 with additional tests).
+
+Targeted synthetic probes confirmed unresolved CSV parsing and hard-link output safety defects, among other limitations. The unmodified public CSV was separately parsed in strict mode and contained 585 records. v2.2 source and data remain unchanged. Use a disposable working copy and a fresh, distinct output path; see the reports for scope and cautionary instructions. No clinical or private-archive validity is established.
+
 ## AI review evidence boundaries
 
 - AI-reported results are distinguished from locally executed test logs.
