@@ -72,7 +72,7 @@ The following table distinguishes existing public technical resources from poten
 | Explicit sequence ordering | Implemented |
 | Previous and next observation relationships | Implemented |
 | Original date precision preservation | Represented in public records |
-| Temporal uncertainty reporting | Implemented in Validator v2.2 |
+| Temporal uncertainty reporting | Implemented in v2.2 and retained in v2.3.0 |
 | CSV structural validation | Implemented |
 | JSON and JSON-LD metadata | Published |
 | Python-based structural validation | Implemented |
@@ -99,7 +99,7 @@ flowchart TD
     B[CS-NRRM Structural Observation Framework]
     C[Public Representative Dataset - 585 Records]
     D[CSV and Machine-Readable Metadata]
-    E[Validator v2.2]
+    E[Validator v2.3.0]
     F[Structural Validation Results]
     G[Future AI-Assisted Longitudinal Infrastructure]
 
@@ -209,9 +209,13 @@ Unsupported months, days, or times must not be artificially generated.
 
 ## 8. Implemented Structural Validation
 
-### CS-NRRM™ Validator v2.2
+### CS-NRRM™ Validator v2.3.0
 
-**Version:** 2.2.0
+**Version:** 2.3.0
+
+**Current release (December 31, 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md) is the Python-based structural validation tool for longitudinal observation records. It preserves the structural and temporal checks of v2.2 and improves CSV parsing, output-file protection and exit-code handling. The previous v2.2 release and its evidence are preserved unchanged.
+
+The documented v2.3.0 results are: Linux non-root automated tests 108/108 passed; founder-run Windows unit tests 104 passed, 4 skipped, 0 failures; public sample 585 records, 0 structural issues and 0 warnings; 102 of 105 selected mutations detected, with three surviving mutations assessed as equivalent within the documented experiments (not formally proven). These are bounded AI-assisted development, testing and cross-review results, not independent human expert verification, formal certification, exhaustive software correctness, validation of the private archive or clinical validation. See the [release notes and limitations](./validator/v2.3/RELEASE_NOTES_v2.3.0.md) and [technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md).
 
 **Implementation Language:** Python
 
@@ -236,7 +240,7 @@ The validator examines the structure of the records provided to it.
 
 It does not establish biological meaning, clinical validity, or medical outcomes.
 
-[Validator v2.2 Documentation](./validator/v2.2/README.md)
+[Current Validator v2.3.0 Documentation](./validator/v2.3/README.md) · [Historical v2.2](./validator/v2.2/README.md)
 
 ---
 
@@ -244,17 +248,17 @@ It does not establish biological meaning, clinical validity, or medical outcomes
 
 The current validator can be executed locally using the files available in:
 
-[validator/v2.2](./validator/v2.2)
+[validator/v2.3](./validator/v2.3)
 
 The documented implementation uses Python and the Python standard library.
 
-From the directory containing the validator and representative CSV, run:
+From the repository root, run locally using a disposable copy or a new output filename:
 
 ```bash
-python validate_csnrrm_v2_2.py representative_observation_sample.csv --expected-count 585 --output reproduced_validation_result.json
+python validator/v2.3/validate_csnrrm_v2_3.py representative_observation_sample.csv --expected-count 585 --output reproduced_validation_result_v2_3.json
 ```
 
-The alternative output filename preserves the published reference validation output during local reproduction.
+Choose a new, unused output filename for each run. v2.3.0 rejects existing output paths; a failed write may leave incomplete output. The published reference files remain unchanged.
 
 Execution remains subject to the applicable repository license and official usage policies.
 
@@ -262,7 +266,7 @@ This demonstration does not require access to the complete private personal arch
 
 ---
 
-## 10. Documented Validation Output
+## 10. Documented Validation Output (historical v2.2)
 
 The published developer-executed validation result reports:
 

@@ -22,7 +22,7 @@ CS-NRRM™ originated from a single continuity-preserved 12-year (approximately 
 
 The framework organizes and structurally describes observations across time while preserving chronology, continuity, observational context, original date precision, temporal uncertainty, and source provenance.
 
-The current public technical foundation includes a representative dataset containing 585 unique observation-level records, machine-readable metadata, and CS-NRRM™ Validator v2.2.
+The current public technical foundation includes a representative dataset containing 585 unique observation-level records, machine-readable metadata, and [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md).
 
 The complete original personal archive remains private.
 
@@ -191,9 +191,11 @@ It supports:
 
 These descriptions refer to the documented organization of the archive and do not constitute independent scientific validation, clinical verification, or proof of reproducibility.
 
-### 4.1 CS-NRRM™ Validator v2.2
+### 4.1 CS-NRRM™ Validator (current release and historical evidence)
 
-CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool designed to examine selected structural properties of longitudinal observation records.
+**Current release (December 31, 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md) is the Python-based structural validation tool for longitudinal observation records. It preserves the structural and temporal checks of v2.2 and improves CSV parsing, output-file protection and exit-code handling. The previous v2.2 release and its evidence are preserved unchanged.
+
+The documented v2.3.0 results are: Linux non-root automated tests 108/108 passed; founder-run Windows unit tests 104 passed, 4 skipped, 0 failures; public sample 585 records, 0 structural issues and 0 warnings; 102 of 105 selected mutations detected, with three surviving mutations assessed as equivalent within the documented experiments (not formally proven). These are bounded AI-assisted development, testing and cross-review results, not independent human expert verification, formal certification, exhaustive software correctness, validation of the private archive or clinical validation. See the [release notes and limitations](./validator/v2.3/RELEASE_NOTES_v2.3.0.md) and [technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md).
 
 The validator supports:
 
@@ -207,7 +209,7 @@ The validator supports:
 - Structured JSON validation results
 - SHA-256 file-integrity references
 
-### 4.2 Documented Technical Validation
+### 4.2 Documented Technical Validation (historical v2.2)
 
 Developer-executed structural validation of the public representative CSV reported the following results:
 
@@ -231,7 +233,7 @@ Zero reported structural issues means that the representative CSV satisfied the 
 
 It does not establish the completeness, authenticity, or clinical validity of the original private archive.
 
-### 4.3 Mutation Testing and Technical Limitations
+### 4.3 Mutation Testing and Technical Limitations (historical v2.2)
 
 The documented mutation testing includes multiple separately defined mutation sets.
 
@@ -269,7 +271,10 @@ It does not establish technical uniqueness, general superiority over conventiona
 
 ### 4.5 Technical Documentation and Reproduction Resources
 
-- [Validator v2.2 Documentation](./validator/v2.2/README.md)
+- [Current Validator v2.3.0 Documentation](./validator/v2.3/README.md)
+- [Current public validation result](./validator/v2.3/evidence/validation_result_v2_3.json)
+- [v2.3.0 Technical Review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
+- [Historical Validator v2.2 Documentation](./validator/v2.2/README.md)
 - [Validator Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
 - [Final Technical Audit](./validator/v2.2/Final_Technical_Audit_v2.2.md)
 - [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)
@@ -408,7 +413,7 @@ The framework is descriptive rather than diagnostic, therapeutic, predictive, or
 
 The original 12-year personal observation archive remains the historical and documentary foundation of CS-NRRM™.
 
-The public representative dataset, structured metadata, and Validator v2.2 provide a documented technical foundation for further structural evaluation.
+The public representative dataset, structured metadata, and Validator v2.3.0 (with v2.2 preserved) provide a documented technical foundation for further structural evaluation.
 
 CS-NRRM™ remains an early-stage research and development project.
 

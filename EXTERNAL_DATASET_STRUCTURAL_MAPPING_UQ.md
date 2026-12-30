@@ -260,7 +260,9 @@ No UQ source records are included in the CS-NRRM™ 585-record public sample.
 
 ---
 
-## 10. Relationship to CS-NRRM™ Validator v2.2
+## 10. Relationship to CS-NRRM™ Validator v2.2 (historical)
+
+The [current release v2.3.0](./validator/v2.3/README.md) was published on December 31, 2026 (KST). This does not change the scope or results of the original UQ mapping demonstration; no record-level execution on the UQ source records is established by the new release.
 
 CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
 

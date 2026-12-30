@@ -204,7 +204,11 @@ Further governance principles are documented in:
 
 ## 8. Structural Validation and Technical Evaluation
 
-CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
+**Current release (December 31, 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md) is the Python-based structural validation tool for longitudinal observation records. It preserves the structural and temporal checks of v2.2 and improves CSV parsing, output-file protection and exit-code handling. The previous v2.2 release and its evidence are preserved unchanged.
+
+The documented v2.3.0 results are: Linux non-root automated tests 108/108 passed; founder-run Windows unit tests 104 passed, 4 skipped, 0 failures; public sample 585 records, 0 structural issues and 0 warnings; 102 of 105 selected mutations detected, with three surviving mutations assessed as equivalent within the documented experiments (not formally proven). These are bounded AI-assisted development, testing and cross-review results, not independent human expert verification, formal certification, exhaustive software correctness, validation of the private archive or clinical validation. See the [release notes and limitations](./validator/v2.3/RELEASE_NOTES_v2.3.0.md) and [technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md).
+
+**Historical v2.2 evidence:** The figures and comparison demonstrations below are preserved as version-specific records, not v2.3.0 test results.
 
 Its public implementation and documented technical results may be inspected and evaluated subject to applicable licensing and authorization conditions.
 
@@ -236,7 +240,10 @@ Where the proposed evaluation is not clearly covered by existing permissions, se
 
 Technical resources:
 
-- [Validator v2.2 Documentation](./validator/v2.2/README.md)
+- [Current Validator v2.3.0 Documentation](./validator/v2.3/README.md)
+- [Current public validation result](./validator/v2.3/evidence/validation_result_v2_3.json)
+- [v2.3.0 Technical Review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
+- [Historical Validator v2.2 Documentation](./validator/v2.2/README.md)
 - [Validator Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
 - [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)
 - [Controlled Comparison Demonstration](./validator/v2.2/comparison-demo-v1)
@@ -442,6 +449,16 @@ Zenodo.
 https://doi.org/10.5281/zenodo.24771995
 
 ### Structural Validation Software Citation
+
+**Current release:**
+
+Shin, C. (2026).
+
+*CS-NRRM™ Validator v2.3.0* (Version 2.3.0) [Software].
+
+https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3
+
+**Previous release (cite only when discussing v2.2 evidence):**
 
 Shin, C. (2026).
 

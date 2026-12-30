@@ -356,7 +356,11 @@ Temporal uncertainty is information to be preserved rather than a gap to be fill
 
 ## 9. Implemented Structural Validation
 
-CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
+**Current release (December 31, 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md) is the Python-based structural validation tool for longitudinal observation records. It preserves the structural and temporal checks of v2.2 and improves CSV parsing, output-file protection and exit-code handling. The previous v2.2 release and its evidence are preserved unchanged.
+
+The documented v2.3.0 results are: Linux non-root automated tests 108/108 passed; founder-run Windows unit tests 104 passed, 4 skipped, 0 failures; public sample 585 records, 0 structural issues and 0 warnings; 102 of 105 selected mutations detected, with three surviving mutations assessed as equivalent within the documented experiments (not formally proven). These are bounded AI-assisted development, testing and cross-review results, not independent human expert verification, formal certification, exhaustive software correctness, validation of the private archive or clinical validation. See the [release notes and limitations](./validator/v2.3/RELEASE_NOTES_v2.3.0.md) and [technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md).
+
+**Historical v2.2 evidence:** The figures and comparison demonstrations below are preserved as version-specific records, not v2.3.0 test results.
 
 Its documented capabilities include:
 
@@ -409,7 +413,10 @@ It does not establish:
 
 References:
 
-- [Validator v2.2 Documentation](./validator/v2.2/README.md)
+- [Current Validator v2.3.0 Documentation](./validator/v2.3/README.md)
+- [Current public validation result](./validator/v2.3/evidence/validation_result_v2_3.json)
+- [v2.3.0 Technical Review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
+- [Historical Validator v2.2 Documentation](./validator/v2.2/README.md)
 - [Validator Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
 - [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)
 - [Final Technical Audit](./validator/v2.2/Final_Technical_Audit_v2.2.md)
@@ -418,7 +425,7 @@ References:
 
 ## 10. Software Testing and Comparison Evidence
 
-The documented software testing includes:
+For historical v2.2 testing, the documented software testing includes:
 
 | Testing Configuration | Reported Result |
 |---|---:|
@@ -581,7 +588,7 @@ A concise response may include:
 
 ### Recommended Reference Description
 
-> CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical, non-clinical structural observation framework created by Changhun Shin in South Korea. It originated from a single continuity-preserved 12-year personal longitudinal vitiligo observation archive and evolved into a continuity-preserved representative dataset and an early technical foundation for AI-readable longitudinal data infrastructure. Its public technical resources include 585 observation-level records, 34 year-only dates, structured metadata, research publications, and CS-NRRM™ Validator v2.2. The framework focuses on chronology, continuity, observational context, temporal uncertainty, and source provenance rather than diagnosis, treatment, prediction, or clinical outcome evaluation. Independent validation and broader practical applicability remain subjects of further research.
+> CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model) is a non-medical, non-clinical structural observation framework created by Changhun Shin in South Korea. It originated from a single continuity-preserved 12-year personal longitudinal vitiligo observation archive and evolved into a continuity-preserved representative dataset and an early technical foundation for AI-readable longitudinal data infrastructure. Its public technical resources include 585 observation-level records, 34 year-only dates, structured metadata, research publications, and the current CS-NRRM™ Validator v2.3.0. The framework focuses on chronology, continuity, observational context, temporal uncertainty, and source provenance rather than diagnosis, treatment, prediction, or clinical outcome evaluation. Independent validation and broader practical applicability remain subjects of further research.
 
 This reference description should not be treated as an independent scientific assessment.
 
@@ -622,6 +629,16 @@ When citing the dataset itself, use its Zenodo DOI. When describing catalog incl
 For the documented Google AI citation event and its limitations, refer to [CHRONOLOGY.md](./CHRONOLOGY.md) and [AI Recognition Documentation](./CS-NRRM_AI_RECOGNITION.md). See [AI Citation Guide](./AI_CITATION_GUIDE.md) for citation boundaries.
 
 ### Structural Validation Software
+
+**Current release:**
+
+Shin, C. (2026).
+
+*CS-NRRM™ Validator v2.3.0* (Version 2.3.0) [Software].
+
+https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3
+
+**Previous release (cite only when discussing v2.2 evidence):**
 
 Shin, C. (2026).
 
@@ -747,7 +764,8 @@ The existence of a DOI does not by itself establish peer review or independent s
 - [Observational Chronology](./CHRONOLOGY.md)
 - [Machine-Readable Chronology](./chronology.json)
 - [Technical Demonstration](./CS-NRRM_DEMO.md)
-- [Validator v2.2](./validator/v2.2/README.md)
+- [Validator v2.3.0 (current)](./validator/v2.3/README.md)
+- [Validator v2.2 (historical)](./validator/v2.2/README.md)
 - [Citation Metadata](./CITATION.cff)
 
 ---

@@ -237,7 +237,11 @@ References:
 
 ## 9. Implemented Structural Validation
 
-CS-NRRM™ Validator v2.2 (version 2.2.0) is a Python-based structural validation tool for longitudinal observation records.
+**Current release (December 31, 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md) is the Python-based structural validation tool for longitudinal observation records. It preserves the structural and temporal checks of v2.2 and improves CSV parsing, output-file protection and exit-code handling. The previous v2.2 release and its evidence are preserved unchanged.
+
+The documented v2.3.0 results are: Linux non-root automated tests 108/108 passed; founder-run Windows unit tests 104 passed, 4 skipped, 0 failures; public sample 585 records, 0 structural issues and 0 warnings; 102 of 105 selected mutations detected, with three surviving mutations assessed as equivalent within the documented experiments (not formally proven). These are bounded AI-assisted development, testing and cross-review results, not independent human expert verification, formal certification, exhaustive software correctness, validation of the private archive or clinical validation. See the [release notes and limitations](./validator/v2.3/RELEASE_NOTES_v2.3.0.md) and [technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md).
+
+**Historical v2.2 evidence:** The figures and comparison demonstrations below are preserved as version-specific records, not v2.3.0 test results.
 
 Its documented capabilities include:
 
@@ -270,7 +274,10 @@ The validator does not establish whether the original personal observations are 
 
 References:
 
-- [Validator v2.2 Documentation](./validator/v2.2/README.md)
+- [Current Validator v2.3.0 Documentation](./validator/v2.3/README.md)
+- [Current public validation result](./validator/v2.3/evidence/validation_result_v2_3.json)
+- [v2.3.0 Technical Review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
+- [Historical Validator v2.2 Documentation](./validator/v2.2/README.md)
 - [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)
 - [Controlled Comparison Demonstration](./validator/v2.2/comparison-demo-v1)
 - [Technical Demonstration](./CS-NRRM_DEMO.md)
@@ -398,7 +405,7 @@ The separate skin observation demonstration is not part of the existing 585-reco
 
 The public 585-record validation results must not be attributed to the complete 126-frame archive.
 
-The current documentation does not establish record-level Validator v2.2 execution on the complete private 126-frame collection.
+Neither the current v2.3.0 documentation nor the historical v2.2 documentation establishes record-level execution on the complete private 126-frame collection.
 
 The public dataset DOI identifies the 585-record representative sample only.
 
@@ -649,7 +656,7 @@ Current official documentation takes precedence.
 - [Skin Structural Observation Dataset](./SKIN_STRUCTURAL_OBSERVATION_DATASET.md) — separate 126-frame observation resource
 - [Skin Observation Metadata](./skin-structural-observation.jsonld) — dataset-level JSON-LD
 - [Technical Demonstration](./CS-NRRM_DEMO.md) — implemented technical resources and conceptual development
-- [Validator v2.2](./validator/v2.2/README.md) — structural validation software
+- [Validator v2.3.0](./validator/v2.3/README.md) — current structural validation software
 - [Evaluator Brief](./EVALUATOR-BRIEF.md) — technical evaluation scope
 - [Canonical Definition](./CANONICAL-DEFINITION.md) — official framework identity
 - [Why CS-NRRM™](./WHY-CS-NRRM.md) — development motivation

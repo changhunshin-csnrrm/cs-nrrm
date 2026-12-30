@@ -218,7 +218,7 @@ Rather than assigning artificial dates, the structural approach preserves:
 - Sequential relationships between records
 - Machine-readable structure
 
-The Python-based **CS-NRRM™ Validator v2.2** is also publicly available to support structural examination of longitudinal observation records.
+The Python-based [**CS-NRRM™ Validator v2.3.0**](./validator/v2.3/README.md), released December 31, 2026 (KST), is publicly available to support structural examination of longitudinal observation records. The previous v2.2 release and its historical evidence remain preserved.
 
 Its documented scope includes chronological consistency, observation continuity, record relationships, and temporal uncertainty.
 

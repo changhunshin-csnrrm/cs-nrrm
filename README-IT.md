@@ -150,7 +150,9 @@ La verifica riguarda solo la coerenza interna del campione. Separatamente, il fo
 
 ## Validazione Strutturale e Risorse Tecniche Pubbliche
 
-CS-NRRM™ Validator v2.2 supporta la validazione strutturale dei registri longitudinali di osservazione, inclusi la coerenza cronologica, la continuità delle osservazioni, le relazioni tra i record e l'incertezza temporale.
+CS-NRRM™ Validator v2.3.0 supporta la validazione strutturale dei registri longitudinali di osservazione, inclusi la coerenza cronologica, la continuità delle osservazioni, le relazioni tra i record e l'incertezza temporale.
+
+**Versione attuale (31 dicembre 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md). Migliora l'elaborazione del CSV, la protezione dei file di output e la gestione dei codici di uscita. La precedente versione v2.2 e le relative evidenze sono conservate senza modifiche. Lo sviluppo e la revisione tecnica sono stati assistiti dall'IA; non costituiscono una verifica indipendente da parte di esperti umani, una certificazione o una validazione clinica.
 
 - [GitHub — File CSV del campione rappresentativo di osservazione](./representative_observation_sample.csv)
 - [Hugging Face — Campione pubblico di osservazione (585 record)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)

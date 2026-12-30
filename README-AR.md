@@ -167,9 +167,11 @@ Chronology over disconnected events.
 
 ## التحقق الهيكلي والموارد التقنية العامة (Structural Validation & Technical Resources)
 
-تدعم أداة CS-NRRM™ Validator v2.2 التحقق الهيكلي من سجلات الملاحظة الطولية، بما في ذلك الاتساق الزمني واستمرارية الملاحظات والعلاقات بين السجلات وعدم اليقين الزمني.
+تدعم أداة CS-NRRM™ Validator v2.3.0 التحقق الهيكلي من سجلات الملاحظة الطولية، بما في ذلك الاتساق الزمني واستمرارية الملاحظات والعلاقات بين السجلات وعدم اليقين الزمني.
 
-*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+**الإصدار الحالي (31 ديسمبر 2026، بتوقيت كوريا):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md). يتضمن هذا الإصدار تحسينات في قراءة ملفات CSV وحماية ملفات المخرجات ومعالجة رموز الخروج. تظل النسخة السابقة v2.2 وأدلتها محفوظة دون تغيير. تم التطوير والمراجعة التقنية بمساعدة الذكاء الاصطناعي، ولا يشكل ذلك تحققًا مستقلاً من خبراء بشريين أو اعتمادًا رسميًا أو تحققًا سريريًا.
+
+*CS-NRRM™ Validator v2.3.0 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
 
 - [GitHub — ملف CSV لعينة الملاحظة التمثيلية / Representative Observation CSV](./representative_observation_sample.csv)
 - [Hugging Face — عينة الملاحظة العامة (585 سجلاً)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)

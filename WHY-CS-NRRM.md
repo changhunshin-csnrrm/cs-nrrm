@@ -235,7 +235,7 @@ The current public technical foundation includes:
 - 34 records preserving year-only date precision
 - Explicit observation sequence and previous/next relationships
 - Machine-readable CSV and JSON-LD metadata
-- CS-NRRM™ Validator v2.2
+- CS-NRRM™ Validator v2.3.0 (current release; v2.2 preserved)
 - Documented technical validation and comparison demonstrations
 - Research publications and citation metadata
 
@@ -250,7 +250,7 @@ The complete original personal archive remains private.
 - [Public Observation Sample — Zenodo](https://doi.org/10.5281/zenodo.24771995)
 - [Public Observation Sample — Hugging Face](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
 - [Representative Observation CSV](./representative_observation_sample.csv)
-- [CS-NRRM™ Validator v2.2](./validator/v2.2/README.md)
+- [CS-NRRM™ Validator v2.3.0 (current)](./validator/v2.3/README.md)
 - [CS-NRRM™ White Paper](./WHITE-PAPER.md)
 - [Machine-Readable Dataset Metadata](./dataset.jsonld)
 - [DEV Community — Technical Articles](https://dev.to/changhunshincsnrrm)

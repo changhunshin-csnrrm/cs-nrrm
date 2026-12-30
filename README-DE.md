@@ -151,7 +151,9 @@ Die Prüfung betrifft nur die interne Konsistenz der Stichprobe. Der Gründer ü
 
 ## Strukturelle Validierung und öffentliche technische Ressourcen
 
-CS-NRRM™ Validator v2.2 unterstützt die strukturelle Validierung longitudinaler Beobachtungsaufzeichnungen hinsichtlich chronologischer Konsistenz, Beobachtungskontinuität, Beziehungen zwischen Einträgen und zeitlicher Unsicherheit.
+CS-NRRM™ Validator v2.3.0 unterstützt die strukturelle Validierung longitudinaler Beobachtungsaufzeichnungen hinsichtlich chronologischer Konsistenz, Beobachtungskontinuität, Beziehungen zwischen Einträgen und zeitlicher Unsicherheit.
+
+**Aktuelle Version (31. Dezember 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md). Die Version verbessert die CSV-Verarbeitung, den Schutz von Ausgabedateien und die Behandlung von Exit-Codes. Der frühere Validator v2.2 und seine Nachweise bleiben unverändert erhalten. Die Entwicklung und technische Überprüfung wurden KI-gestützt durchgeführt; sie stellen keine unabhängige menschliche Expertenprüfung, Zertifizierung oder klinische Validierung dar.
 
 - [GitHub — CSV-Datei der repräsentativen Beobachtungsstichprobe](./representative_observation_sample.csv)
 - [Hugging Face — Öffentliche Beobachtungsstichprobe (585 Einträge)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)

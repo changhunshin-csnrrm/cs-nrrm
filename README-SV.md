@@ -167,9 +167,11 @@ Kontrollen gäller bara urvalets interna konsistens. Grundaren reproducerade sep
 
 ## Strukturell validering och offentliga tekniska resurser (Structural Validation & Technical Resources)
 
-CS-NRRM™ Validator v2.2 stöder strukturell validering av longitudinella observationsposter, inklusive kronologisk konsistens, observationskontinuitet, relationer mellan poster och tidsmässig osäkerhet.
+CS-NRRM™ Validator v2.3.0 stöder strukturell validering av longitudinella observationsposter, inklusive kronologisk konsistens, observationskontinuitet, relationer mellan poster och tidsmässig osäkerhet.
 
-*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+**Aktuell version (31 december 2026, KST):** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md). Versionen förbättrar CSV-tolkning, skydd av utdatafiler och hantering av avslutningskoder. Den tidigare versionen v2.2 och dess dokumentation bevaras oförändrade. Utvecklingen och den tekniska granskningen har genomförts med AI-stöd; de utgör inte oberoende verifiering av mänskliga experter, certifiering eller klinisk validering.
+
+*CS-NRRM™ Validator v2.3.0 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
 
 - [GitHub — Representativt observationsurval i CSV-format / Representative Observation CSV](./representative_observation_sample.csv)
 - [Hugging Face — Offentligt observationsurval (585 poster)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)

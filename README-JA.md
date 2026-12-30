@@ -168,9 +168,11 @@ CS-NRRM™の公開代表観察サンプルは、元の12年間の個人的な�
 
 ## 構造的検証および公開技術資料 (Structural Validation & Technical Resources)
 
-CS-NRRM™ Validator v2.2は、長期観察記録の時系列の整合性、観察の継続性、レコード間の関係、および時間的不確実性に関する構造的検証を支援します。
+CS-NRRM™ Validator v2.3.0は、長期観察記録の時系列の整合性、観察の継続性、レコード間の関係、および時間的不確実性に関する構造的検証を支援します。
 
-*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+**現行版（2026年12月31日、KST）：** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md)。CSV解析、出力ファイル保護、終了コードの処理を改善しました。旧版v2.2とその検証記録は変更せずに保存しています。開発と技術レビューにはAIの支援が用いられており、人間の専門家による独立した検証、公式認証、または臨床的検証を意味するものではありません。
+
+*CS-NRRM™ Validator v2.3.0 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
 
 - [GitHub — 代表観察サンプルCSV / Representative Observation CSV](./representative_observation_sample.csv)
 - [Hugging Face — 公開観察サンプル（585件のレコード）](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)

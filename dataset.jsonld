@@ -137,6 +137,21 @@
         "description": "U.S. National Library of Medicine (NLM) Dataset Catalog record ID 0003528588 for the public 585-record structural demonstration sample (DOI: 10.5281/zenodo.24771995). Listing confirmed by the creator on December 11, 2026. Catalog inclusion improves dataset discoverability but does not imply endorsement, institutional affiliation, scientific validation, independent technical validation, or clinical validation by NLM or NIH."
       },
       {
+        "@type": "SoftwareSourceCode",
+        "name": "CS-NRRM™ Validator v2.3.0",
+        "version": "2.3.0",
+        "datePublished": "2026-12-31",
+        "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3",
+        "codeRepository": "https://github.com/changhunshin-csnrrm/cs-nrrm",
+        "description": "Current structural validation software. AI-assisted development and review; not independent human expert verification, certification or clinical validation."
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "CS-NRRM™ Validator v2.3.0 Public Validation Result",
+        "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/evidence/validation_result_v2_3.json",
+        "description": "Documented structural validation of the 585-record public sample: zero issues and zero warnings under the implemented rules. Not verification of source accuracy, private archive completeness, or clinical validity."
+      },
+      {
         "@type": "CreativeWork",
         "name": "CS-NRRM™ Validator v2.2 Technical Documentation",
         "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",

@@ -646,6 +646,16 @@ https://doi.org/10.5281/zenodo.24771995
 
 ### Software Citation
 
+**Current release:**
+
+Shin, C. (2026).
+
+*CS-NRRM™ Validator v2.3.0* (Version 2.3.0) [Software].
+
+https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3
+
+**Previous release (cite only when discussing v2.2 evidence):**
+
 Shin, C. (2026).
 
 *CS-NRRM™ Validator v2.2* (Version 2.2.0) [Software].

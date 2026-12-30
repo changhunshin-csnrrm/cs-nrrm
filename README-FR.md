@@ -167,9 +167,11 @@ Ce contrôle porte uniquement sur la cohérence interne de l’échantillon. Le 
 
 ## Validation Structurelle et Ressources Techniques Publiques (Structural Validation & Technical Resources)
 
-CS-NRRM™ Validator v2.2 prend en charge la validation structurelle des enregistrements d'observation longitudinale, notamment la cohérence chronologique, la continuité des observations, les relations entre les enregistrements et l'incertitude temporelle.
+CS-NRRM™ Validator v2.3.0 prend en charge la validation structurelle des enregistrements d'observation longitudinale, notamment la cohérence chronologique, la continuité des observations, les relations entre les enregistrements et l'incertitude temporelle.
 
-*CS-NRRM™ Validator v2.2 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
+**Version actuelle (31 décembre 2026, KST) :** [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md). Cette version améliore l'analyse des CSV, la protection des fichiers de sortie et la gestion des codes de sortie. La version précédente v2.2 et ses éléments de preuve restent inchangés. Le développement et l'examen technique ont bénéficié de l'assistance de l'IA ; ils ne constituent ni une vérification indépendante par des experts humains, ni une certification, ni une validation clinique.
+
+*CS-NRRM™ Validator v2.3.0 supports structural validation of longitudinal observation records, including chronological consistency, observation continuity, record relationships, and temporal uncertainty.*
 
 - [GitHub — Fichier CSV de l'échantillon représentatif / Representative Observation CSV](./representative_observation_sample.csv)
 - [Hugging Face — Échantillon public d'observation (585 enregistrements)](https://huggingface.co/datasets/changhunshin/cs-nrrm-observation-sample)
