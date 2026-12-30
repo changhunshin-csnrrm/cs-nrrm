@@ -14,7 +14,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 31, 2026
 
 **Development Status:** Early-stage research and technical development
 
@@ -706,7 +706,7 @@ If authoritative information is unavailable:
 | Repository | CS-NRRM™ |
 | Language | English |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-31 |
 
 ---
 

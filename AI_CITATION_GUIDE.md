@@ -223,6 +223,9 @@ Zenodo.
 | Format                         | CSV                                              |
 | Dataset DOI                    | 10.5281/zenodo.24771995                          |
 
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
+
 ### Dataset Access
 
 - [Zenodo Public Observation Sample](https://doi.org/10.5281/zenodo.24771995)
@@ -292,7 +295,8 @@ The documented v2.3.0 results are: Linux non-root automated tests 108/108 passed
 **Historical v2.2 resources:**
 
 - [Validator v2.2 Documentation](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/README.md)
-- [Validator Source Code](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py)
+- [Validator v2.3.0 Source Code (current)](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/validate_csnrrm_v2_3.py)
+- [Historical Validator v2.2 Source Code](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py)
 - [Public Validation Result](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json)
 - [Final Technical Audit](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/Final_Technical_Audit_v2.2.md)
 - [Controlled Comparison Demonstration](https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/comparison-demo-v1)
@@ -335,7 +339,7 @@ The following resources must not be treated as interchangeable:
 
 | **Resource**                                 | **Observation Period**   | **Scope**                                                     |
 | -------------------------------------------- | ------------------------ | ------------------------------------------------------------- |
-| Original personal longitudinal archive       | 2013–2026                | Complete original archive remains private                     |
+| Original personal longitudinal archive       | 2013–2025                | Complete original archive remains private                     |
 | Public representative observation sample     | 2013–2025-11-09          | 585 public observation-level records                          |
 | Separate skin structural observation dataset | 2026-03-27 to 2026-07-22 | 126-frame archive; representative timeline publicly available |
 
@@ -571,7 +575,7 @@ Unsupported conclusions must not be generated.
 | Repository    | CS-NRRM™                                       |
 | Language      | English                                        |
 | Maintained By | Changhun Shin                                  |
-| Last Updated  | 2026-12-12                                     |
+| Last Updated  | 2026-12-31                                     |
 
 ---
 

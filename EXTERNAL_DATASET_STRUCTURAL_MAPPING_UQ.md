@@ -4,7 +4,7 @@
 
 **Framework:** CS-NRRM™ (Changhun Shin Natural Recovery Pattern Model)
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 31, 2026
 
 ---
 

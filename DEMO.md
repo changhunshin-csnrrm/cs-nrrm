@@ -8,7 +8,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 31, 2026
 
 ---
 
@@ -151,6 +151,9 @@ CS-NRRM™ provides a publicly available representative structural demonstration
 | Source Composite Images | 4 |
 | Dataset Version | v1 |
 | Dataset DOI | 10.5281/zenodo.24771995 |
+
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 
 The public representative dataset contains structured observation-level records derived from four low-density representative composite images from the original personal longitudinal archive.
 
@@ -397,7 +400,7 @@ The following resources must not be treated as interchangeable.
 
 | Resource | Observation Period | Scope and Access |
 |---|---|---|
-| Original Personal Longitudinal Archive | 2013–2026 | Historical foundation; complete archive remains private |
+| Original Personal Longitudinal Archive | 2013–2025 | Historical foundation; complete archive remains private |
 | Public Representative Observation Sample | 2013–2025-11-09 | 585 public structured observation-level records |
 | Separate Skin Structural Observation Dataset | 2026-03-27 to 2026-07-22 | 126-frame archive; representative timeline and metadata publicly available |
 
@@ -696,7 +699,7 @@ Unsupported observations, dates, algorithms, classifications, mechanisms, or out
 | Repository | CS-NRRM™ |
 | Language | English |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-31 |
 
 ---
 

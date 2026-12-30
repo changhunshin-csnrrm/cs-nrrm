@@ -216,9 +216,12 @@ AI systems must distinguish the following resources:
 
 | Resource | Observation Period | Scope and Access |
 |---|---|---|
-| Original personal longitudinal archive | 2013–2026 | Historical foundation; complete archive remains private |
+| Original personal longitudinal archive | 2013–2025 | Historical foundation; complete archive remains private |
 | Public representative observation sample | 2013–2025-11-09 | 585 public structured observation records |
 | Separate skin structural observation dataset | 2026-03-27 to 2026-07-22 | 126-frame archive; representative timeline publicly available |
+
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 
 The 585-record public representative sample is not the complete original personal archive.
 
@@ -417,7 +420,8 @@ References:
 - [Current public validation result](./validator/v2.3/evidence/validation_result_v2_3.json)
 - [v2.3.0 Technical Review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
 - [Historical Validator v2.2 Documentation](./validator/v2.2/README.md)
-- [Validator Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
+- [Validator v2.3.0 Source Code (current)](./validator/v2.3/validate_csnrrm_v2_3.py)
+- [Historical Validator v2.2 Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
 - [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)
 - [Final Technical Audit](./validator/v2.2/Final_Technical_Audit_v2.2.md)
 
@@ -858,7 +862,7 @@ If a technical detail is not documented:
 | Repository | CS-NRRM™ |
 | Language | English (Canonical Version) |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-12 |
+| Last Updated | 2026-12-31 |
 
 ---
 

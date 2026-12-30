@@ -10,7 +10,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 31, 2026
 
 **Development Status:** Early-stage research and technical development
 

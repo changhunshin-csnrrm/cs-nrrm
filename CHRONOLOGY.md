@@ -6,7 +6,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 14, 2026
+**Documentation Revision:** December 31, 2026
 
 > **Dated clarification — December 23, 2026:** The historical text below is preserved. For current interpretation the original personal observation archive covers 2013–2025; the framework began before dataset completion in March 2026, and infrastructure research continued thereafter. Earlier references to 2013–2026 as the original archive period should be read in light of this [founder-confirmed development history](RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md). The separately documented 2026 research-era observations do not extend the original archive period.
 

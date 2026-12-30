@@ -5,7 +5,7 @@
 
   "type": "longitudinal_structural_observation",
 
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-31",
 
   "development_status": "early_stage_research_and_technical_development",
 
@@ -14,9 +14,11 @@
 
   "period": {
     "start": "2013",
-    "end": "2026",
+    "end": "2025",
     "precision": "year",
-    "scope": "original_longitudinal_archive"
+    "scope": "original_longitudinal_archive",
+    "clarification": "2013–2025 is the original archive period. 2026 refers to subsequent research, dataset construction, separate observations and infrastructure development. The approximate 4,300-day span does not imply uninterrupted daily recording.",
+    "clarification_source": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md"
   },
 
   "evolution": [
@@ -201,10 +203,12 @@
   },
 
   "structural_validation": {
-    "name": "CS-NRRM™ Validator v2.2",
-    "version": "2.2.0",
+    "name": "CS-NRRM™ Validator v2.3.0",
+    "version": "2.3.0",
+    "release_date": "2026-12-31",
+    "release_date_timezone": "KST",
+    "status": "current_release",
     "implementation_language": "Python",
-
     "validation_scope": [
       "csv_schema",
       "required_fields",
@@ -217,32 +221,96 @@
       "date_boundary_validation",
       "selected_record_metadata"
     ],
-
     "documented_public_sample_result": {
-      "execution_type": "developer_executed",
+      "execution_type": "documented_AI_assisted_release_execution",
       "record_count": 585,
       "structural_validation_issue_count": 0,
+      "warning_count": 0,
       "year_only_date_count": 34,
       "temporally_ambiguous_adjacent_pairs": 34,
       "identical_timestamp_adjacent_pairs": 2,
       "identical_timestamp_all_record_pairs": 3,
       "overlapping_all_record_pairs_including_ties": 432
     },
-
-    "resources": {
-      "documentation": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",
-      "source_code": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py",
-      "validation_result": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json",
-      "technical_audit": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/Final_Technical_Audit_v2.2.md",
-      "comparison_demo": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/comparison-demo-v1",
-      "ai_assisted_reviews": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/external-reviews"
+    "documented_software_testing": {
+      "linux_non_root": {
+        "passed": 108,
+        "failed": 0
+      },
+      "founder_windows_unit_tests": {
+        "passed": 104,
+        "skipped": 4,
+        "failed": 0,
+        "note": "Python version and validator file hash were not recorded at the time of the RC3 Windows run."
+      },
+      "selected_mutation_tests": {
+        "total": 105,
+        "detected": 102,
+        "survived": 3,
+        "surviving_mutants_assessed_equivalent": true,
+        "formal_equivalence_proof": false
+      },
+      "synthetic_comparison_with_v2_2": {
+        "record_sets": 5000,
+        "mismatches": 0
+      }
     },
-
+    "validator_sha256": "5382b69d9e8c40851d94bf682ea45057c71e2e943681fa8f98872e00c5402ec7",
+    "public_csv_sha256": "745beb502ee5ed4641ce1b4226315b45973effec304ba965e9513ad7292dfa13",
+    "resources": {
+      "documentation": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3",
+      "source_code": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/validate_csnrrm_v2_3.py",
+      "validation_result": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/evidence/validation_result_v2_3.json",
+      "release_notes": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/RELEASE_NOTES_v2.3.0.md",
+      "technical_review": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md",
+      "ai_assisted_reviews": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3/cross_review"
+    },
     "independent_validation_established": false,
     "clinical_validation_established": false,
-
-    "validation_note": "Zero reported structural validation issues indicates compliance with the implemented rules during the documented execution. It does not establish the completeness or authenticity of the original archive, independent scientific validation, clinical validity, or exhaustive software correctness."
+    "validation_note": "Zero reported structural validation issues indicates compliance with the implemented rules during the documented execution. It does not establish the completeness or authenticity of the original archive, independent scientific validation, clinical validity, or exhaustive software correctness. Claude developed and tested the release; ChatGPT cross-reviewed it; the founder executed Windows unit tests. The documented tests do not constitute independent human expert verification, certification or exhaustive software verification. See release notes for known limitations and untested environments."
   },
+
+  "historical_structural_validation": [
+    {
+      "name": "CS-NRRM™ Validator v2.2",
+      "version": "2.2.0",
+      "implementation_language": "Python",
+      "validation_scope": [
+        "csv_schema",
+        "required_fields",
+        "observation_identifiers",
+        "sequence_order",
+        "previous_and_next_observation_relationships",
+        "definite_chronological_inversions",
+        "temporal_ambiguity",
+        "overlapping_time_intervals",
+        "date_boundary_validation",
+        "selected_record_metadata"
+      ],
+      "documented_public_sample_result": {
+        "execution_type": "developer_executed",
+        "record_count": 585,
+        "structural_validation_issue_count": 0,
+        "year_only_date_count": 34,
+        "temporally_ambiguous_adjacent_pairs": 34,
+        "identical_timestamp_adjacent_pairs": 2,
+        "identical_timestamp_all_record_pairs": 3,
+        "overlapping_all_record_pairs_including_ties": 432
+      },
+      "resources": {
+        "documentation": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",
+        "source_code": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py",
+        "validation_result": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json",
+        "technical_audit": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/Final_Technical_Audit_v2.2.md",
+        "comparison_demo": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/comparison-demo-v1",
+        "ai_assisted_reviews": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/external-reviews"
+      },
+      "independent_validation_established": false,
+      "clinical_validation_established": false,
+      "validation_note": "Zero reported structural validation issues indicates compliance with the implemented rules during the documented execution. It does not establish the completeness or authenticity of the original archive, independent scientific validation, clinical validity, or exhaustive software correctness.",
+      "status": "historical_release"
+    }
+  ],
 
   "boundary": {
     "medical": false,

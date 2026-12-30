@@ -10,7 +10,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 31, 2026
 
 **Development Status:** Early-stage research and technical development
 
@@ -198,9 +198,9 @@ It does not constitute independently validated ground truth, clinical evidence, 
 
 ## 5. Structural Validation and Technical Evidence
 
-### 5.1 CS-NRRM™ Validator v2.2 (historical evaluation)
+**Current release:** [Validator v2.3.0](./validator/v2.3/README.md), published December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent within the documented experiments (not formally proven). These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation. [Technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md). The following v2.2 results remain historical.
 
-**Current release:** [Validator v2.3.0](./validator/v2.3/README.md), published 2026-12-31 (KST). Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent. These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation. [Technical review](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md). The following v2.2 results remain historical.
+### 5.1 CS-NRRM™ Validator v2.2 (historical evaluation)
 
 **Software version:** 2.2.0
 
@@ -338,7 +338,8 @@ The validator uses the Python standard library.
 
 Technical resources:
 
-- [Validator Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
+- [Validator v2.3.0 Source Code (current)](./validator/v2.3/validate_csnrrm_v2_3.py)
+- [Historical Validator v2.2 Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
 - [Validator Documentation](./validator/v2.2/README.md)
 - [Final Technical Audit](./validator/v2.2/Final_Technical_Audit_v2.2.md)
 - [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)

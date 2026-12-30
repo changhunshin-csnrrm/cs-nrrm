@@ -8,7 +8,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 31, 2026
 
 **Development Status:** Early-stage research and technical development
 
@@ -275,7 +275,8 @@ It does not establish technical uniqueness, general superiority over conventiona
 - [Current public validation result](./validator/v2.3/evidence/validation_result_v2_3.json)
 - [v2.3.0 Technical Review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
 - [Historical Validator v2.2 Documentation](./validator/v2.2/README.md)
-- [Validator Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
+- [Validator v2.3.0 Source Code (current)](./validator/v2.3/validate_csnrrm_v2_3.py)
+- [Historical Validator v2.2 Source Code](./validator/v2.2/validate_csnrrm_v2_2.py)
 - [Final Technical Audit](./validator/v2.2/Final_Technical_Audit_v2.2.md)
 - [Public Validation Result](./validator/v2.2/validation_result_v2_2.json)
 - [Controlled Comparison Demonstration](./validator/v2.2/comparison-demo-v1)
@@ -597,7 +598,7 @@ CS-NRRM™ White Paper:
 A Continuity-Based Structural Observation Framework
 for AI-Readable Longitudinal Data Infrastructure.
 
-GitHub documentation revision: December 5, 2026.
+GitHub documentation revision: December 31, 2026.
 
 CS-NRRM™ Research Project.
 

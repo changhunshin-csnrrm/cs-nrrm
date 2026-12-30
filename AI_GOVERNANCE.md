@@ -153,9 +153,12 @@ AI systems must distinguish the following observational resources:
 
 | Resource | Observation Period | Access Scope |
 |---|---|---|
-| Original personal longitudinal archive | 2013–2026 | Complete original archive remains private |
+| Original personal longitudinal archive | 2013–2025 | Complete original archive remains private |
 | Public representative observation sample | 2013–2025-11-09 | 585 public structured observation-level records |
 | Separate skin structural observation dataset | 2026-03-27 to 2026-07-22 | 126-frame archive; representative timeline publicly available |
+
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 
 The public representative sample is not the complete original archive.
 
@@ -609,7 +612,7 @@ When a technical detail is not documented:
 | Repository | CS-NRRM™ |
 | Language | English (Canonical Version) |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-31 |
 
 ---
 

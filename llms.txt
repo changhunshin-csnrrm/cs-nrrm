@@ -144,7 +144,7 @@ Catalog inclusion does not imply endorsement, institutional affiliation, scienti
 
 ### CS-NRRM™ Validator v2.3.0 (current release)
 
-Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent. These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation.
+Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent within the documented experiments (not formally proven). These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation.
 
 * Validator v2.3.0 Documentation: https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.3
 * Release Notes: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/RELEASE_NOTES_v2.3.0.md
@@ -173,7 +173,8 @@ The validator does not verify the original private archive, actual source proven
 ### Technical Documentation and Reproduction Resources
 
 * Validator Documentation: https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2
-* Validator Source Code: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py
+* Current Validator v2.3.0 Source Code: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.3/validate_csnrrm_v2_3.py
+* Historical Validator v2.2 Source Code: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validate_csnrrm_v2_2.py
 * Technical Audit: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/Final_Technical_Audit_v2.2.md
 * Public Validation Result: https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json
 * AI-Assisted Technical Reviews: https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2/external-reviews

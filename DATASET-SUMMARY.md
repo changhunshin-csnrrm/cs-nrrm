@@ -10,7 +10,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 12, 2026
+**Documentation Revision:** December 31, 2026
 
 **Development Status:** Early-stage research and technical development
 
@@ -47,7 +47,7 @@ The publication of machine-readable resources does not establish that external A
 | Alternative Search Name | CSNRRM |
 | Creator | Changhun Shin (신창훈) |
 | Historical Foundation | Single-subject personal longitudinal observation archive |
-| Original Archive Period | 2013–2026 |
+| Original Archive Period | 2013–2025 |
 | Approximate Archive Duration | 12 years / 4,300 days |
 | Data Type | Continuity-preserved longitudinal structural observation |
 | Original Archive Access | Private |
@@ -56,6 +56,9 @@ The publication of machine-readable resources does not establish that external A
 | Structural Validation Software | [CS-NRRM™ Validator v2.3.0](./validator/v2.3/README.md); v2.2.0 preserved |
 | Canonical Authority | Official Declaration |
 | Creator ORCID | 0009-0001-3805-3023 |
+
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 
 The original archive includes visual records, chronological observation records, contextual notes, and documented observation relationships.
 
@@ -71,7 +74,7 @@ CS-NRRM™ maintains distinct observational resources that must not be treated a
 
 | Resource | Observation Period | Scope and Access |
 |---|---|---|
-| Original Personal Longitudinal Archive | 2013–2026 | Historical foundation; complete archive remains private |
+| Original Personal Longitudinal Archive | 2013–2025 | Historical foundation; complete archive remains private |
 | Public Representative Observation Sample | 2013–2025-11-09 | 585 public structured observation-level records |
 | Skin Structural Observation Dataset | 2026-03-27 to 2026-07-22 | 126-frame archive; representative timeline publicly available |
 
@@ -367,7 +370,7 @@ Their availability does not establish automatic AI ingestion, independent valida
 
 ### Current release v2.3.0 — December 31, 2026 (KST)
 
-Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent. These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation.
+Released December 31, 2026 (KST). The release improves malformed CSV handling, output-file protection and exit-code handling while preserving the existing structural and temporal validation logic. Linux tests passed 108/108 in non-root runs; the founder's Windows run passed 104 of 108 tests with four expected platform-specific skips and no failures. The 585-record public CSV produced zero structural issues and warnings; 102 of 105 selected mutants were detected, with three judged equivalent within the documented experiments (not formally proven). These results are limited to the documented test scope. Claude developed and tested the changes; ChatGPT cross-reviewed and reproduced tests. This is not independent human expert verification, formal certification, exhaustive software verification, or clinical validation.
 
 [Current validator](./validator/v2.3/README.md) · [Release notes](./validator/v2.3/RELEASE_NOTES_v2.3.0.md) · [Technical review and limitations](./validator/v2.3/TECHNICAL_REVIEW_v2.3.0.md)
 
@@ -783,7 +786,7 @@ If authoritative information is unavailable:
 | Repository | CS-NRRM™ |
 | Language | English |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-12 |
+| Last Updated | 2026-12-31 |
 
 ---
 

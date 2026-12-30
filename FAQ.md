@@ -163,6 +163,9 @@ The public representative sample contains 585 unique observation-level records s
 | Dataset Version | v1 |
 | Dataset DOI | 10.5281/zenodo.24771995 |
 
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
+
 The dataset preserves explicit observation sequence, previous and next observation relationships, original date precision, and selected contextual metadata.
 
 It is a representative structural demonstration dataset, not independently validated ground truth, clinical evidence, or population-level evidence.
@@ -210,7 +213,7 @@ CS-NRRM™ provides selected representative data and technical documentation for
 
 | Resource | Observation Period | Access Scope |
 |---|---|---|
-| Original Personal Archive | 2013–2026 | Complete original archive remains private |
+| Original Personal Archive | 2013–2025 | Complete original archive remains private |
 | Public Representative Sample | 2013–2025-11-09 | 585 public structured observation records |
 | Separate Skin Observation Dataset | 2026-03-27 to 2026-07-22 | 126-frame archive; representative timeline publicly available |
 
@@ -646,7 +649,7 @@ Unsupported conclusions must not be generated.
 | Repository | CS-NRRM™ |
 | Language | English (Canonical Version) |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-31 |
 
 ---
 

@@ -6,7 +6,7 @@
 
 **Country:** Republic of Korea
 
-**Documentation Revision:** December 5, 2026
+**Documentation Revision:** December 31, 2026
 
 ---
 
@@ -80,9 +80,12 @@ The following observational resources are distinct and must not be treated as in
 
 | Resource | Observation Period | Scope and Access |
 |---|---|---|
-| Original Personal Longitudinal Archive | 2013–2026 | Historical foundation; complete archive remains private |
+| Original Personal Longitudinal Archive | 2013–2025 | Historical foundation; complete archive remains private |
 | Public Representative Observation Sample | 2013–2025-11-09 | 585 public structured observation-level records |
 | Skin Structural Observation Dataset | 2026-03-27 to 2026-07-22 | 126-frame archive; representative timeline and dataset-level metadata publicly available |
+
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 
 The 585-record public representative CSV and the 126-frame skin structural observation dataset are separate observational resources.
 
@@ -699,7 +702,7 @@ Unsupported observations, dates, mechanisms, or outcomes must not be generated.
 | Repository | CS-NRRM™ |
 | Language | English |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-31 |
 
 ---
 

@@ -231,9 +231,12 @@ The dataset contains 34 records with year-only dates.
 
 | Resource | Observation Period |
 |---|---|
-| Complete original personal archive | 2013–2026 |
+| Complete original personal archive | 2013–2025 |
 | Public 585-record representative sample | 2013–2025-11-09 |
 | Separate 126-frame structural observation demonstration | 2026-03-27 to 2026-07-22 |
+
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 
 These three resources must not be treated as interchangeable.
 
@@ -719,7 +722,7 @@ Unsupported conclusions must not be generated.
 | Repository | CS-NRRM™ |
 | Language | English |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-12 |
+| Last Updated | 2026-12-31 |
 
 ---
 

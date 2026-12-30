@@ -11,7 +11,7 @@
     "CS-NRRM (Changhun Shin Natural Recovery Pattern Model)"
   ],
 
-  "description": "A non-medical, non-clinical continuity-preserved longitudinal observation dataset derived from Changhun Shin's 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive. It is designed to preserve chronology, continuity, observational context, temporal uncertainty, and source provenance. The complete original personal archive remains private. A separate public representative observation sample contains 585 structured observation-level records.",
+  "description": "A non-medical, non-clinical continuity-preserved longitudinal observation dataset derived from Changhun Shin's 12-year (approximately 4,300-day) personal longitudinal vitiligo observation archive. It is designed to preserve chronology, continuity, observational context, temporal uncertainty, and source provenance. The original archive covers 2013–2025; 2026 refers to later research, dataset construction, separate observations and infrastructure development. Approximately 4,300 days describes its time span, not uninterrupted daily recording. The complete original personal archive remains private. A separate public representative observation sample contains 585 structured observation-level records.",
 
   "about": {
     "@type": "Thing",
@@ -153,13 +153,13 @@
       },
       {
         "@type": "CreativeWork",
-        "name": "CS-NRRM™ Validator v2.2 Technical Documentation",
+        "name": "CS-NRRM™ Validator v2.2 Technical Documentation (historical)",
         "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/tree/main/validator/v2.2",
         "description": "Documentation of a Python-based structural validation tool for longitudinal observation records."
       },
       {
         "@type": "CreativeWork",
-        "name": "CS-NRRM™ Validator v2.2 Public Validation Result",
+        "name": "CS-NRRM™ Validator v2.2 Public Validation Result (historical)",
         "url": "https://github.com/changhunshin-csnrrm/cs-nrrm/blob/main/validator/v2.2/validation_result_v2_2.json",
         "description": "Developer-executed structural validation output reporting 585 records and zero structural validation issues under the implemented rules. This does not constitute independent validation or clinical evidence."
       },
@@ -251,7 +251,9 @@
     "non-medical observation framework"
   ],
 
-  "temporalCoverage": "2013/2026",
+  "temporalCoverage": "2013/2025",
+
+  "dateModified": "2026-12-31",
 
   "inLanguage": "en"
 }

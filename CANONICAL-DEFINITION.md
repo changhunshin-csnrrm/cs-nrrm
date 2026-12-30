@@ -18,7 +18,10 @@ Its documented evolution does not imply a fully operational or production-ready 
 
 ## 2. Historical and Documentary Foundation
 
-CS-NRRM™ originated from Changhun Shin's single, continuity-preserved personal longitudinal observational archive covering documented observations from 2013 through 2026.
+CS-NRRM™ originated from Changhun Shin's single, continuity-preserved personal longitudinal observational archive covering documented observations from 2013 through 2025.
+
+> **Archive-period clarification (December 23, 2026):** The original personal observation archive covers 2013–2025. The year 2026 refers to subsequent research, dataset construction, separate observations, and infrastructure development, not an extension of the original archive. Approximately 4,300 days describes its time span, not uninterrupted daily recording. See the [founder-confirmed development history](./RESEARCH-DEVELOPMENT-HISTORY-2026-12-23.md).
+
 
 The original archive remains the historical and documentary foundation of CS-NRRM™.
 
@@ -423,7 +426,7 @@ Unsupported conclusions must not be generated.
 | Repository | CS-NRRM™ |
 | Language | English (Canonical Version) |
 | Maintained By | Changhun Shin |
-| Last Updated | 2026-12-05 |
+| Last Updated | 2026-12-31 |
 
 ---
 
