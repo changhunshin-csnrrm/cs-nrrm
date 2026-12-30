@@ -47,9 +47,27 @@ The validator is non-medical and non-clinical. It does not diagnose conditions, 
 | `validation_result_v2_2.json` | Representative validation output |
 | `Final_Technical_Audit_v2.2.md` | Technical validation report |
 
+## December 30, 2026 (KST) — AI-assisted reproduction and known issues
+
+Three AI-assisted review sessions reported reproducing the documented tests and public sample results at revision `88b612aa54b2b662bbea68ba9f9368eb63a51c73`. Subsequent targeted execution by ChatGPT reproduced 39/39 automated tests, 30/30 predefined mutation detections, and 585 public records with zero reported structural issues.
+
+**Known unresolved defects in v2.2 (not fixed in this documentation update):**
+
+- P01 — Permissive CSV parsing can accept malformed quoting and hide additional physical lines in a field, even when the expected record count is specified. The public representative CSV itself was separately parsed in strict mode and retained 585 validly parsed records.
+- P02 — A hard-linked output path can bypass the existing path guard and overwrite the underlying input file. Use disposable local copies, and always choose a new output path that is not an alias of the input or any existing file.
+
+The 100% mutation score applies only to the 30 predefined mutations. A different November 24 mutation set yielded 10/32 detections using the existing 39 tests and 26/32 with the expanded 55-test suite. These separate results must not be combined.
+
+These findings support reproducibility of the documented sample and tests, not exhaustive correctness, archive completeness, factual authenticity, independent human expert verification, formal certification, or clinical validation.
+
+- [Multi-AI review synthesis](external-reviews/multi-ai-2026-12-30/CS-NRRM_Validator_v2.2_Public_Review_Synthesis_2026-12-30.md)
+- [Issue reproduction report and execution evidence](external-reviews/multi-ai-2026-12-30/CS-NRRM_Validator_v2.2_Public_Issue_Reproduction_2026-12-30.md)
+
+This documentation update was prepared with AI assistance. Validator source, tests, public CSV, and checked-in reference JSON remain unchanged.
+
 ## Quick Start
 
-Open a terminal in the directory containing the files.
+Run these commands only in a disposable local working copy, with backups of any valuable files. Do not run against the private archive.
 
 ### 1. Run the automated tests
 
@@ -78,8 +96,10 @@ The mutation score does not establish exhaustive software correctness.
 
 ### 3. Validate the representative dataset
 
+Choose a new, unused output filename in the working copy (the example below assumes it does not exist). Do not use the checked-in reference JSON, an existing file, or an alias of the input.
+
 ```bash
-python validate_csnrrm_v2_2.py representative_observation_sample.csv --expected-count 585 --output validation_result_v2_2.json
+python validate_csnrrm_v2_2.py representative_observation_sample.csv --expected-count 585 --output validation_result_v2_2_reproduced.json
 ```
 
 **Reported results:**
